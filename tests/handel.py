@@ -423,6 +423,8 @@ try:
     px = lambda **v: g("/api/plex", v)[0]; y = js("/api/plex"); assert y["stock"] is None and y["bid"] is None and y["ask"] is None and y["tips"] == {"buy": None, "sell": None} and y["orders"] == [] and y["region"] == 19000001, y
     assert y["position"]["test"]["sound"] is False and len(y["days"]) >= 390 and [(m["id"], m["lacks"]) for m in y["missing"]] == [(MAIN, ["wallet"]), (THIRD, ["wallet", "orders", "assets"])], y["missing"]
     # Eine Struktur ohne Zugang hat die beste Kauforder. Eigene Orders zählen nicht als Konkurrenz.
+    # Das Kassenbuch rechnet in ganzen Sekunden: In derselben Sekunde wie der letzte Abruf fiele die neue Order nicht auf.
+    time.sleep(1.1)
     order(PLEX, True, 5.0e6, 100, range="region"); order(PLEX, True, 5.1e6, 500, place=10**12 + 1, system=NEAR, range="region"); order(PLEX, False, 5.2e6, 50, range="region"); order(PLEX, False, 5.21e6, 1000, range="region")
     mine_ = order(PLEX, False, 5.25e6, 30, who=ALT, range="region"); order(PLEX, True, 4.9e6, 10, who=MAIN, range="region"); later(ALT, ("orders.json", 0)); later(MAIN, ("orders.json", 0)); px(do="place", who=ALT, hub=0)
     def stale():
