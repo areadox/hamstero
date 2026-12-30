@@ -1,0 +1,2226 @@
+ (Haupt)	 (main)
+ (Kopie)	 (copy)
+ (außerhalb der Skala)	 (off the scale)
+ (bei einzelnen ist das Volumen unbekannt)	 (volume unknown for some)
+ (bei {0} ist das Volumen unbekannt)	 (volume unknown for {0})
+ (jetzt)	 (now)
+ (von deinen Planeten)	 (from your planets)
+ (vorläufig)	 (preliminary)
+ (zukaufen)	 (buy)
+ Agenten	 agents
+ Baubar, aber nicht empfohlen: {0}.	 Buildable but not recommended: {0}.
+ Bei 1 Item sind die Kosten unbekannt, es fehlt beim Gewinn.	 For 1 item the cost is unknown, it is missing from the profit.
+ Bei {0} Items sind die Kosten unbekannt, sie fehlen beim Gewinn.	 For {0} items the cost is unknown, they are missing from the profit.
+ Bei {0} fehlen dir Skills.	 You lack skills for {0}.
+ Bei {0} gibt es keinen verlässlichen Preis.	 There is no reliable price for {0}.
+ Das ist eine Annahme, ein zweiter Decryptor ergibt dieselben Werte.	 This is an assumption, a second decryptor gives the same values.
+ Datenstand: {0}.	 Data as of: {0}.
+ Den Rabatt in Amarr rechnet das Tool mit, ob er auch für PLEX gilt, ist nicht bestätigt.	 The tool includes the Amarr discount, whether it also applies to PLEX is not confirmed.
+ Den Tresor zeigt CCP nicht.	 CCP does not show the vault.
+ Die Baukosten daneben sind nur ein Vergleich.	 The build cost next to it is only a comparison.
+ Die Kosten sind unbekannt.	 The cost is unknown.
+ Die Maklergebühr hast du zum Teil selbst eingetragen.	 You entered some of the broker's fees yourself.
+ Die Ware ist aber schon da. Verkaufen kann trotzdem sinnvoll sein.	 But you already have the goods. Selling can still make sense.
+ Die fehlende Menge schaffen sie in {0}.	 They will cover the missing amount in {0}.
+ Eingerechnet ist die Maklergebühr einer Kauforder. Hast du sofort gekauft, fiel keine an.	 The broker fee of a buy order is included. If you bought instantly, there was none.
+ Erledigt, nächstes	 Done, next
+ Frei für neue Käufe: {0} ISK.	 Free for new purchases: {0} ISK.
+ Für den Rest deiner {0} ist der Einkauf unbekannt.	 For the rest of your {0} the purchase is unknown.
+ Gewinn: 	 Profit: 
+ Gewinne wieder einsetzen	 Reinvest profits
+ ISK	=
+ ISK.	=
+ Im Hangar und in Verkaufsorders sieht das Tool {0}, den Tresor zeigt CCP nicht.	 The tool sees {0} in the hangar and in sell orders, CCP does not show the vault.
+ In Amarr sind Verkaufssteuer und Maklergebühr bis {0} halbiert, das kannst du in den Einstellungen unter „Verkaufen“ ändern.	 In Amarr sales tax and broker's fee are halved until {0}, you can change this in the settings under “Selling”.
+ In deiner EVE-Anwendung muss dafür auch ausgewählt sein: {0}.	 Your EVE application must also have these selected: {0}.
+ Items	 items
+ Items mit „In den Bauplan“.	 using “Add to build plan”.
+ Kopiere die Preisliste neu.	 Copy the price list again.
+ Letzte Buchungen: Stand {0}.	 Latest entries: as of {0}.
+ Marge	 margin
+ Mio	 M
+ Mrd	 B
+ OR 	=
+ Ohne Preis: {0}.	 Without a price: {0}.
+ PLEX	=
+ Planeten	 planets
+ SP	=
+ Skills oder Ansehen fehlen, die Gebühren sind deshalb zu hoch angesetzt.	 Skills or standings are missing, so the fees shown are higher than your real ones.
+ Transport ist nicht enthalten, die Kosten je m³ kannst du in den Einstellungen eintragen.	 Transport is not included, you can enter the cost per m³ in the settings.
+ Transport je m³: {0}.	 Transport per m³: {0}.
+ Tsd	 K
+ Uhr	
+ Unterschied	 difference
+ Verkauft wird nur in {0}.	 Only sells in {0}.
+ Verlust: 	 Loss: 
+ Volumen: {0}	 Volume: {0}
+ Weiter	 Next
+ Zum Verkaufen lohnt es sich gerade nicht.	 Not worth selling right now.
+ an.	.
+ aus dem Bestand	 from stock
+ auswählen	: select
+ beschafft {0} von {1}, gebaut {2} von {3}	 acquired {0} of {1}, built {2} of {3}
+ cur	=
+ der Spanne	 of the range
+ eigene Käufe 	 own purchases 
+ eigene Verkäufe	 own sales
+ erledigt	 done
+ für {0}.	 for {0}.
+ hasc	=
+ in 	=
+ in deinem Bestand	 in your assets
+ in {0}	 in {0}
+ in {0} Jobs	 in {0} jobs
+ ist Lager für	 is storage for
+ je Stück	 each
+ neu an.	 again.
+ new	=
+ pro Tag	 per day
+ sell	=
+ statt 	 instead of 
+ und 	 and 
+ und steht unter „Weitere Charaktere“	 and is listed under “Characters” in the settings
+ und wofür das Material da ist	 and have the materials for
+ verkauft	 sold
+ von 	 of 
+ von {0}	 of {0}
+ von {0} Charakteren	 of {0} characters
+ von {0} im ganzen Projekt	 of {0} in the whole project
+ warn	=
+ zu je {0}	 with {0} each
+ {0} noch geprüft.	 {0} still being checked.
+"{0}" --background	=
+, Gewinn 	, profit 
+, Handel und Industrie für EVE Online. Ein Fan-Projekt. Es gehört nicht zu CCP und wird von CCP weder unterstützt noch geprüft.	, trading and industry for EVE Online. A fan project. It is not affiliated with CCP, and CCP neither supports nor reviews it.
+, ISK	=
+, Kosten unbekannt	, cost unknown
+, Seite {0} von {1}	, page {0} of {1}
+, abgemeldet	, logged out
+, als Hauptcharakter	 as main character
+, bei {0} reicht das Angebot nicht	, not enough on offer for {0}
+, bei {0} sind die Kosten unbekannt	, cost unknown for {0}
+, bei {0} unbekannt.	, unknown for {0}.
+, davon {0} ISK {1}	, {1}: {0} ISK
+, davon {0} fertig	, {0} of them finished
+, die besten {0}	, the best {0}
+, empfohlen {0} Stück	, recommended {0} units
+, es wird weiter geladen.	, still loading.
+, etwa {0} ISK pro Tag, dafür {1}{2}.	, about {0} ISK per day, but {1}{2}.
+, gerechnet für {0} von {1} Stück	, calculated for {0} of {1} units
+, geschätzt	, estimated
+, hast du	, owned
+, höchstens {0}	, at most {0}
+, melde dich an und lege eine neue Anwendung an.	, log in and create a new application.
+, nach Steuer {0} ISK	, {0} ISK after tax
+, nicht empfohlen: {0}	, not recommended: {0}
+, nächster Abruf in {0}	, next update in {0}
+, ohne Maklergebühr	, without broker fee
+, wird gerade erneuert.	, refreshing now.
+, {0} davon fertig	, {0} of them finished
+, {0} mit altem Preis	, {0} with an old price
+, {0} nachbessern	, {0} to update
+, {0} von {1} erfolgreich	, {0} of {1} successful
+. Auch möglich mit {0}	. Also possible with {0}
+. Der älteste Eintrag ist vom {0}	. The oldest entry is from {0}
+. Empfohlen wird es, wenn es auch beim üblichen Preis (mittlerer Preis der letzten 30 Tage) Gewinn bringt und verlässliche Verkaufszahlen hat.	. An item is recommended if it also makes a profit at its usual price (median price of the last 30 days) and has reliable sales figures.
+. Gestrichelt: {0} {1} ISK{2}	. Dashed: {0} {1} ISK{2}
+. Mit den Pfeiltasten lassen sich die einzelnen Tage ablesen.	. Use the arrow keys to read the individual days.
+. Nicht abgezogen.	. Not deducted.
+. Planen kannst du es trotzdem.	. You can still plan it.
+. Selbst erneuern ist ausgeschaltet.	. Automatic refresh is turned off.
+. So landet alles, was du kaufst, in 	. That way everything you buy ends up in 
+. Ändern kannst du bei einer bestehenden Order nur den Preis. Für die Reichweite „Station“ musst du sie zurückziehen und neu einstellen, das kostet die Maklergebühr noch einmal.	. On an existing order you can only change the price. For the range “Station” you have to cancel it and place it again, which costs the broker's fee once more.
+. ▲▼ {0} Ausreißer außerhalb der Skala, bis {1} ISK	. ▲▼ {0} outliers off the scale, up to {1} ISK
+1 1 260px	=
+1 Jahr	1 year
+1 Material fehlt	1 material missing
+1 kopiert den Namen, 2 den Preis, 3 die Menge der markierten Zeile, 4 die ganze Preisliste. Enter hakt sie ab und geht weiter. Die Tasten wirken nur, wenn dieses Fenster vorn ist.	1 copies the name, 2 the price, 3 the quantity of the highlighted row, 4 the whole price list. Enter ticks the row off and moves on. The keys only work while this window is in front.
+1 kopiert den Namen, 2 den Preis, 3 die Menge. Enter hakt ab und geht weiter. Die Tasten wirken nur, wenn dieses Fenster vorn ist.	1 copies the name, 2 the price, 3 the quantity. Enter ticks the item off and moves on. The keys only work while this window is in front.
+1.000 von {0}. Nutze die Suche für den Rest.	1,000 of {0}. Use the search to find the rest.
+30 Tage	30 days
+300 von {0} Items, die wertvollsten zuerst.	300 of {0} items, most valuable first.
+500 von {0}. Nutze die Suche für den Rest.	500 of {0}. Use the search to find the rest.
+7 Tage	7 days
+7 gegen 30 Tage	7 vs. 30 days
+90 Tage	90 days
+: Anwendung öffnen, Scopes ergänzen, speichern.	: open your application, add the scopes, save.
+: kaufen oder selbst bauen	: buy or build yourself
+: keine offenen Orders	: no open orders
+: {0} von {1} Seiten	: {0} of {1} pages
+; Secure	=
+<html data-server="1"	=
+ADRESSE ist ungültig	ADRESSE is invalid
+Ab diesem Tag um 11 Uhr UTC rechnet das Tool wieder mit den vollen Gebühren. CCP nennt nur sechs Monate ab dem 10.11.2026.	From 11:00 UTC on this day the tool uses the full fees again. CCP only says six months from 10 November 2026.
+Abbrechen	Cancel
+Abgebrochen	Cancelled
+Abgeholt	Delivered
+Abgelaufen seit	Expired since
+Abgelaufen: 	Expired: 
+Abgeschlossen	Completed
+Abgeschlossen in den letzten 90 Tagen ({0})	Completed in the last 90 days ({0})
+Abgezogen sind Material, Jobkosten (Kostenindex {0}{1}) und beim Verkauf {2} Vorhandenes Material und Vorprodukte zählen zum Marktpreis, so siehst du, ob sich das Bauen gegenüber dem direkten Verkauf lohnt.	Deducted are materials, job costs (cost index {0}{1}) and, when selling, {2} Materials and components you already own count at market price, so you can see whether building beats selling them directly.
+Abholen lohnt sich gerade nicht	Collecting is not worthwhile right now
+Abholen und verkaufen	Collect and sell
+Abmelden	Log out
+Accept-Language	=
+Achtung: 	Caution: 
+Achtung: Bei {0} reicht das Angebot in {1} nicht. Die Summe ist ohne {2}.	Caution: For {0} there is not enough on offer in {1}. The total does not include {2}.
+Adresse	Address
+Adresse kopieren	Copy address
+Age	=
+Agent	=
+Agent 	=
+Agent forscht	agent is researching
+Agenten	Agents
+Agenten Stufe 4	Level 4 agents
+Agenten forschen	agents are researching
+Aktualisieren	Refresh
+Aktualisiert um {0}	Updated at {0}
+Aktueller Preis	Current price
+Alle	All
+Alle Charaktere	All characters
+Alle Extraktoren laufen, der nächste noch {0}	All extractors are running, the next one for another {0}
+Alle Hubs	All hubs
+Alle Items	All items
+Alle Kategorien	All categories
+Alle Meldungen	All messages
+Alle Orders liegen gut.	All orders are in good position.
+Alle Tage, einfach halten	All days, just holding
+Alle Zahlen sind Schätzungen ohne Gewähr. Prüfe Preise im Spiel, bevor du handelst.	All figures are estimates without any guarantee. Check prices in game before you trade.
+Alle abwählen	Clear selection
+Alle als gelesen markieren	Mark all as read
+Alle als verkauft abhaken	Tick all off as sold
+Alle anzeigen	Show all
+Alle anzeigen ({0})	Show all ({0})
+Alle mit Gewinn anhaken	Tick all with a profit
+Alle wieder einblenden	Show all again
+Alle {0}	All {0}
+Alle {0} anzeigen	Show all {0}
+Alles	Everything
+Alles Weitere	Everything else
+Alles andere im Wallet	Everything else in the wallet
+Alles aus dem Bauplan ist gestartet	Everything in the build plan has been started
+Alles erledigt	All done
+Alles für Multibuy kopieren	Copy everything for Multibuy
+Alles zusammen	Everything combined
+Als Angebot zählen nur Verkaufsorders bis höchstens {0} % über dem üblichen Preis. Teurere kauft kaum jemand, sie stehen in der Aufklappzeile mit „viel zu teuer“. Üblich ist der mittlere Preis der letzten 30 Tage, bei steigenden Preisen der Durchschnitt der letzten 7 Handelstage.	Only sell orders up to {0} % above the usual price count as supply. Hardly anyone buys pricier ones, they are listed in the expanded row as “far too expensive”. Usual means the median price of the last 30 days, or the average of the last 7 trading days when prices are rising.
+Als Hauptcharakter anmelden	Log in as main character
+Als Hauptcharakter braucht er weitere Zugriffe. Melde ihn dafür neu an.	As main character it needs more access rights. Please log it in again for that.
+Als Material {0}: {1}. Vorprodukte zählen auch aus Lagern für fertige Sachen. 	As materials, {0}: {1}. Components also count from storage for finished goods. 
+Als Verkaufsorder	As a sell order
+Als Verkaufsorder in 	As a sell order in 
+Als fertig zählt dein ganzer Bestand außer Materiallagern.	All your assets except material storage count as finished goods.
+Als fertig zählt, was in deinen Lagern für fertige Sachen liegt.	Whatever is in your storage for finished goods counts as finished.
+Als schmales Fenster öffnen	Open as a narrow window
+Als verkauft abgehakt ({0})	Ticked off as sold ({0})
+Alte Preise werden zuerst neu geladen. Es fehlen noch {0}.	Old prices are being refreshed first. {0} still to go.
+Am Markt günstig kaufen	Buy cheap on the market
+Am besten	Best option
+Am günstigsten wäre {0}{1} mit zusammen {2}.	The cheapest would be {0}{1} with {2} in total.
+Amarr	=
+Andere Gebiete	Other fields
+Andere Gebiete beim selben Agenten: Die Punkte pro Tag wachsen mit dem Quadrat von Skill plus Stufe des Agenten.	Other fields with the same agent: points per day grow with the square of your skill plus the agent's level.
+Andere Ware in {0} ({1}), Herkunft unbekannt	Other goods in {0} ({1}), origin unknown
+Anfangsbestand	Starting stock
+Angebot	Supply
+Angebot in {0} reicht nicht	Not enough on offer in {0}
+Angebot reicht	Supply lasts
+Anmelden	Log in
+Anmeldung abgelaufen	Login expired
+Anmeldung automatisch übernehmen	Complete the login automatically
+Ansehen	View
+Anteil an der Maklergebühr der Order	Share of the order's broker fee
+Anzahl	Quantity
+Anzahl der Vorschläge	Number of suggestions
+Anzeige	Display
+Art der Meldungen	Type of messages
+Art der Änderung	Kind of change
+Assets	=
+Assets vom {0}.	Assets as of {0}.
+Auch Sachen aus Containern und Hangars zeigen: 	Also show items from containers and hangars: 
+Auch hier gilt: Jeder Zugriff muss in deiner EVE-Anwendung ausgewählt sein.	The same applies here: each access right must be selected in your EVE application.
+Auch keines der anderen Erze hier enthält es.	None of the other ores here contain it either.
+Auch noch nicht Baubares zeigen	Also show what you cannot build yet
+Auf deinen Planeten, Stand der letzten Änderung	On your planets, as of the last change
+Auf den Standard zurückgesetzt.	Reset to defaults.
+Auf der Seite „Wallet“ steht er immer.	It is always shown on the “Wallet” page.
+Auf dieser Seite bist du nicht am Server angemeldet. Melde dich an und starte die EVE-Anmeldung dann noch einmal.	You are not logged in to the server on this page. Log in and then start the EVE login again.
+Auf {0} laufen Extraktoren bald ab	Extractors expire soon on {0}
+Auf {0} sind Extraktoren abgelaufen	Extractors have expired on {0}
+Aufbereiten lohnt mehr	Reprocessing pays more
+Aufbereitungssteuer	Reprocessing tax
+Aufbereitungssteuer %	Reprocessing tax %
+Auffüllen kostet {0}.	Refilling costs {0}.
+Aus Lagern	From storage
+Aus Lagern verkaufen	Sell from storage
+Aus deinen Forschungspunkten möglich: 	Available from your research points: 
+Aus deinen Orders erkannt, die Buchung im Wallet folgt in bis zu einer Stunde.	Detected from your orders, the wallet entry follows within an hour.
+Aus deinen offenen Jobs. Nach dem Abholen dauert es bis zu einer Stunde, bis die Stücke im Bestand stehen.	From your open jobs. After delivery it takes up to an hour until the items appear in your assets.
+Aus dem Bauplan	From the build plan
+Aus dem Bestand	From stock
+Aus dem Erz	From the ore
+Aus den Lagern von {0}	From the storage locations of {0}
+Aus der Auswahl nehmen	Remove from selection
+Aus laufenden Jobs	From running jobs
+Ausbau {0}	Upgrade level {0}
+Ausbeute mit deinen Skills, bei {0} {1}. Implantate und die Steuer der Station fehlen. Wie EVE beim Aufbereiten genau rundet, ist nicht dokumentiert, nimm etwas mehr mit.	Yield with your skills, for {0} {1}. Implants and the station's tax are not included. How exactly EVE rounds when reprocessing is not documented, so bring a little extra.
+Ausbeute {0}	Yield {0}
+Ausbeute: Bei Modulen, Schiffen und allem anderen außer Erz und Eis zählt nur der Skill Scrapmetal Processing, bei dir ergibt das {0}. Bei Erz und Eis zählen die Aufbereitungsskills. Implantate sind nicht eingerechnet.	Yield: for modules, ships and everything else except ore and ice only the skill Scrapmetal Processing counts, which gives you {0}. For ore and ice the reprocessing skills count. Implants are not included.
+Ausfuhrzoll	Export tax
+Ausgaben für Käufe	Spent on purchases
+Ausgangspunkt	Starting point
+Ausgeblendete Items	Hidden items
+Ausgewählt: {0}	Selected: {0}
+Auswahl leeren	Clear selection
+Auswählen kannst du sie auf 	You can select them at 
+Authorization	=
+Automatisch geht es nur, wenn du die Seite unter {0} öffnest. Hier meldest du dich von Hand an. Soll es unter dieser Adresse gehen, schalte es aus und wieder ein.	This only works automatically if you open the page at {0}. Here you log in manually. If it should work at this address, switch it off and on again.
+Außerhalb der Rollen: {0} hat eine offene Order.	Outside the roles: {0} has one open order.
+Außerhalb der Rollen: {0} hat einen fertigen Job.	Outside the roles: {0} has one finished job.
+Außerhalb der Rollen: {0} hat {1} fertige Jobs.	Outside the roles: {0} has {1} finished jobs.
+Außerhalb der Rollen: {0} hat {1} offene Orders.	Outside the roles: {0} has {1} open orders.
+Azbel	=
+Bau 	Build 
+Baubar	Buildable
+Bauen	Building
+Bauen lohnt sich gerade nicht	Building is not worth it right now
+Bauen, Stück	Build, units
+Baukosten je Stück	Build cost per unit
+Baukosten je Stück im Bauplan	Build cost per unit in the build plan
+Baukosten je Stück, wenn du heute neu baust	Build cost per unit if you rebuild today
+Baukosten unbekannt	Build cost unknown
+Baumansicht	Tree view
+Bauort beachten	Check the build location
+Bauplan	Build plan
+Baust du selbst	You build this yourself
+Baust du selbst ({0})	You build these yourself ({0})
+Bausystem	Build system
+Bausystem einstellen	Set your build system
+Bauzeit	Build time
+Bearer {0}	=
+Bedarf	Demand
+Beenden	Quit
+Behalten und abmelden	Keep and log out
+Bei 1 Item sind die Baukosten unbekannt, es fehlt in dieser Rechnung.	The build cost of 1 item is unknown, it is missing from this calculation.
+Bei Kopien aus einer Invention sind Datacores, Decryptor und die Jobs für Kopie und Invention je Lauf eingerechnet, samt erwarteten Fehlversuchen. 	For invented copies, datacores, decryptor and the copying and invention jobs are included per run, along with expected failures. 
+Bei Planeten-Fabriken ist die Dauer die Arbeitszeit einer einzelnen Fabrik.	For planetary factories, the duration is the working time of a single factory.
+Bei dir forscht gerade kein Agent	No agent is researching for you right now
+Bei einer Kauforder ist das ISK gebunden, bis sie erfüllt ist. „Ohne Verlust ab“ gilt für den Verkauf mit einer Verkaufsorder am gewählten Ort.	With a buy order the ISK is tied up until it is filled. “No loss from” applies to selling with a sell order at the chosen place.
+Bei einer Verkaufsorder gehen ab: {0} Beim Sofortverkauf entfällt die Maklergebühr. Dafür zählen nur Kauforders in der Hub-Station oder für die ganze Region.	Deducted for a sell order: {0} Instant sales have no broker's fee. They only count buy orders in the hub station or covering the whole region.
+Bei manchen Kopien sind die Kosten der Invention unbekannt. 	For some copies the invention cost is unknown. 
+Bei {0}	With {0}
+Bei {0} Items mit Gewinn ist der Blueprint-Preis unbekannt, meist gibt es sie nur als Kopie über Verträge. Du findest sie unter „Alle anzeigen“.	For {0} profitable items the blueprint price is unknown, usually they are only available as copies via contracts. You will find them under “Show all”.
+Bei {0} Items sind die Baukosten unbekannt, sie fehlen in dieser Rechnung.	The build cost of {0} items is unknown, they are missing from this calculation.
+Bei {0} von {1} verkauften Stück ist der Einkauf unbekannt, etwa selbst Gebautes oder Beute. Sie fehlen im Gewinn.	For {0} of {1} units sold the purchase is unknown, for example things you built or looted. They are missing from the profit.
+Bei üblichem Handel weg	Sold at usual trading in
+Beides in den Bauplan	Add both to build plan
+Bereit	Ready
+Bergung	Salvage
+Beschaffen	Acquire
+Bestand	Stock
+Bestand 	Assets 
+Bestand danach	Stock afterwards
+Bestand eintragen	Enter stock
+Bestand korrigieren	Correct stock
+Bestand passt nicht mehr, bitte prüfen. Im Hangar und in Orders liegt mehr, als das Tool gezählt hat. Käufe und Verkäufe kommen bis zu eine Stunde später an.	The stock no longer matches, please check. There is more in the hangar and in orders than the tool has counted. Purchases and sales arrive up to an hour late.
+Bestand und Grenzen ändern	Change stock and limits
+Beste Kauforder {0} ISK, deine Grenze {1} ISK	Best buy order {0} ISK, your limit {1} ISK
+Beta	=
+Betrag, ISK	Amount, ISK
+Bezahlt nach	Paid off after
+Bindet	Ties up
+Bis alles fertig ist, dauert es mindestens {0}. Vorprodukte laufen zuerst, alles andere gleichzeitig, wenn genug Slots frei sind.	It takes at least {0} until everything is finished. Components run first, everything else in parallel if enough slots are free.
+Bis dahin sind die Jobkosten geschätzt.	Until then job costs are estimated.
+Bis zu 5 %. Sie sinkt mit gutem Ansehen bei der Corporation der Station, ab 6,67 ist sie 0.	Up to 5 %. It drops with good standing with the station's corporation and is 0 from 6.67.
+Bisher gefördert	Extracted so far
+Bitte abholen	Please deliver
+Bitte einmal neu anmelden	Please log in once more
+Bitte gib das Ende des Rabatts in Amarr als Datum an.	Please enter the end of the Amarr discount as a date.
+Bitte gib eine ganze Zahl von 1 bis 1.000.000 Läufen ein.	Please enter a whole number of runs from 1 to 1,000,000.
+Bitte gib eine ganze Zahl von 1 bis 100.000 Stück ein.	Please enter a whole number from 1 to 100,000 units.
+Bitte gib mindestens 1 Lauf ein oder entferne den Eintrag.	Please enter at least 1 run or remove the entry.
+Bitte melde dich wieder am Server an.	Please log in to the server again.
+Bitte prüfe die Angabe zu den Blueprints.	Please check the blueprint setting.
+Bitte prüfe die Angabe zu laufenden Items.	Please check the setting for running items.
+Bitte prüfe die Angabe zum Bauplan.	Please check the build plan setting.
+Bitte prüfe die Angabe zum Rabatt in Amarr.	Please check the setting for the Amarr discount.
+Bitte prüfe die Angabe zur Invention.	Please check the invention setting.
+Bitte prüfe die Angabe zur Übersicht.	Please check the overview setting.
+Bitte prüfe die Angaben in den Einstellungen.	Please check your entries in the settings.
+Bitte prüfe die Vorprodukte.	Please check the components.
+Bitte prüfe die ausgeblendeten Items.	Please check the hidden items.
+Bitte wähle 1 bis {0} Items aus.	Please select 1 to {0} items.
+Bitte wähle Station oder Anlage neu aus.	Please select the station or structure again.
+Bitte wähle aus, welches Material zählt.	Please choose which materials count.
+Bitte wähle das Bausystem neu aus.	Please select the build system again.
+Bitte wähle die Station neu aus.	Please select the station again.
+Bitte wähle eine Station mit Fertigung in {0} oder eine Spielerstruktur.	Please choose a station with manufacturing in {0} or a player structure.
+Bitte wähle mindestens einen Hub zum Verkaufen.	Please choose at least one hub to sell in.
+Bitte wähle, wo du Material kaufst.	Please choose where you buy materials.
+Bitte wählen	Please choose
+Bleibt je Stück nach Gebühren	Left per unit after fees
+Bleibt nach Gebühren	Left after fees
+Bleibt pro Stück	Left per unit
+Bleibt pro Tag	Left per day
+Bleibt pro Tag übrig	Surplus per day
+Blueprint	=
+Blueprint fehlt	Blueprint missing
+Blueprint fehlt dir	You lack the blueprint
+Blueprint gerade nicht nutzbar	Blueprint not usable right now
+Blueprint in Benutzung	Blueprint in use
+Blueprint in Benutzung bis {0}	Blueprint in use until {0}
+Blueprint in Benutzung, der Job ist noch nicht abgeholt	Blueprint in use, the job has not been delivered yet
+Blueprint kaufen	Buy blueprint
+Blueprint liegt nicht im Bausystem	Blueprint is not in the build system
+Blueprint liegt woanders	Blueprint is elsewhere
+Blueprint und Skill vorhanden	Blueprint and skill available
+Blueprint-Kopie ohne Läufe	Blueprint copy without runs
+Blueprint-Kopien, nur über Verträge verkäuflich	Blueprint copies, sellable via contracts only
+Blueprints	=
+Braucht dein Bauplan	Needed by your build plan
+Braucht von außen pro Tag	Needs from outside per day
+CCP erneuert die Daten alle fünf Minuten. Fertige Jobs belegen ihren Slot, bis du sie abholst. Die Zahl der Slots kommt aus deinen Skills.	CCP refreshes the data every five minutes. Finished jobs occupy their slot until you deliver them. The number of slots comes from your skills.
+CCP hat die Anmeldung abgelehnt, weil ein angekreuzter Zugriff in deiner EVE-Anwendung nicht ausgewählt ist. Wähle ihn dort aus oder nimm hier den Haken weg und melde dich noch einmal an. Neu seit Version 0.23 ist der Zugriff auf dein Wallet: esi-wallet.read_character_wallet.v1.	CCP rejected the login because an access right you ticked is not selected in your EVE application. Select it there, or untick it here and log in again. New since version 0.23 is access to your wallet: esi-wallet.read_character_wallet.v1.
+CCP hat eine Anmeldung für einen anderen Charakter geschickt.	CCP sent a login for a different character.
+CCP hat keinen Kontostand geschickt.	CCP did not send a balance.
+CCP hat zur Erweiterung Fractured Skies Verkaufssteuer und Maklergebühr in Amarr VIII (Oris) - Emperor Family Academy für sechs Monate halbiert. Eine Maklergebühr, die du unten selbst einträgst, wird nicht halbiert.	With the Fractured Skies expansion CCP halved sales tax and broker's fee at Amarr VIII (Oris) - Emperor Family Academy for six months. A broker's fee you enter yourself below is not halved.
+CCP liefert Käufe und Verkäufe bis zu einer Stunde verzögert. Über deine offenen Orders merkt das Tool es meist nach etwa 20 Minuten.	CCP delivers purchases and sales up to an hour late. Through your open orders the tool usually notices after about 20 minutes.
+Cache-Control	=
+Cargo	=
+Charakter	Character
+Charakterdaten {0}vom {1}	Character data {0}as of {1}
+Charaktere	Characters
+Client ID	=
+Client ID ändern	Change Client ID
+Container	=
+Container dort zählen mit. Ohne gewähltes Bausystem entfällt die Prüfung.	Containers there are included. Without a build system this check is skipped.
+Container werden geladen …	Loading containers …
+Content-Disposition	=
+Content-Type	=
+Cookie	=
+Corporation	=
+Dafür ausgegeben	Spent on it
+Dafür braucht das Tool einen weiteren Zugriff, der nur lesen darf. Alles andere läuft auch ohne.	The tool needs one more read-only access right for this. Everything else works without it.
+Dafür fehlen Preise oder es gibt zu wenig Handel.	Prices are missing for this, or there is too little trading.
+Dafür gibt es hier gerade keine passende Kauforder.	There is no matching buy order here right now.
+Dafür gibt es noch keine Verkaufszahlen.	There are no sales figures for this yet.
+Dafür hast du keinen eigenen Blueprint.	You do not own a blueprint for this.
+Dafür hat noch kein Charakter den Zugriff erlaubt.	No character has granted access for this yet.
+Dafür ist hier kein Preis bekannt.	No price is known for this here.
+Dafür reicht dein Material{0} nicht einmal für einen Lauf. 	Your materials{0} are not even enough for a single run of these. 
+Damit bleiben nur {0}, das sind {1} weniger als dein Mindestbestand.	That leaves only {0}, which is {1} less than your minimum stock.
+Danach	After that
+Danach Maklergebühren	Then broker fees
+Danach darf das Tool deine Industriejobs lesen. Es kann keine starten oder abholen.	The tool can then read your industry jobs. It cannot start or deliver any.
+Dann musst du nach der Anmeldung bei EVE keine Adresse mehr kopieren. Trage dafür zuerst diese Adresse in deiner Anwendung bei CCP als weitere Callback-Adresse ein, die bisherige bleibt stehen:	You then no longer have to copy an address after logging in to EVE. First add this address to your application at CCP as an additional callback URL, the existing one stays:
+Dann wächst das Kontingent ab jetzt um Gewinne aus dem Handel und schrumpft um Verluste, soweit der Einkauf im Wallet bekannt ist.	From now on the budget then grows with trading profits and shrinks with losses, as far as the purchase is known from the wallet.
+Das Budget reicht nicht für ein PLEX.	The budget is not enough for one PLEX.
+Das Günstigere	Whichever is cheaper
+Das Kassenbuch darin ist ungültig.	The ledger in it is invalid.
+Das Kassenbuch ist nicht nutzbar: {0}	The ledger cannot be used: {0}
+Das Kontingent ist ungültig.	The budget is invalid.
+Das Material dafür gibt es im Einkaufshub gerade nicht.	The materials for this are not available in the purchase hub right now.
+Das Material dafür ist da. Der Gewinn zählt nur das fertige Item, nicht die Zeit für das Vorprodukt.	You have the materials for this. The profit only counts the finished item, not the time for the component.
+Das Passwort ließ sich nicht speichern.	The password could not be saved.
+Das Passwort muss mindestens 10 Zeichen haben.	The password must have at least 10 characters.
+Das Passwort stimmt nicht.	The password is wrong.
+Das Spiel schlägt eigene Preise vor. Übernimm deshalb im Verkaufsfenster links oben die Preise aus der Zwischenablage und prüfe sie, bevor du verkaufst.	The game suggests its own prices. So import the prices from the clipboard at the top left of the sell window and check them before you sell.
+Das Tool antwortet nicht. Falls es beendet ist, starte es über das Startmenü. Diese Seite verbindet sich dann selbst.	The tool is not responding. If it was closed, start it from the Start menu. This page then reconnects by itself.
+Das Tool erstellt nur Listen und stellt keine Orders ein. Der Kaufpreis von Blueprints ist nicht enthalten.	The tool only creates lists and does not place orders. The purchase price of blueprints is not included.
+Das Tool hat Käufe, Verkäufe und Meldungen von {0} gespeichert. Was soll damit passieren? Meldest du dich später wieder an, geht es mit behaltenen Daten weiter.	The tool has stored purchases, sales and messages of {0}. What should happen to them? If you keep them, everything continues when you log in again.
+Das Tool ist beendet. Du kannst diesen Tab schließen.	The tool has quit. You can close this tab.
+Das Tool ist gerade beschäftigt. Bitte versuche es gleich noch einmal, es wurde nichts geändert.	The tool is busy right now. Please try again in a moment, nothing was changed.
+Das Tool ist noch in der Beta-Phase: Fehler sind möglich, und es ändert sich noch viel.	The tool is still in beta: bugs are possible and a lot will still change.
+Das Tool rechnet mit weniger PLEX, als im Hangar und in Orders zu sehen sind.	The tool counts fewer PLEX than can be seen in the hangar and in orders.
+Das Wallet von {0} ist gerade nicht erreichbar, das Tool versucht es weiter. {1}	The wallet of {0} cannot be reached right now, the tool keeps trying. {1}
+Das Wallet wird geladen …	Loading the wallet …
+Das erste Stück musst du schon haben	You must already have the first unit
+Das geht nicht.	That is not possible.
+Das gibt es auf dem Server nicht.	That is not available on the server.
+Das ist der niedrigste Preis, den du für diese Menge brauchst.	This is the lowest price you need for this quantity.
+Das ist eine schwache Prüfung: ein einziger Verlauf seit {0}, und die Tage überschneiden sich. Als Rat zeigt das Tool die Regel nur, wenn beide Lagen mindestens {1}-mal getrennt vorkamen und der Preis danach jedes Mal besser lief als beim einfachen Halten. Gebühren sind nicht abgezogen.	This is a weak check: a single price history since {0}, and the days overlap. The tool only shows the rule as advice if both positions occurred separately at least {1} times and did better than just holding over every period. Fees are not deducted.
+Das ist mehr, als in deinem PLEX-Kontingent noch frei ist: {0}.	That is more than is still free in your PLEX budget: {0}.
+Das ist nicht die richtige Adresse. Sie beginnt mit {0}?code=	This is not the right address. It starts with {0}?code=
+Das ist noch nicht baubar. Alles dazu steht unter „Ganzer Markt“.	You cannot build this yet. Details are under “Whole market”.
+Das ist schon die höchste Stufe.	This is already the highest tier.
+Das sieht nicht nach einer Client ID aus.	That does not look like a Client ID.
+Das sind	That is
+Das sind deine 	These are your 
+Das steht schon wieder im Bauplan oder ist zu lange her.	This is already back in the build plan or too long ago.
+Datacore	=
+Datacores	=
+Datacores abholen: etwa {0} ISK Gewinn	Collect datacores: about {0} ISK profit
+Datacores in der Übersicht ab ISK Gewinn	Show datacores in the overview from this ISK profit
+Datacores und Relikte	Datacores and relics
+Datacores vom Agenten möglich	Datacores available from agent
+Datei oder Übertragung fehlgeschlagen: {0}	File or transfer failed: {0}
+Daten einspielen	Restore data
+Daten sichern	Back up data
+Daten sichern und umziehen	Back up and move data
+Daten von {0} löschen	Delete data of {0}
+Daten werden geladen. Beim ersten Mal kommen auch die Blueprint-Daten von CCP dazu, das kann etwas dauern.	Loading data. The first time this includes the blueprint data from CCP, which can take a while.
+Dauer	Duration
+Dauert	Takes
+Davon an Kauforders, geschätzt	Of that to buy orders, estimated
+Davon an Verkaufsorders, geschätzt	Of that from sell orders, estimated
+Davon baust du {0} in diesem Plan. Sie sind abgezogen.	You build {0} of these in this plan. They are deducted.
+Davon gibt es in {0} gerade nicht genug: {1}. Der Gewinn ist deshalb offen.	There is not enough of these in {0} right now: {1}. The profit is therefore unknown.
+Davon ging nichts weg	None of it was filled
+Davon im Materiallager	Of that in material storage
+Davon verkaufen	Sell
+Davon zu kaufen in {0}	Of that to buy in {0}
+Dazu Einträge mit unbekannten Jobkosten. 	Plus entries with unknown job costs. 
+Dazu Invention und Kopien für {0} ISK, zu heutigen Preisen. 	Plus invention and copies for {0} ISK at today's prices. 
+Dazu gibt es nichts Neues.	Nothing new for this filter.
+Dazu gibt es nichts, was man herstellen kann.	There is nothing buildable matching this.
+Dazu oder weg (+/−)	Add or remove (+/−)
+Dazu pro Tag: 	In addition per day: 
+Dein Bauplan braucht davon {0}.	Your build plan needs {0} of these.
+Dein Bausystem ist nicht eingestellt, die Jobkosten sind geschätzt. 	Your build system is not set, job costs are estimated. 
+Dein Blueprint	Your blueprint
+Dein Durchschnittspreis	Your average price
+Dein Einkauf, mit Gebühr	Your purchase, incl. fee
+Dein Materiallager	Your material storage
+Dein PLEX-Kontingent reicht dafür nicht, es fehlen {0}.	Your PLEX budget is not enough for that, {0} missing.
+Dein Skill	Your skill
+Deine Auswahl ist abgearbeitet.	Your selection is done.
+Deine Blueprints brauchen das als Material. Verkaufe es nur, wenn du es dafür nicht mehr willst.	Your blueprints need this as a material. Only sell it if you no longer want it for that.
+Deine Daten bleiben auf diesem Gerät. Das Tool spricht nur mit den Servern von CCP: Anmeldung, Spieldaten und Item-Bilder.	Your data stays on this device. The tool only talks to CCP's servers: login, game data and item images.
+Deine Forschungsagenten einbeziehen	Include your research agents
+Deine Kopien haben nicht mehr Läufe	Your copies have no more runs
+Deine Materiallager	Your material storages
+Deine Order ist vorn	Your order is in front
+Deine Order ist vorn, der Preis kann bleiben.	Your order is in front, the price can stay.
+Deine Orders decken den Markt schon ab, übrig bleibt der eigene Bedarf.	Your orders already cover the market, what remains is your own demand.
+Deine PLEX-Orders	Your PLEX orders
+Deine Planeten einbeziehen	Include your planets
+Deine Planeten liefern etwa {0}.	Your planets supply about {0}.
+Deine Planeten liefern {0}	Your planets supply {0}
+Deine freien Kopien reichen nur für {0}	Your free copies only cover {0}
+Deine freien Kopien reichen nur für {0} Läufe.	Your free copies only cover {0} runs.
+Deine freien Kopien reichen nur für {0}.	Your free copies only cover {0}.
+Deine geplanten und ausgewählten Jobs brauchen {0} als Vorprodukt.	Your planned and selected jobs need {0} as a component.
+Deine laufenden Jobs kennt das Tool noch nicht, alle Slots zählen als frei.	The tool does not know your running jobs yet, all slots count as free.
+Deine neuen Orders kennt das Tool erst, wenn CCP die Liste erneuert. Das dauert bis zu 20 Minuten.	The tool only sees your new orders once CCP refreshes the list. That takes up to 20 minutes.
+Demnächst fertig	Finished soon
+Den Blueprint bietet gerade niemand am Markt an und erfinden lässt er sich nicht oder nicht zu bekannten Preisen. Kopien gibt es oft nur über Verträge. Der Gewinn ist deshalb ohne Blueprint-Kosten gerechnet.	Nobody is offering this blueprint on the market right now, and it cannot be invented, or not at known prices. Copies are often only available via contracts. The profit is therefore calculated without blueprint cost.
+Den Tresor teilt sich ein Account, das Tool führt den Bestand über alle Charaktere zusammen. Er beginnt mit deinem Eintrag, dazu kommen Käufe und Verkäufe danach aus dem Wallet. CCP liefert sie bis zu eine Stunde später.	An account shares its vault, the tool keeps one stock across all characters. It starts with your entry, then purchases and sales from the wallet are added. CCP delivers them up to an hour late.
+Der Anteil je Item	The share per item
+Der Bauort bestimmt Kostenindex, Boni und was dort gebaut werden darf. Bausystem und Kostenindex kommen von CCP.	The build location determines the cost index, bonuses and what may be built there. System and cost index come from CCP.
+Der Bauplan gehört zu {0}. Was andere Charaktere bauen, hakt das Tool hier nicht ab, denn die Ware liegt dann in deren Bestand.	The build plan belongs to {0}. What other characters build is not ticked off here, because the goods then end up in their assets.
+Der Bauplan ist noch leer. Übernimm unter 	The build plan is still empty. Add items from 
+Der Bedarf wird durchgerechnet …	Calculating demand …
+Der Bestand steckt in „Daten sichern“. Löschst du die Wallet-Daten eines Charakters, bleiben Mengen und Preise hier ohne seinen Namen stehen.	The stock is included in “Back up data”. If you delete the wallet data of a character, quantities and prices stay here without its name.
+Der Bestand von {0} fehlt, solange die Anmeldung abgelaufen ist.	Stock of {0} is missing while the login is expired.
+Der Betrag muss zwischen 0 und 1 Billion ISK liegen.	The amount must be between 0 and 1 trillion ISK.
+Der Blueprint liegt in 	The blueprint is in 
+Der Browser hat das Fenster blockiert. Erlaube Pop-ups für diese Seite.	The browser blocked the window. Allow pop-ups for this page.
+Der Browser lässt das Kopieren nicht zu. Der Text ist markiert, drücke Strg+C.	The browser does not allow copying. The text is selected, press Ctrl+C.
+Der Durchschnittspreis enthält die Maklergebühr, wenn ein Kauf zu einer bekannten Kauforder gehört. Sofortkäufe kosten keine. Verkäufe ändern ihn nicht. Die Seite „Wallet“ rechnet anders, dort gilt das zuerst Gekaufte als zuerst verkauft.	The average price includes the broker fee if a purchase belongs to a known buy order. Buying immediately costs none. Sales do not change it. The “Wallet” page calculates differently, there what was bought first counts as sold first.
+Der Einrichtungscode stimmt nicht.	The setup code is wrong.
+Der Gewinn gilt nur für die Stück mit bekanntem Einkauf.	The profit only covers the units with a known purchase.
+Der Gewinn pro Tag gilt für einen Produktionsslot und höchstens {0} der Verkäufe in der Region.	Profit per day is for one manufacturing slot and at most {0} of the sales in the region.
+Der Handel wird durchgerechnet …	Calculating trades …
+Der Hub	The hub
+Der Hub ist ungültig.	The hub is invalid.
+Der Kontostand ist kleiner als der Rest des Kontingents, deshalb zählt er.	The balance is smaller than the rest of the budget, so the balance counts.
+Der Kontostand ist nicht bekannt und begrenzt hier nichts.	The balance is not known and does not limit anything here.
+Der Kostenbonus der Rigs muss zwischen 0 und 50 % liegen.	The rigs' cost bonus must be between 0 and 50 %.
+Der Listenpreis ist der günstigste laufende Preis, höchstens aber der Durchschnitt der letzten Tage. Üblich ist der mittlere Preis der letzten 30 Tage. Die Dauer rechnet mit {0} Marktanteil.	The list price is the cheapest current price, but at most the average of the last few days. Usual means the median price of the last 30 days. The duration assumes a market share of {0}.
+Der Login ließ sich nicht verschlüsseln.	The login could not be encrypted.
+Der Login-Token hat unerwartete Angaben: {0}	The login token contains unexpected data: {0}
+Der Login-Token ist nicht lesbar.	The login token is not readable.
+Der Markt nimmt die Menge bei deinem Marktanteil nicht sicher ab oder die Zahlen sind wenig verlässlich.	The market may not absorb this amount at your market share, or the figures are not very reliable.
+Der Markt wird durchgerechnet …	Calculating the market …
+Der Marktanteil muss zwischen 1 und 100 % liegen.	The market share must be between 1 and 100 %.
+Der Materialbonus der Rigs muss zwischen 0 und 10 % liegen.	The rigs' material bonus must be between 0 and 10 %.
+Der Mindestbestand ist ungültig.	The minimum stock is invalid.
+Der Mindestgewinn muss zwischen 0 und 1 Billion ISK liegen.	The minimum profit must be between 0 and 1 trillion ISK.
+Der Name {0} ist auf diesem Server nicht erlaubt. Trage ihn in {1} unter NAMEN ein.	The name {0} is not allowed on this server. Add it to {1} under NAMEN.
+Der Preis	The price
+Der Preis ist gerade hoch. Dein Mindestbestand geht trotzdem vor.	The price is high right now. Your minimum stock still comes first.
+Der Preis liegt {0} % unter dem üblichen	The price is {0} % below the usual price
+Der Preis liegt {0} % über dem üblichen, der Verkauf kann dauern	The price is {0} % above the usual price, selling may take a while
+Der Preis liegt {0} der letzten 90 Tage	The price is {0} of the last 90 days
+Der Preis stammt aus deiner letzten Kauforder. Was du wirklich bezahlt hast, ist für dieses Item nicht bekannt.	The price comes from your last buy order. What you really paid for this item is not known.
+Der Preis von {0} hat sich seit dem Kopieren geändert.	The price of {0} has changed since you copied it.
+Der Preis zum Kopieren liegt eine Stufe unter der günstigsten fremden Verkaufsorder im Hub. Liegt einer deiner Charaktere vorn, ist es sein Preis. EVE erlaubt höchstens vier gültige Stellen.	The price to copy is one tick below the cheapest sell order by others in the hub. If one of your characters is in front, it is that character's price. EVE allows at most four significant digits.
+Der Reihe nach	One by one
+Der Reihe nach mit neuem Preis zum Kopieren.	One by one, with the new price ready to copy.
+Der Server ist gerade nicht erreichbar.	The server cannot be reached right now.
+Der Server ist gerade nicht erreichbar. Kopiere die Adresse und füge sie gleich auf der Seite deines Servers ein.	The server cannot be reached right now. Copy the address and paste it on your server's page shortly.
+Der Sofortverkauf bringt gerade {0} ISK mehr.	Selling instantly brings {0} ISK more right now.
+Der Verkauf ist vorsichtig zum üblichen Tageshöchstpreis gerechnet, die Orders liegen gerade höher.	The sale is calculated conservatively at the usual daily high, the orders are higher right now.
+Der Zeitbonus der Rigs muss zwischen 0 und 60 % liegen.	The rigs' time bonus must be between 0 and 60 %.
+Der Zeitraum muss zwischen 1 und 90 Tagen liegen.	The period must be between 1 and 90 days.
+Der Zoll muss zwischen 0 und 100 % liegen.	The customs tax must be between 0 and 100 %.
+Der kleinste Gewinn muss zwischen 0 und 1 Billion ISK liegen.	The smallest profit must be between 0 and 1 trillion ISK.
+Der nächste Extraktor läuft noch {0}	The next extractor runs for another {0}
+Deutsch	German
+Die Adresse des Servers darf sich danach nicht mehr ändern. Stell sie im Router oder in Proxmox fest ein. Nimmt CCP die Adresse nicht an, lass das hier aus und melde dich weiter von Hand an.	The server's address must not change afterwards. Set a fixed one in your router or in Proxmox. If CCP does not accept the address, leave this off and keep logging in manually.
+Die Anmeldung ist abgelaufen.	The login has expired.
+Die Anmeldung ist abgelaufen. Bitte melde dich neu an.	Your login has expired. Please log in again.
+Die Anmeldung ist abgelaufen. Bitte starte sie noch einmal.	The login has expired. Please start it again.
+Die Anmeldung ist abgelaufen. Melde den Charakter in den 	The login has expired. Log the character in under 
+Die Anmeldung läuft auf der Seite von CCP. Das Tool sieht dein Passwort nicht.	You log in on CCP's own page. The tool never sees your password.
+Die Anmeldung von {0} ist abgelaufen.	The login of {0} has expired.
+Die Anmeldung wird übernommen …	Completing the login …
+Die Anmeldung wurde abgebrochen. {0}	The login was cancelled. {0}
+Die Anzahl der Vorschläge muss eine ganze Zahl von 1 bis 50 sein.	The number of suggestions must be a whole number from 1 to 50.
+Die Aufbereitungssteuer muss zwischen 0 und 100 % liegen.	The reprocessing tax must be between 0 and 100 %.
+Die Ausbeute folgt der Formel, die CCP für Extraktoren veröffentlicht hat. Gerechnet ist mit dem Durchschnitt über das ganze Programm. Abgelaufene Extraktoren zählen nicht mit.	The yield follows the formula CCP published for extractors. It uses the average over the whole program. Expired extractors do not count.
+Die Baukosten gelten für heute: Material zum Marktpreis im Einkaufshub, Jobkosten und die ME deines günstigsten eigenen Blueprints, bei T2 dazu Invention und Kopien. Hast du das Item laut Wallet gekauft, zählt dieser Preis zuerst. Ohne eigenen Blueprint bleiben sie unbekannt. „Jetzt verkaufen“ oder „Warten“ hängt nicht von den Baukosten ab.	Build costs are for today: materials at market price in the purchase hub, job costs and the ME of your cheapest own blueprint, plus invention and copies for T2. If you bought the item according to the wallet, that price comes first. Without your own blueprint they remain unknown. “Sell now” or “Wait” does not depend on the build cost.
+Die Callback-Adresse steht fest in der Einstellungsdatei des Servers: 	The callback URL is fixed in the server's configuration file: 
+Die Callback-Adresse steht fest in {0}. Dort kannst du sie ändern.	The callback URL is fixed in {0}. You can change it there.
+Die Datei enthält Marktdaten, Einstellungen, Bauplan, Projekte, deine Lager, die Rollen, den PLEX-Bestand, das Handelskontingent und die Käufe, Verkäufe und Buchungen aus dem Wallet, jeweils mit den Nummern deiner Charaktere. Bewahre sie also gut auf. Anmeldung und Passwort sind nie dabei.	The file contains market data, settings, build plan, projects, your storage locations, the roles, the PLEX stock, the trading budget and the purchases, sales and journal entries from the wallet, each with the ID numbers of your characters. So keep it safe. Login and password are never included.
+Die Daten ließen sich gerade nicht neu laden, das Tool versucht es weiter. 	The data could not be refreshed right now, the tool keeps trying. 
+Die Daten ließen sich nicht laden, das Tool versucht es weiter.	The data could not be loaded, the tool keeps trying.
+Die Daten von {0} sind gerade nicht verfügbar, das Tool versucht es weiter. {1}	The data of {0} is not available right now, the tool keeps trying. {1}
+Die Empfehlungen werden noch geladen.	Recommendations are still loading.
+Die Gewinne lassen sich nicht einfach zusammenzählen, denn mehrere Funde können dieselben Kauforders brauchen.	The profits cannot simply be added up, because several finds may need the same buy orders.
+Die Grundausbeute muss zwischen 1 und 100 % liegen.	The base yield must be between 1 and 100 %.
+Die Handelsware ließ sich gerade nicht laden, das Tool versucht es weiter. 	Trade goods could not be loaded just now, the tool keeps trying. 
+Die Jobkosten sind unbekannt, der Gewinn ist ohne sie gerechnet.	Job costs are unknown, the profit is calculated without them.
+Die Jobkosten sind unbekannt.	Job costs are unknown.
+Die Jobs ließen sich gerade nicht neu laden, das Tool versucht es weiter. 	The jobs could not be refreshed right now, the tool keeps trying. 
+Die Kopie stammt nach ME und TE aus einer Invention mit {0}.{1} Eingerechnet sind alle erwarteten Fehlversuche.	Judging by ME and TE, the copy was invented with {0}.{1} All expected failures are included.
+Die Kopie stammt nach ME und TE aus einer Invention ohne Decryptor. Eingerechnet sind alle erwarteten Fehlversuche.	Judging by ME and TE, the copy was invented without a decryptor. All expected failures are included.
+Die Kosten der Invention sind unbekannt und fehlen in der Rechnung: Der Einkaufshub bietet nicht alles dafür an.	The invention cost is unknown and missing from the calculation: the purchase hub does not offer everything needed for it.
+Die Kosten für Invention und Kopien fehlen. Du hast sie in den Einstellungen ausgeschaltet.	Costs for invention and copies are missing. You switched them off in the settings.
+Die Listen für Multibuy enthalten die angezeigten Funde. Funde, die sich Kauforders mit einem besseren teilen, fehlen darin.	The Multibuy lists contain the finds shown. Finds that share buy orders with a better one are left out.
+Die Läufe reichen so weit wie dein Material. Was laufende Jobs verbraucht haben oder dein Bauplan schon braucht, zählt nicht als frei. Bruchteile eines Laufs gibt es nicht.	Runs go as far as your materials. Whatever running jobs have used or your build plan already needs does not count as free. There are no fractions of a run.
+Die Maklergebühr muss zwischen 0 und 100 % liegen, leer heißt berechnet.	The broker's fee must be between 0 and 100 %, empty means calculated.
+Die Marktdatenbank darin ist ungültig ({0}).	The market database in it is invalid ({0}).
+Die Marktdatenbank ist nicht lesbar: {0}	The market database is not readable: {0}
+Die Marktdatenbank ist nicht nutzbar, das Tool läuft ohne sie weiter: {0}	The market database is not usable, the tool continues without it: {0}
+Die Marktdatenbank ließ sich nicht austauschen. Es wurde nichts geändert.	The market database could not be replaced. Nothing was changed.
+Die Marktdatenbank ließ sich nicht beschreiben: {0}	The market database could not be written: {0}
+Die Marktdatenbank ließ sich nicht sichern: {0}	The market database could not be backed up: {0}
+Die Marktdatenbank war defekt. Sie heißt jetzt {0}.db, das Tool sammelt neu.	The market database was corrupt. It is now called {0}.db, the tool starts collecting again.
+Die Marktpreise werden noch geladen.	Market prices are still loading.
+Die Materialkosten müssen mindestens 1 ISK sein, leer heißt ohne Grenze.	The material value must be at least 1 ISK, empty means no limit.
+Die Menge ist höchstens das, was nach dem Zurücklegen für den Bauplan frei ist.	The quantity is at most what is free after setting items aside for the build plan.
+Die Menge ist ungültig.	The quantity is invalid.
+Die Menge kommt nicht aus der Liste. Bei {0} musst du sie im Spiel ändern. Achte auf die Hinweise in den Zeilen unten.	The list does not contain quantities. You have to change them in the game for {0}. See the notes in the rows below.
+Die Mindestmarge muss zwischen 0 und 1.000 % liegen.	The minimum margin must be between 0 and 1,000 %.
+Die Order ist weg. Ob sie erfüllt oder zurückgezogen wurde, zeigt sich in bis zu einer Stunde.	The order is gone. Whether it was filled or cancelled will show within an hour.
+Die Orders davor sind bei üblichem Handel in weniger als einem Tag weg	At usual trading, the orders in front will be gone in less than a day
+Die Preise ließen sich gerade nicht neu laden, das Tool versucht es weiter. 	The prices could not be refreshed right now, the tool keeps trying. 
+Die Seite zeigt den Stand von {0}. 	The page shows data from {0}. 
+Die Skills dieses Charakters sind noch nicht geladen. Gerechnet wird vorerst mit den höchsten Gebühren.	This character's skills are not loaded yet. For now the highest fees are used.
+Die Spanne hängt an einer einzelnen Order	The spread depends on a single order
+Die Spanne ist zu klein, die Gebühren sind höher.	The spread is too small, the fees are higher.
+Die Spanne ist zu klein, es bleibt weniger als 1 %.	The spread is too small, less than 1% is left.
+Die Steuer der Anlage muss zwischen 0 und 10 % liegen.	The structure's tax must be between 0 and 10 %.
+Die Summen der Auswahl zählen deinen Bestand nur einmal, und was der Bauplan schon braucht, gilt als vergeben. Bauzeit: Vorprodukte zuerst, der Rest verteilt auf die freien Produktionsslots.	The totals of your selection count your assets only once, and whatever the build plan already needs is considered taken. Build time: components first, the rest spread across your free manufacturing slots.
+Die Tabelle {0} von CCP hat ein unerwartetes Format.	CCP's table {0} has an unexpected format.
+Die Tagespreise werden noch geladen.	The daily prices are still loading.
+Die Transportkosten müssen zwischen 0 und 1 Million ISK je m³ liegen.	Transport costs must be between 0 and 1 million ISK per m³.
+Die Verkaufsorders in der Station liegen gerade {0} über dem Üblichen. Gerechnet ist mit höchstens dem üblichen Preis.	Sell orders in the station are currently {0} above usual. The calculation uses the usual price at most.
+Die Verkaufsorders liegen gerade {0} über dem Üblichen.	Sell orders are currently {0} above usual.
+Die Verkaufszahlen laden noch.	Sales figures are still loading.
+Die Zahl der Preisänderungen	The number of price changes
+Die Zahlen beschreiben die letzten 30 Tage. Ob der Markt so bleibt, weiß niemand.	The figures describe the last 30 days. Nobody knows whether the market will stay that way.
+Die beiden Passwörter sind verschieden.	The two passwords do not match.
+Die besten {0} von {1}.	The best {0} of {1}.
+Die besten {0} von {1}. Mit der Suche findest du die übrigen.	The best {0} of {1}. Use the search to find the others.
+Die besten {0}.	The best {0}.
+Die letzten 200 von {0}.	The last 200 of {0}.
+Die letzten 7 Tage liegen {0} {1} dem Schnitt von 30 Tagen. Übliche Schwankung in 90 Tagen: {2}.	The last 7 days are {0} {1} the average of 30 days. Usual variation in 90 days: {2}.
+Die längste Bauzeit muss zwischen 0,1 und 8.760 Stunden liegen, leer heißt ohne Grenze.	The longest build time must be between 0.1 and 8,760 hours, empty means no limit.
+Die obere Grenze	The upper limit
+Die untere Grenze	The lower limit
+Die Änderung kostet etwa {0}.	The change costs about {0}.
+Diese Anmeldung gehört zu deinem Server	This login belongs to your server
+Diese Datei lässt sich nicht einspielen: {0} Es wurde nichts geändert.	This file cannot be restored: {0} Nothing was changed.
+Diese Gruppe gibt es nicht.	This group does not exist.
+Diese Kopie gibt es nicht über Invention und nicht am Markt. Was sie gekostet hat, fehlt in der Rechnung.	This copy is not available through invention or on the market. What it cost is missing from the calculation.
+Diese Rolle kennt das Tool nicht.	The tool does not know this role.
+Diese Ware zählt nicht mehr als vorhanden, bis CCP deinen Bestand erneuert. Das dauert bis zu einer Stunde.	These goods no longer count as available until CCP refreshes your assets. This takes up to an hour.
+Diese Zugriffe sind freiwillig und nur lesend. Ein Haken klappt nur, wenn du den Zugriff auch in deiner EVE-Anwendung ausgewählt hast:	These access rights are optional and read-only. Ticking one only works if you also selected it in your EVE application:
+Diese Zugriffe sind freiwillig und nur lesend. Nimmst du einen Haken weg, fehlt nur die Funktion, die ihn braucht:	These access rights are optional and read-only. If you untick one, only the feature that needs it is missing:
+Diesen Charakter kennt das Tool nicht.	The tool does not know this character.
+Diesen Verlauf gibt es nicht.	This history does not exist.
+Dieser Abschnitt lässt sich gerade nicht anzeigen.	This section cannot be shown right now.
+Dieser Blueprint ist ein T2-Original oder eine Kopie davon. Was das Original gekostet hat, fehlt in der Rechnung.	This blueprint is a T2 original or a copy of one. What the original cost is missing from the calculation.
+Dieser Charakter hat keine offenen Kauforders.	This character has no open buy orders.
+Dieser Charakter hat keine offenen Verkaufsorders.	This character has no open sell orders.
+Dieser Charakter hat keine zwei Orders mehr frei.	This character does not have two free orders left.
+Dieser Eintrag ist schon zurückgenommen.	This entry has already been undone.
+Dieser Haken ist unbekannt.	This tick mark is unknown.
+Dieser Verkauf ist schon zurückgenommen oder zu lange her.	This sale has already been undone or is too long ago.
+Dieser Verkauf lässt sich nicht abhaken.	This sale cannot be ticked off.
+Dieses Item gibt es nicht.	This item does not exist.
+Dieses Item hast du schon in einer anderen Liste angehakt. Hakst du es hier auch an, zählen beide Bestände zusammen, das Item bleibt eine Zeile.	You already ticked this item in another list. If you tick it here as well, both stocks count together and the item stays one row.
+Dieses Item liegt in deinen Lagern und zählt auch als Handelsware. Unter „Alles“ steht es nur einmal.	This item is in your storage and also counts as trade goods. Under "Everything" it is listed only once.
+Dieses Item lässt sich nicht herstellen. Bitte wähle eines aus der Liste.	This item cannot be made. Please choose one from the list.
+Dieses Lager gibt es in deinen Assets nicht mehr.	This storage is no longer in your assets.
+Dieses Projekt gibt es nicht mehr.	This project no longer exists.
+Dieses System kennt das Tool nicht.	The tool does not know this system.
+Dieses System kennt das Tool nicht. Bitte wähle es neu aus.	The tool does not know this system. Please select it again.
+Dir fehlt: 	You lack: 
+Dodixie	=
+Du bist nicht angemeldet.	You are not logged in.
+Du bist {0} ISK darüber.	You are {0} ISK over.
+Du erhältst	You receive
+Du hast alle nötigen Blueprints.	You have all the blueprints you need.
+Du hast alle nötigen Skills.	You have all the skills you need.
+Du hast alles Material da	You have all the materials
+Du hast hier schon eine Order für dieses Item, deshalb steht es nicht unter den Empfehlungen.	You already have an order for this item here, that is why it is not among the recommendations.
+Du hast hier schon eine Verkaufsorder mit {0}. Für die Ware daneben brauchst du eine zweite.	You already have a sell order with {0} here. You need a second one for the goods next to it.
+Du hast noch keine Kolonien	You have no colonies yet
+Du hast noch nichts ausgewählt. Hake zuerst unter „Verkauf“ an, was du verkaufen willst.	You have not selected anything yet. First tick what you want to sell under "Selling".
+Du hast {0} kopiert, der Preis hat sich gerade geändert. Kopiere ihn neu.	You copied {0}, but the price has just changed. Copy it again.
+Du hast {0}, ME {1}, TE {2}.	You have {0}, ME {1}, TE {2}.
+Dunkel	Dark
+Durchgerechnet werden alle {0} handelbaren Produkte der Fertigung, mit derselben Rechnung wie bei den Vorschlägen. Reaktionen fehlen, weil dafür andere Anlagen, Kostenindizes und Boni gelten. Ebenso fehlt, was selbst bei unbegrenztem Absatz keine {1} ISK pro Tag bringt oder in keinem Hub angeboten wird.	All {0} tradable manufacturing products are calculated, the same way as the suggestions. Reactions are missing because other structures, cost indices and bonuses apply. Also missing is whatever would not make {1} ISK per day even with unlimited sales, or is not offered in any hub.
+Durchschnitt	Average
+Durchschnitt danach	Average afterwards
+Durchschnitt, mit Pech brauchst du mehr.	Average, with bad luck you need more.
+Durchschnittspreis, freiwillig	Average price, optional
+ETag	=
+EVE Online	=
+EVE-Anmeldung	EVE login
+EVE-Handelstool	=
+Echter Einkaufspreis laut Wallet{0}: {1}, ohne Maklergebühr.	Real purchase price from the wallet{0}: {1}, without broker fee.
+Echter Preis der 7 Tage danach	Actual price of the 7 days after
+Eigene EVE-Anwendung verwenden	Use your own EVE application
+Eigene Marktorders	Own market orders
+Eigene Marktorders für das Station-Trading	Own market orders for station trading
+Eigene Produkte	Own products
+Eigene Verkaufsorders in der Region	Own sell orders in the region
+Eigener Betrag. Der Mindestbestand zählt mit.	Separate amount. The minimum stock counts towards it.
+Eigener Preis, ISK	Own price, ISK
+Eigenes Produkt	Own product
+Ein Datacore kostet beim Agenten {0} Punkte und {1} ISK, laut Wiki der EVE University, das sich auf einen Entwicklerblog von CCP beruft. Prüfe den Preis beim Abholen kurz im Spiel.	A datacore costs {0} points and {1} ISK from the agent, according to the EVE University wiki, which cites a CCP dev blog. Briefly check the price in game when you collect.
+Ein Durchgang mit {0}	One round with {0}
+Ein Lager ist für Material oder für fertige Sachen.	A storage is either for materials or for finished goods.
+Ein besserer Fund am selben Hub braucht dieselben Kauforders. Machst du beides, bringt dieser weniger.	A better find in the same hub needs the same buy orders. If you do both, this one earns less.
+Ein gemeinsamer Betrag	One shared amount
+Ein günstigeres Angebot	A cheaper offer
+Einblenden	Show
+Eine bessere Kauforder	A better buy order
+Einen Rat zum Kaufen oder Verkaufen gibt das Tool hier nicht: Im Rückblick reicht die Regel dafür nicht aus.	The tool gives no advice to buy or sell here: looking back, the rule is not good enough for that.
+Eingekauft zu	Bought at
+Eingerechnet ist nur diese eine Preisänderung, jede weitere kostet extra.	Only this one price change is included, every further one costs extra.
+Eingespielt. Der bisherige Stand liegt im Datenordner unter „{0}“.	Restored. The previous data is in the data folder under “{0}”.
+Eingestellt oder geändert	Placed or changed
+Einheiten	Units
+Einkauf	Buying
+Einkauf 	Bought at 
+Einkauf für {0} von {1} Stück	Purchase for {0} of {1} units
+Einkauf heute, mit Gebühr	Purchase today, incl. fee
+Einkauf laut Wallet	Purchase from the wallet
+Einkauf samt Maklergebühr	Purchase incl. broker's fee
+Einkauf unbekannt	Purchase price unknown
+Einkauf unbekannt, deshalb kein Gewinn	Purchase unknown, so no profit
+Einkauf von {0}	Purchase of {0}
+Einkauf zu {0}	Purchase at {0}
+Einkauf, Verkauf, offene Orders und Hinweise zum Nachbessern	Buying, selling, open orders and hints on updating them
+Einkauf: Kauforders	Buying: buy orders
+Einkaufen	Buying
+Einkaufen in {0}: {1} ISK	Shopping in {0}: {1} ISK
+Einkaufsliste	Shopping list
+Einkaufspreis samt Maklergebühr	Purchase price incl. broker's fee
+Einkaufspreis unbekannt.	Purchase price unknown.
+Einkaufspreis: Was zuerst gekauft wurde, gilt als zuerst verkauft (FIFO). Der Preis für deinen Bestand ist der Durchschnitt der Einkäufe, die davon übrig sind, begrenzt auf die Menge, die du laut Assets und Verkaufsorders noch hast. Fehlt etwas, gilt das Älteste als verbraucht.	Purchase price: What was bought first counts as sold first (FIFO). The price of your stock is the average of the purchases left over, limited to the quantity you still have according to assets and sell orders. If something is missing, the oldest counts as used up.
+Einkaufspreis: Zuerst zählt der echte Durchschnitt aus dem Wallet, sonst der letzte Preis deiner Kauforder. Ist beides unbekannt, zählen bei eigenen Produkten die Baukosten. Welche Quelle gilt, steht beim Preis.	Purchase price: the real average from the wallet counts first, otherwise the last price of your buy order. If both are unknown, build cost counts for your own products. The source is shown next to the price.
+Einmalige Einrichtung	One-time setup
+Einnahmen aus Verkäufen	Income from sales
+Einordnung und Prüfung der Regel	Position and check of the rule
+Einrichtungscode	Setup code
+Einrichtungscode: {0}	Setup code: {0}
+Einsatz	Investment
+Einstellungen	Settings
+Einstellungen für Vorschläge	Suggestion settings
+Einzelheiten zu Lagern und Kosten	Details on storage and costs
+Eis	Ice
+Empfehlung	Recommendation
+Empfohlen wird nur, was auch beim üblichen Preis Gewinn bringt, verlässliche Verkaufszahlen hat, am eingestellten Bauort erlaubt ist, deinen Mindestgewinn und deine Mindestmarge schafft und höchstens {0} Tage zum Bezahlen und zum Lernen braucht.	Only items are recommended that make a profit at the usual price too, have reliable sales figures, are allowed at your build location, meet your minimum profit and margin, and take at most {0} days to pay off and to train.
+Encryption Methods	=
+Ende	End
+Englisch	English
+English	Deutsch
+Enter	=
+Entfernen	Remove
+Erfolgschance	Chance of success
+Ergebnis	Result
+Ergibt	Yields
+Ergibt pro Tag	Yields per day
+Ergibt {0}, je {1}. Für alle Versuche: {2}.	Yields {0}, {1} each. For all attempts: {2}.
+Erhältst du	You receive
+Erledigt	Done
+Erlös	Revenue
+Erlös für {0}	Revenue for {0}
+Erlös für {0} nach Gebühren	Revenue for {0} after fees
+Erlös nach Gebühren	Revenue after fees
+Erlös nach Gebühren und Transport	Revenue after fees and transport
+Erlös pro Stück nach Gebühren	Revenue per unit after fees
+Erlös pro Tag nach Gebühren	Revenue per day after fees
+Erlös {0} ISK{1}{2}	Revenue {0} ISK{1}{2}
+Erlös, höchster zuerst	Proceeds, highest first
+Erlöse sind vorsichtig: höchstens der übliche Preis der letzten 30 Tage, abzüglich {0} Zukauf in {1}. Baukosten der Anlagen sind nicht enthalten.	Revenues are conservative: at most the usual price of the last 30 days, minus {0} Purchases in {1}. Building the installations is not included.
+Erst bauen	Build first
+Erwarteter Gewinn	Expected profit
+Erz	Ore
+Es fehlen noch Kauforders für {0}, etwa {1} Min.	Buy orders are still missing for {0}, about {1} min.
+Es fehlen noch Verkaufszahlen, die Summen wachsen noch.	Some sales figures are still missing, the totals will grow.
+Es fehlen noch Verkaufszahlen, etwa {0} Min.	Sales figures are still missing, about {0} min.
+Es fehlen noch Zahlen, die Liste kann noch wachsen.	Figures are still missing, the list may still grow.
+Es fehlen noch Zahlen, die Summe wächst noch.	Figures are still missing, the total is still growing.
+Es fehlt noch: {0}.	Still missing: {0}.
+Es gibt gerade keine Orders auf beiden Seiten.	There are no orders on both sides right now.
+Es gibt noch keine Marktdatenbank.	There is no market database yet.
+Es gibt {0} weitere Relikte dafür, gerechnet ist mit der besten Chance.	There are {0} more relics for this, the one with the best chance is used.
+Es ist Platz für 50 Projekte. Lösche bitte zuerst eines.	There is room for 50 projects. Please delete one first.
+Es ist keine Sicherung aus Hamstero.	It is not a backup from Hamstero.
+Es kommt aus {0}.	It comes from {0}.
+Es zählen nur Jobs, die du nach dem Eintragen startest. Zuerst zählt der Eintrag mit demselben Blueprint samt ME und TE, sonst ein anderer Eintrag für dasselbe Item. Baust du mehr als geplant, ändert der Rest nichts. CCP erneuert die Jobs alle fünf Minuten.	Only jobs you start after adding the entry count. The entry with the same blueprint including ME and TE comes first, otherwise another entry for the same item. If you build more than planned, the rest changes nothing. CCP refreshes the jobs every five minutes.
+Es zählt nur dein eigenes Wallet, nicht das deiner Corporation. Mit wem du gehandelt hast, speichert und zeigt das Tool nicht. Tage gelten in EVE-Zeit (UTC).	Only your own wallet counts, not that of your corporation. The tool neither stores nor shows who you traded with. Days are in EVE time (UTC).
+Etwa {0} ISK Gewinn pro Tag, dafür {1}. 	About {0} ISK profit per day, but {1}. 
+Etwa {0} ISK Gewinn pro Tag. Preise von {1}.	About {0} ISK profit per day. Prices as of {1}.
+Etwa {0} ISK nach Gebühren	About {0} ISK after fees
+ExpeditionHold	=
+Expires	=
+Extraktoren	Extractors
+Extraktoren auf {0} neu starten	Restart extractors on {0}
+Fabriken	Factories
+Fabriken, die dafür laufen	Factories running for this
+Falls EVE den Preis falsch liest, hier umstellen.	Change this if EVE misreads the price.
+Farben	Colours
+Fehlendes Material schließt hier nichts aus. Bei Items ohne Blueprint sind Kosten für den Blueprint nur enthalten, wenn er erfunden wird. Deine Grenzen und Mindestwerte für Vorschläge gelten hier nicht.	Missing materials do not rule anything out here. For items without a blueprint, blueprint costs are only included if it is invented. Your limits and minimums for suggestions do not apply here.
+Fehlt	Missing
+Fehlversuche sind eingerechnet, ohne Decryptor.	Failures are included, without a decryptor.
+Fertig im Bestand	Finished in stock
+Fertig mit {0} nach	Finished with {0} after
+Fertig, bitte abholen	Finished, please deliver
+Fertige Sachen	Finished goods
+Fertige Sachen: Daraus wird verkauft, zu finden unter „Verkauf“. Container darin zählen mit. Vorprodukte, etwa T1-Schiffe für T2, zählen auch von hier als Material. Was dein Bauplan davon braucht, bleibt zurück.	Finished items: these are sold, see "Selling". Containers inside count too. Intermediate products, such as T1 ships for T2, also count as material from here. What your build plan needs is held back.
+Fertigung	Manufacturing
+Filter	=
+FleetHangar	=
+Formel	Formula
+Formel fehlt dir	You lack the formula
+Forscht seit	Researching since
+Forschung	Research
+Forschungsagenten	Research agents
+Forschungsagenten und Datacores	Research agents and datacores
+Forschungsagenten werden geladen …	Loading research agents …
+Frei	Free
+Freie Slots nutzen	Use free slots
+Freie Slots siehst du, sobald das Tool deine Jobs lesen darf: 	You will see free slots once the tool may read your jobs: 
+Freie Slots: 	Free slots: 
+Freiwillig, jeder für eine Zusatzfunktion:	Optional, each for one extra feature:
+Für 	For 
+Für EVE kopieren	Copy for EVE
+Für deinen Bauplan zurückgelegt: {0}.	Set aside for your build plan: {0}.
+Für den Bauplan brauchst du gerade kein Material mehr, alles ist gestartet.	The build plan needs no more materials right now, everything has been started.
+Für dich behalten	Keep for yourself
+Für dich pro Tag je Seite	For you per day and side
+Für die Invention (Erwartungswert)	For the invention (expected value)
+Für die Orders fehlt der Zugriff „Eigene Marktorders“. Melde den Charakter in den 	Access to “Own market orders” is missing. Log the character in under 
+Für die gewählten Rollen fehlen noch diese Zugriffe: {0}.	The selected roles still need this access: {0}.
+Für diesen Zeitraum gibt es keine Tagespreise.	There are no daily prices for this period.
+Für dieses Item ist noch keine Prognose geprüft. Das geht frühestens gut eine Woche nach der ersten.	No forecast has been checked for this item yet. That happens a good week after the first one at the earliest.
+Für dieses Item kennt das Tool weder einen Kauf noch eine Kauforder von dir. Deshalb bleibt offen, ob der Verkauf Gewinn bringt.	For this item the tool knows neither a purchase nor a buy order of yours. So it stays open whether the sale makes a profit.
+Für eigene Jobs nötig	Needed for own jobs
+Für eine Einschätzung braucht es Preise aus mindestens 90 Tagen.	An assessment needs prices from at least 90 days.
+Für einen neuen Agenten der Stufe 4, vorsichtig ohne Standings gerechnet. Zugang zu ihm brauchst du trotzdem.	For a new level 4 agent, calculated conservatively without standings. You still need access to one.
+Für fehlende Blueprints ist ohne Forschung gerechnet (ME 0, TE 0). Erfundene Kopien haben ME 2 und TE 4.	Missing blueprints are calculated without research (ME 0, TE 0). Invented copies have ME 2 and TE 4.
+Für neue Käufe von {0} zählt der eigene Kontostand, frei sind hier nur {1}.	For new purchases by {0} their own balance counts, only {1} are free here.
+Für {0} ISK, im Schnitt {1} je Stück{2}	For {0} ISK, {1} per unit on average{2}
+Für {0} fehlt der Zugriff auf {1}.	Access is missing for {0}: {1}.
+Für {0} in {1}, geschätzt etwa {2} ISK Gewinn pro Tag.	For {0} in {1}, an estimated {2} ISK profit per day.
+Für {0} ist kein Kaufpreis bekannt, sie zählen hier nicht mit.	No purchase price is known for {0}, they are not counted here.
+Für {0} liegen für diesen Zeitraum keine Verkäufe in der Datenbank.	The database has no sales for {0} in this period.
+Ganz oder zum Teil da	Fully or partly available
+Ganzer Markt	Whole market
+Gas	=
+Gebaut und aus der Liste genommen	Built and removed from the list
+Gebautes automatisch aus dem Bauplan nehmen	Remove built items from the build plan automatically
+Gebautes bleibt in der Liste stehen, weil du das Abhaken ausgeschaltet hast. 	Built items stay in the list because you turned off automatic removal. 
+Gebautes nimmt das Tool gerade nicht aus der Liste, denn deine Jobs sind nicht lesbar: 	The tool is not removing built items from the list right now because it cannot read your jobs: 
+Gebiet	Field
+Gebraucht	Needed
+Gebühr beim Agenten pro Stück	Agent's fee per unit
+Gebühr höher als der Erlös	Fee higher than the revenue
+Gebühren	Fees
+Gebühren von {0} in {1}: {2} Maklergebühr je Order, {3} Verkaufssteuer. Die Maklergebühr ist 3 % minus 0,3 je Stufe Broker Relations, 0,03 je Punkt Ansehen bei der Fraktion und 0,02 je Punkt bei der Corporation der Station. Mindestens 100 ISK je Order. Skills, die das Ansehen erhöhen, zählen dabei nicht.{4}	Fees of {0} in {1}: {2} broker's fee per order, {3} sales tax. The broker's fee is 3 % minus 0.3 per level of Broker Relations, 0.03 per point of standing with the faction and 0.02 per point with the station's corporation. At least 100 ISK per order. Skills that raise standings do not count here.{4}
+Gegenüber dem Einkauf heute	Compared to buying today
+Gegenüber den heutigen Kosten ein Gewinn von 	Compared to today's cost, a profit of 
+Gegenüber den heutigen Kosten ein Verlust von 	Compared to today's cost, a loss of 
+Gehandelt in der Region pro Tag	Traded in the region per day
+Gehandelt pro Tag	Traded per day
+Gehandelt wird nur zu einem der beiden Preise	Trades only happen at one of the two prices
+Gekauft	Bought
+Gekauft oder zurückgezogen	Bought or cancelled
+Gekauft wird aus den günstigsten Verkaufsorders in der Hub-Station, solange jedes weitere Los noch Gewinn bringt. Die Materialien gehen sofort an Kauforders in derselben Station, bis diese voll sind. Was übrig bleibt, zählt nichts.	Purchases come from the cheapest sell orders in the hub station, as long as each further lot still makes a profit. The materials go straight to buy orders in the same station until those are filled. Anything left over counts as nothing.
+Gekauft{0} laut Wallet: {1}. Einen Teil hast du vermutlich selbst gebaut. Was wovon stammt, ist unklar, deshalb zählen hier die Baukosten.	Bought{0} according to the wallet: {1}. You probably built some of it yourself. Which is which is unclear, so the build cost counts here.
+Gelesen	Read
+Gelesen ({0})	Read ({0})
+Gemäßigt	Temperate
+Genug hat {0} für {1} ISK.	{0} has enough for {1} ISK.
+Geprüfte Prognosen	Checked forecasts
+Gerade bringt nichts davon verlässlich Gewinn.	None of these reliably makes a profit right now.
+Gerade bringt nichts verlässlich Gewinn.	Nothing reliably makes a profit right now.
+Gerade gibt es keinen offenen Bedarf	There is no open demand right now
+Gerade gibt es nichts mit mindestens {0} ISK Gewinn.	There is nothing with at least {0} ISK profit right now.
+Gerade ist kein Slot frei. Gerechnet ist, als wäre einer frei.	No slot is free right now. Calculated as if one were free.
+Gerade ist nichts zu tun.	Nothing to do right now.
+Gerade keine Empfehlung	No recommendation right now
+Gerade keine Empfehlung.	No recommendation right now.
+Gerade lohnt sich dafür kein Skill.	No skill is worth it for this right now.
+Gerade lohnt sich kein Abholen zum Verkauf	Collecting to sell is not worth it right now
+Gerade lohnt sich kein weiterer Blueprint.	No further blueprint is worth it right now.
+Gerade läuft kein Job	No job running right now
+Gerade läuft kein Job.	No job running right now.
+Gerade läuft schon eine Anmeldung. Bitte versuche es gleich noch einmal.	A login is already in progress. Please try again in a moment.
+Gerade nicht erreichbar	Not reachable right now
+Gerade nicht verfügbar, das Tool versucht es weiter.	Not available right now, the tool keeps trying.
+Gerade nicht verfügbar, das Tool versucht es weiter. 	Not available right now, the tool keeps trying. 
+Gerade nicht verfügbar, das Tool versucht es weiter. {0}	Not available right now, the tool keeps trying. {0}
+Gerade nichts, was du jetzt verkaufen solltest	Nothing you should sell right now
+Gerade nichts, was du jetzt verkaufen solltest.	Nothing you should sell right now.
+Gerade nichts.	Nothing right now.
+Gerade teuer: {0}.	Expensive right now: {0}.
+Gerechnet als Sofortverkauf. 	Calculated as an instant sale. 
+Gerechnet als Verkaufsorder. 	Calculated as a sell order. 
+Gerechnet ist vorsichtiger mit {0}, dem Durchschnitt der letzten Tage.	Calculated more conservatively with {0}, the average of the last few days.
+Gerechnet mit Skills, Blueprints und Bestand von {0}. Bauplan und Listen gelten nur für {1}, deshalb fehlt hier der Knopf dafür.	Calculated with the skills, blueprints and stock of {0}. The build plan and lists only apply to {1}, so there is no button for them here.
+Gerechnet mit deinen Skills, deinen Blueprints und dem Materialbonus deines Bauorts ({0}), ohne Rigs. Die Bauzeit gilt für einen Slot, alles nacheinander.	Calculated with your skills, your blueprints and the material bonus of your build location ({0}), without rigs. The build time is for one slot, everything in sequence.
+Gerechnet mit einem Job über {0}, {1} mit ME {2}.	Calculated with one job of {0}, {1} with ME {2}.
+Gerechnet mit {0} Grundausbeute, {1} Aufbereitungssteuer und Funden ab {2} ISK Gewinn. 	Calculated with {0} base yield, {1} reprocessing tax and finds from {2} ISK profit. 
+Gerechnet mit {0} Marktanteil, Preise von {1}. 	Calculated with {0} market share, prices as of {1}. 
+Gerechnet wird mit der schwächeren der beiden Seiten, denn du musst erst kaufen und dann verkaufen.	The weaker of the two sides counts, because you have to buy first and then sell.
+Gerechnet wird nur mit vollen Losen, und jedes Material wird abgerundet.	Only full lots count, and each material is rounded down.
+Gerundet wird auf volle Läufe, für eigene Jobs immer auf. Eine Kopie schafft nur ihre Läufe, ein Original nur, was in den Zeitraum passt.	Rounded to full runs, always up for own jobs. A copy only covers its runs, an original only what fits into the period.
+Geschätzt aus dem, was gerade läuft. Das Lager hat den Stand der letzten Änderung im Spiel.	Estimated from what is running right now. The storage is as of the last change in game.
+Geschätzt etwa {0} ISK Gewinn pro Tag, zusammen {1} ISK gebunden.	An estimated {0} ISK profit per day, {1} ISK tied up in total.
+Geschätzt etwa {0} ISK pro Tag aus dem, was gerade läuft	Estimated at about {0} ISK per day from what is running right now
+Gespeichert.	Saved.
+Gespeicherte Daten	Stored data
+Gesucht	Wanted
+Getrennte Zeiträume	Separate periods
+Gewinn	Profit
+Gewinn aus Verkäufen	Profit from sales
+Gewinn aus Verkäufen nach Steuer	Profit from sales after tax
+Gewinn beim Zielpreis	Profit at the target price
+Gewinn danach	Profit afterwards
+Gewinn gegenüber dem Einkauf	Profit over purchase
+Gewinn im Verhältnis zu allen Kosten.	Profit relative to all costs.
+Gewinn je Stück: Verkaufspreis minus Kaufpreis, zweimal Maklergebühr, Verkaufssteuer und Preisänderungen. Du bist dabei auf beiden Seiten einen Preisschritt besser als die beste fremde Order. Beim Verkauf zählt höchstens der übliche Tageshöchstpreis der letzten 30 Tage.	Profit per unit: sell price minus buy price, broker's fee twice, sales tax and price changes. You are one tick better than the best order by others on both sides. For selling, at most the usual daily high of the last 30 days counts.
+Gewinn jetzt	Profit now
+Gewinn mit eigenen Verkaufsorders	Profit with own sell orders
+Gewinn nach Gebühren	Profit after fees
+Gewinn oder Verlust	Profit or loss
+Gewinn pro Job	Profit per job
+Gewinn pro Stück je Hub	Profit per unit and hub
+Gewinn pro Tag	Profit per day
+Gewinn pro Tag damit	Resulting profit per day
+Gewinn zusammen	Total profit
+Gewinn, erwartet	Expected profit
+Gewinn/Tag	Profit/day
+Gewinn: 	Profit: 
+Gewinn: Erlös minus Verkaufssteuer, minus Einkauf, minus Maklergebühr der Order. Die Steuer steht im Journal. Lässt sie sich dort nicht eindeutig zuordnen, wird sie mit deinen heutigen Skills berechnet und so genannt. Die Maklergebühr zählt beim einzelnen Verkauf nur, wenn zur selben Zeit genau eine Order eingestellt und genau eine Gebühr gebucht wurde. In den Summen stehen alle Gebühren.	Profit: revenue minus sales tax, minus purchase, minus the order's broker fee. The tax is in the journal. If it cannot be matched clearly, it is calculated with your current skills and labelled as such. The broker fee only counts for a single sale if exactly one order was placed and exactly one fee was booked at the same time. The totals contain all fees.
+Gewinne seit 	Profits since 
+Gezeigt sind die {0} wertvollsten.	Showing the {0} most valuable.
+Gezeigt sind nur die neuesten.	Only the latest are shown.
+Gilt für	Applies to
+Gilt für T2- und T3-Kopien: Datacores, Decryptor und die Jobs für Kopie und Invention, zu heutigen Preisen und mit deinen Skills.	For T2 and T3 copies: datacores, decryptor and the copying and invention jobs, at today's prices and with your skills.
+Gilt für {0}, deinen Hauptcharakter.	Applies to {0}, your main character.
+Gilt nur in diesem Browser.	Applies to this browser only.
+Gilt überall, wo das Tool Verkäufe rechnet. Bei Einkauf und Handelsware zählt weiter der Hub, den du dort wählst.	Applies wherever the tool calculates sales. For buying and trade goods, the hub you choose there still counts.
+Grenzen festlegen	Set limits
+Grundausbeute der Anlage % 	Base yield of the structure % 
+Grundausbeute der Station %	Base yield of the station %
+Grundlage sind deine Fertigungsjobs in EVE. Ausgeschaltet bleibt jeder Eintrag stehen, bis du ihn selbst entfernst.	Based on your manufacturing jobs in EVE. When turned off, every entry stays until you remove it yourself.
+Günstig zum Nachkaufen	Cheap for buying more
+Günstiger geht es in keinem Hub.	No hub is cheaper.
+Günstigstes Angebot	Cheapest offer
+Günstigstes Angebot in {0}, höchstens der übliche Preis, ohne Gebühren. Blueprint-Kopien, Montiertes und nicht Handelbares fehlen.	Lowest offer in {0}, capped at the usual price, without fees. Blueprint copies, fitted items and untradable items are not included.
+Günstigstes Angebot {0} ISK, deine Grenze {1} ISK	Cheapest offer {0} ISK, your limit {1} ISK
+Hake an, was du bauen willst, dann stehen hier die Summen.	Tick what you want to build, then the totals appear here.
+Halten	Hold
+Hamstero	=
+Hamstero {0} läuft auf Port {1}.	Hamstero {0} is running on port {1}.
+Handel	Trading
+Handel pro Tag	Trades per day
+Handel pro Tag: CCP nennt nur eine Zahl für die ganze Region, mit Käufen und Verkäufen zusammen. Wo der Durchschnittspreis zwischen Kauf- und Verkaufspreis liegt, verrät ungefähr, wie sich das aufteilt. Das Tool nimmt die kleinere Seite und davon deinen Marktanteil von {0} aus den Einstellungen. Was außerhalb der Station gehandelt wurde, lässt sich nicht herausrechnen. Außerhalb von Jita ist die Schätzung deshalb eher zu hoch.	Trades per day: CCP only provides one figure for the whole region, buys and sells combined. Where the average price lies between buy and sell price roughly reveals how they split. The tool takes the smaller side and of that your market share of {0} from the settings. What was traded outside the station cannot be separated. Outside Jita the estimate is therefore more likely too high.
+Handel und Industrie für EVE Online	Trading and industry for EVE Online
+Handeln	Trading
+Handeln der Reihe nach	Trade step by step
+Handelskontingent	Trading budget
+Handelskontingent von 	Trading budget of 
+Handelskontingent, ISK	Trading budget, ISK
+Handelstage	Trading days
+Handelstage in 30 Tagen	Trading days in 30 days
+Handelsware	Trade goods
+Handelsware und Lager zugleich	Both trade goods and storage
+Handelsware von {0} fehlt hier. Dafür braucht das Tool den Zugriff auf Assets: 	Trade goods of {0} are missing here. The tool needs access to assets for this: 
+Handelsware: CCP sagt nicht, woher Ware stammt. Dazu zählt, wofür der Charakter in dieser Station eine Order hat, in den letzten 180 Tagen eine Kauforder hatte oder was laut Wallet gekauft ist. Eigene Produkte: was aus deinen Blueprints kommt. Gibt es Lager für fertige Sachen, zählt nur deren Inhalt. Was dein Bauplan braucht, bleibt zurück.	Trade goods: CCP does not say where goods come from. This covers items the character has an order for in this station, had a buy order for in the last 180 days, or bought according to the wallet. Own products: what comes from your blueprints. If you have set storage for finished items, only its contents count. What your build plan needs is held back.
+Hangar	=
+Hast du	You have
+Hast du diese Items im Spiel verkauft oder eingestellt? Abgehakt werden: {0}.	Have you sold or listed these items in the game? This ticks off: {0}.
+Hast du noch nicht	You do not have it yet
+Haupt	Main
+Hauptcharakter	Main character
+Hauptcharakter wechseln oder neu anmelden	Change main character or log in again
+Hauptmenü	Main menu
+Hek	=
+Hell	Light
+Herkunft nicht belegt	Origin not documented
+Heute	Today
+Hier gibt es keine Verkaufsorder, das ist der übliche Preis.	There is no sell order here, this is the usual price.
+Hier ist gerade nichts zu tun.	Nothing to do here right now.
+Hier steht Ware aus dem Handel, was du selbst gebaut hast und was in deinen Lagern für fertige Sachen liegt.	This lists trade goods, what you built yourself and what is in your storage for finished items.
+Hier steht keine eingestellte Fabrik.	There is no configured factory here.
+Hier steht nur, was du mit deinen Skills und einem eigenen, freien Blueprint am eingestellten Bauort jetzt bauen kannst	This only lists what you can build now at your chosen build location with your skills and a free blueprint of your own
+Hier steht, was du in den letzten 7 Tagen gebaut und abgeholt hast.	This lists what you built and delivered in the last 7 days.
+Hier verkaufen	Sell here
+Hier wird nichts gefördert.	Nothing is being extracted here.
+Host	=
+Hub	=
+Hub noch offen	Hub still open
+Höchste Kauforder	Highest buy order
+Höchstens bezahlen je Stück	Pay at most per unit
+Höchstens je Item %	At most per item %
+Höchstens zahlen	Pay at most
+Höchstens zahlen in 	Pay at most in 
+Höchster	Highest
+Höchster Materialwert pro Job in ISK	Highest material value per job in ISK
+ISK pro Stück, nach dem Tag der Prognose	ISK per unit, by day of the forecast
+If-None-Match	=
+Im Bauplan	In build plan
+Im Bauplan ist Platz für 200 Einträge.	The build plan has room for 200 entries.
+Im Bestand	In stock
+Im Hub gibt es keine Verkaufsorder, das ist der übliche Preis.	There is no sell order in the hub, this is the usual price.
+Im Lager	In storage
+Im Lager und auf der Startrampe	In storage and on the launchpad
+Im Mittel pro Tag	Average per day
+Im Wallet bestätigt	Confirmed in the wallet
+Im Wallet bisher {0} von {1} verkauft	{0} of {1} sold in the wallet so far
+Im Wert nicht enthalten, weil der Zugriff auf Assets fehlt: {0}.	Not included in the value because access to assets is missing: {0}.
+Im ganzen Programm	Over the whole program
+In Bauplan und Einkaufsliste	Add to build plan and shopping list
+In Kauforders	In buy orders
+In Kauforders gebunden	Tied up in buy orders
+In Kauforders sind schon {0} bestellt.	{0} are already on order in buy orders.
+In Spielerstationen legt der Besitzer die Maklergebühr fest. Gerechnet ist hier mit der Gebühr einer NPC-Station.	In player stations the owner sets the broker's fee. This uses the fee of an NPC station.
+In Verkaufsorders stecken {0}. Sie zählen nicht zum Mindestbestand.	{0} are in sell orders. They do not count towards the minimum stock.
+In Ware	In goods
+In Ware und Verkaufsorders, zum Einkaufspreis	In goods and sell orders, at purchase price
+In dein Handelskontingent passt gerade nichts mehr.	Nothing more fits into your trading budget right now.
+In deinen Sachen	In your assets
+In deiner Auswahl bringt gerade nichts beim Aufbereiten mehr als beim Verkaufen.	Nothing in your selection earns more by reprocessing than by selling right now.
+In den Bauplan	Add to build plan
+In den letzten 30 Tagen keine Käufe.	No purchases in the last 30 days.
+In den letzten 30 Tagen keine Verkäufe.	No sales in the last 30 days.
+In den nächsten 24 Stunden: 	In the next 24 hours: 
+In den vorhandenen Daten gibt es gerade nichts zu tun.	There is nothing to do right now in the available data.
+In der Übersicht ab {0} ISK	In the overview from {0} ISK
+In der Übersicht zeigen, welcher Blueprint oder Skill sich als Nächstes lohnt	Show in the overview which blueprint or skill is worth getting next
+In die Auswahl passen höchstens 300 Items.	The selection holds at most 300 items.
+In dieser Adresse fehlt der Anmeldecode. Kopiere sie bitte vollständig oder starte die Anmeldung noch einmal.	This address is missing the login code. Please copy it completely or start the login again.
+In dieser Station liegen schon {0}, siehe „Verkauf“.	{0} are already in this station, see “Selling”.
+In einem Jahr	In one year
+In {0} gibt es nur {1}. 	Only {1} available in {0}. 
+In {0} verkaufen	Sell in {0}
+In {0} {1}, besser warten	In {0} {1}, better wait
+Industrie	Industry
+Industriejobs	Industry jobs
+Industriejobs werden geladen …	Loading industry jobs …
+Inhalt	Contents
+Invention	=
+Invention 	=
+Invention aus {0}, {1}	Invention from {0}, {1}
+Invention und Kopien	Invention and copies
+Invention: Erwartungswerte ohne Decryptor. Jeder Versuch verbraucht einen Lauf einer Kopie und die Datacores, auch wenn er scheitert. Die Formel stammt aus dem Wiki der EVE University.	Invention: expected values without a decryptor. Each attempt uses one run of a copy and the datacores, even if it fails. The formula comes from the EVE University wiki.
+Item	=
+Item 	=
+Item ausblenden	Hide item
+Item lohnt	item is
+Item steht	item is
+Item suchen	Search for item
+Item wird	item is
+Item-Namen beim Kopieren für EVE	Item names when copying for EVE
+Items	=
+Items ausblenden, die schon laufen	Hide items that are already running
+Items lohnen	items are
+Items stehen	items are
+Items werden	items are
+JanFebMarAprMayJunJulAugSepOctNovDec	=
+Je Charakter ein eigener	A separate one per character
+Je Lauf ({0} pro Kopie)	Per run ({0} per copy)
+Je Produktionsslot. 0 heißt ohne Grenze.	Per manufacturing slot. 0 means no limit.
+Je Stück	Per unit
+Je Stück {0} ISK. Den Verkaufspreis zum Kopieren findest du unter „Verkauf“, sobald die Ware da ist.	{0} ISK per unit. You will find the sell price to copy under “Selling” once the goods have arrived.
+Je Zeile Name und Preis, für das Zwischenablage-Symbol im Verkaufsfenster	One name and price per line, for the clipboard icon in the sell window
+Je {0} Preisänderungen	{0} price changes each
+Jede Preisänderung kostet extra und ist hier nicht eingerechnet.	Every price change costs extra and is not included here.
+Jede Zeile gilt für sich. Für alle gezeigten Vorschläge zusammen reicht nicht: {0}.	Each row stands on its own. For all suggestions shown together there is not enough of: {0}.
+Jeder Stand	Any status
+Jetzt abholen brächte etwa {0} ISK Gewinn	Collecting now would bring about {0} ISK profit
+Jetzt abholen und verkaufen: etwa {0} ISK Gewinn	Collect and sell now: about {0} ISK profit
+Jetzt bauen	Build now
+Jetzt einstellen	Set it now
+Jetzt prüfen	Check now
+Jetzt verkaufen	Sell now
+Jita	=
+Job	=
+Job läuft	job running
+Job, der	job
+Jobkosten	Job costs
+Jobkosten unbekannt	Job costs unknown
+Jobs	=
+Jobs 	Jobs 
+Jobs laufen	jobs running
+Jobs samt Vorprodukten	Jobs including components
+Jobs, die	jobs
+Kannst du schon bauen	You can already build these
+Kapital: Ein Item bindet Geld für zwei Durchgänge, einer steckt in der Kauforder, einer liegt zum Verkauf. Kein Item bekommt mehr als {0} deines Handelskontingents, und zusammen nicht mehr, als davon frei ist. Jede Empfehlung braucht zwei freie Orders.	Capital: an item ties up money for two rounds, one is in the buy order, one is up for sale. No item gets more than {0} of your trading budget, and all together no more than is free. Every recommendation needs two free orders.
+Karg	Barren
+Kauf	purchase
+Kaufen	Buy
+Kaufen 	Buy 
+Kaufen in 	Buy in 
+Kaufen kostet {0}, selbst bauen {1}.	Buying costs {0}, building it yourself {1}.
+Kaufen mit Order zu	Buy with an order at
+Kaufen zu	Buy at
+Kauforder	buy order
+Kauforders	buy orders
+Kauforders gibt es gerade nur für {0} Stück.	Right now there are buy orders for only {0} units.
+Kauforders in {0} werden geladen{1}	Loading buy orders in {0}{1}
+Kaufpreis {0} % unter dem Üblichen	Buy price {0} % below usual
+Kein Charakter hat die Rolle „{0}“, deshalb siehst du hier alle.	No character has the role “{0}”, so you see all of them here.
+Kein Charakter hat die Rolle „{0}“, deshalb stehen hier alle zur Wahl. 	No character has the role “{0}”, so you can choose any of them here. 
+Kein Gewinn	No profit
+Kein Hub hat allein genug.	No hub has enough on its own.
+Kein Zufallsgenerator verfügbar.	No random number generator available.
+Keine Daten	No data
+Keine Einträge.	No entries.
+Keine Extraktoren in Betrieb	No extractors running
+Keine Verkaufszahlen	No sales figures
+Keine Verkaufszahlen.	No sales figures.
+Keine gefunden.	None found.
+Keine neuen Daten. 	No new data. 
+Keine neuen Daten: {0} 	No new data: {0} 
+Keine offenen Orders.	No open orders.
+Keine passende Kauforder.	No matching buy order.
+Keine. Ausblenden kannst du ein Item in den Vorschlägen, wenn du seine Zeile aufklappst.	None. You can hide an item in the suggestions by expanding its row.
+Klappt das Übernehmen nicht, kopiere Preis und Menge einzeln aus den Zeilen.	If the import does not work, copy price and quantity one by one from the rows.
+Klappt es nicht? Von Hand anmelden	Not working? Log in manually
+Kleinster Gewinn in ISK	Smallest profit in ISK
+Klicke auf den Knopf und melde dich im neuen Tab an. Danach zeigt der Browser eine Seite, die nicht lädt oder auf deinen Server verweist. Das ist richtig so. Kopiere dort die ganze Adresse aus der Adresszeile und füge sie hier ein.	Click the button and log in in the new tab. Afterwards the browser shows a page that does not load or refers you to your server. That is fine. Copy the whole address from the address bar there and paste it here.
+Klicke hier auf „Preise für EVE kopieren“ und dann im Verkaufsfenster links oben auf das Symbol für die Zwischenablage. Prüfe die Preise und ändere die markierten Mengen.	Click “Copy prices for EVE” here and then the clipboard icon at the top left of the sell window. Check the prices and change the marked quantities.
+Knapp heißt: Das Angebot reicht weniger als {0} Tage. Überversorgt: mehr als {1} Tage. Die Grenzen sind Erfahrungswerte.	Scarce means: the supply lasts less than {0} days. Oversupplied: more than {1} days. These limits are rules of thumb.
+Kolonie	colony
+Kolonie ohne Anlagen	Colony without installations
+Kolonien	colonies
+Kolonien und Extraktoren	Colonies and extractors
+Komma	Comma
+Kommt aus laufenden Jobs	Coming from running jobs
+Konkurrent	competitor
+Konkurrenten	competitors
+Konkurrenten beim Verkauf	Competitors when selling
+Kontingent	Budget
+Kontingent und Grenzen ändern	Change budget and limits
+Konto und Daten	Account and data
+Kontostand	Balance
+Kontostand am Ende des Tages in EVE-Zeit, ISK	Balance at the end of the day in EVE time, ISK
+Kontostand in der Übersicht zeigen	Show balance in the overview
+Kontostand, Käufe und Verkäufe aus deinem Wallet	Balance, purchases and sales from your wallet
+Kontostand{0}, Stand {1}	Balance{0}, as of {1}
+Kopie	copy
+Kopie von	Copy of
+Kopien	copies
+Kopier- und Invention-Jobs	Copying and invention jobs
+Kopiere die Client ID hierher. Den Secret Key braucht das Tool nicht, gib ihn nirgends ein.	Copy the Client ID here. The tool does not need the Secret Key, never enter it anywhere.
+Kopiere diese Adresse und füge sie auf der Seite deines Servers ein. Dieses Programm hier auf dem PC verwendet sie nicht.	Copy this address and paste it on your server's page. The program on this PC does not use it.
+Kopieren	Copying
+Kopiert	Copied
+Kopierte Adresse	Copied address
+Korrektur Preis, Menge	Correction price, quantity
+Korrektur aus früheren Prognosen	Correction from earlier forecasts
+Kosten	Cost
+Kosten der Invention unbekannt	Invention cost unknown
+Kosten der Änderung	Cost of the change
+Kosten für Invention und Kopien einrechnen	Include costs for invention and copies
+Kosten für Invention und Kopien sind nach deiner Einstellung nicht eingerechnet. 	Costs for invention and copies are not included, as you chose in the settings. 
+Kosten mit Gebühren	Cost with fees
+Kosten pro Tag	Cost per day
+Kostenbonus der Rigs %	Cost bonus of the rigs %
+Kreuze an, was du abbauen kannst. Gerechnet wird mit möglichst wenig Abbauvolumen, Beiprodukte zählen mit.	Tick what you can mine. The tool aims for as little mining volume as possible, by-products are included.
+Kurzfristig handeln	Short-term trading
+Käufe	Purchases
+Käufe und Verkäufe bleiben etwa zwei Jahre gespeichert, höchstens 100.000 je Charakter, Buchungen gut ein Jahr{0}. Von älteren Einkäufen merkt sich das Tool nur den Rest, der noch nicht verkauft ist. Alles ist in „Daten sichern“ enthalten, die Meldungen selbst nicht.	Purchases and sales are kept for about two years, at most 100,000 per character, journal entries for a good year{0}. Of older purchases the tool only remembers what is not sold yet. Everything is included in “Back up data”, except the messages themselves.
+Käufe und Verkäufe, 30 Tage	Purchases and sales, 30 days
+Käufe, Verkäufe oder PLEX im Hangar dieser Charaktere zählt das Tool nicht mit. Neu anmelden geht in den 	The tool does not count purchases, sales or PLEX in the hangar of these characters. You can log in again in the 
+Käufe, Verkäufe und Meldungen von {0} wirklich löschen?	Really delete purchases, sales and messages of {0}?
+Lage	Position
+Lager	Storage
+Lager auf den Planeten anrechnen	Count storage on the planets
+Lager auf den Planeten mitzählen	Include storage on the planets
+Lager dort	Storage there
+Lager festlegen	Set storage
+Lager für	Storage for
+Lager für fertige Sachen festlegen	Set storage for finished goods
+Lager gibt es nur beim Hauptcharakter.	Storage locations only exist for the main character.
+Lager ändern	Change storage
+Lagerort: 	Location: 
+Lassen	Leave
+Last-Modified	=
+Lauf	run
+Lauf ist	run is
+Lauf läuft	run is in progress
+Laufende Jobs	Running jobs
+Lava	=
+Leer heißt ohne Grenze. Größere Jobs werden gekürzt.	Empty means no limit. Larger jobs are shortened.
+Leer.	Empty.
+Leg fest, wo Sachen zum Verkaufen liegen, dann siehst du hier, was sich lohnt: 	Set where your goods for sale are, then you will see here what is worth selling: 
+Lege jetzt das Passwort für diese Seite fest. Den Einrichtungscode zeigt dir der Container mit diesem Befehl:	Set the password for this page now. The container shows you the setup code with this command:
+Legst du nichts fest, zählt wie bisher dein ganzer Bestand.	If you set nothing, all your assets count.
+Letzten Eintrag zurücknehmen	Undo last entry
+Liefern deine Planeten	Supplied by your planets
+Liefert, geschätzt	Supplies, estimated
+Liegt anderswo	Located elsewhere
+Liegt auf deinen Planeten	On your planets
+Liegt im Fertiglager	In finished goods storage
+Liegt in	Located in
+Liste	List
+Listenpreis	List price
+Lizenzen der verwendeten Bausteine	Licences of the components used
+Location	=
+Lohnt sich auch nach den Kosten der Änderung	Worth it even after the cost of the change
+Lohnt sich gerade nicht	Not worth it right now
+Losgröße	Lot size
+Lädt …	Loading …
+Längste Bauzeit pro Job in Stunden	Longest build time per job in hours
+Läufe	runs
+Läufe der Kopie reichen nicht	Not enough runs on the copy
+Läufe für 	Runs for 
+Läufe laufen	runs are in progress
+Läufe sind	runs are
+Läuft ab	Expires
+Läuft am {0} ab.	Expires on {0}.
+Läuft bald ab	Expires soon
+Läuft bis	Runs until
+Läuft noch	Still running
+Läuft schon	Already running
+Läuft schon: {0} bis {1}	Already running: {0} until {1}
+Läuft schon: {0}, ein Job ist pausiert	Already running: {0}, one job is paused
+Löschen und abmelden	Delete and log out
+ME	=
+ME {0}, TE {1}	=
+Maklergebühr %	Broker's fee %
+Maklergebühr für beide Orders	Broker's fee for both orders
+Maklergebühr in {0} in Prozent	Broker's fee in {0} in percent
+Maklergebühr leer lassen, dann rechnet das Tool mit deinen Skills. Transport: was dich ein m³ vom Bauort zu diesem Hub kostet. Nicht gewählte Hubs schlägt das Tool nie zum Verkaufen vor.	Leave the broker's fee empty and the tool calculates it from your skills. Transport: what one m³ from the build location to this hub costs you. The tool never suggests selling in hubs that are not selected.
+Maklergebühr {0}, Verkaufssteuer {1}. {2}{3}{4}	Broker fee {0}, sales tax {1}. {2}{3}{4}
+Maklergebühren	Broker fees
+Marge	Margin
+Markiere im Spiel alle Items aus dieser Liste, klicke mit rechts und wähle das Verkaufen. Tipp: Lege vorher alles in einen Container und jedes Item auf einen Stapel, dann kannst du dort einfach alles markieren.	In the game, select all items from this list, right-click and choose the sell option. Tip: put everything into one container first, each item in one stack, then you can simply select everything there.
+Markiert, drücke Strg+C	Selected, press Ctrl+C
+Markt	Market
+Markt je Hub, immer die ganze Region	Market per hub, always the whole region
+Marktdaten ließen sich gerade nicht laden, das Tool versucht es weiter. 	Market data could not be loaded right now, the tool keeps trying. 
+Marktdaten ließen sich gerade nicht neu laden, das Tool versucht es weiter. 	Market data could not be refreshed right now, the tool keeps trying. 
+Marktdaten werden seit {0} gesammelt. 	Market data collected since {0}. 
+Marktorders	Market orders
+Marktorders von {0}.	Market orders as of {0}.
+Marktpreise der fünf Hubs werden geladen{0}	Loading market prices of the five hubs{0}
+Marktpreise werden geladen …	Loading market prices …
+Material	=
+Material ({0})	Materials ({0})
+Material am Markt reicht nicht	Not enough materials on the market
+Material egal, fehlendes wird gekauft	Ignore materials, missing ones are bought
+Material für deine Blueprints	Material for your blueprints
+Material für den Bauplan kaufen: {0} ISK	Buy materials for the build plan: {0} ISK
+Material für den Bauplan: 	Material for the build plan: 
+Material für {0} nach dem letzten Bestandsabruf gestartet {1}, zählt nicht mehr als vorhanden.	Materials for {0} started after the last asset update no longer count as available.
+Material gerade teuer	Materials expensive right now
+Material in {0} {1} über dem Üblichen	Materials in {0} {1} above usual
+Material kaufen in	Buy materials in
+Material liegt im Bausystem	Materials are in the build system
+Material liegt irgendwo in meinem Bestand	Materials are anywhere in my assets
+Material von deinen Planeten	Materials from your planets
+Material zum Marktpreis	Materials at market price
+Material, Jobkosten oder Invention sind zum Teil unbekannt.	Materials, job costs or invention are partly unknown.
+Material: Sobald du hier eins festlegst, zählen Rohstoffe nur noch von dort, bei Vorschlägen, Bauplan, Einkaufsliste und „Von Grund auf“. Es zählt nur, was direkt darin liegt. Container darin legst du einzeln fest. Was in einem Materiallager liegt, schlägt das Tool nie zum Verkauf vor.	Materials: as soon as you set one here, raw materials only count from there, for suggestions, build plan, shopping list and “From scratch”. Only what lies directly in it counts. Set containers inside it individually. The tool never suggests selling what is in a material storage.
+Materialbonus der Rigs %	Material bonus of the rigs %
+Materialforschung (ME)	Material research (ME)
+Materialien	materials
+Materialien nach Verkaufssteuer	Materials after sales tax
+Materialien verkaufen in	Sell materials in
+Mehr	More
+Mehr Einträge passen nicht hinein.	No more entries fit in.
+Mehr Material gibt es am Markt gerade nicht	There are no more materials on the market right now
+Mehr als 300 Items passen nicht in eine Auswahl.	A selection cannot hold more than 300 items.
+Mehr als 300 Lager lassen sich nicht festlegen.	You cannot set more than 300 storages.
+Mehr gibt der Kontostand gerade nicht her.	The balance does not allow more right now.
+Mehr schafft ein Blueprint in dieser Zeit nicht	One blueprint cannot do more in this time
+Mehrere verkaufen	Sell several
+Mein Marktanteil %	My market share %
+Meinen Bestand anrechnen	Count my assets
+Melde dich einmal neu an, damit das Tool deine Jobs lesen darf: 	Log in once more so the tool may read your jobs: 
+Meldest du hier einen anderen Charakter an, wird er der Hauptcharakter. Der bisherige bleibt als weiterer Charakter erhalten.	If you log in a different character here, it becomes the main character. The current one is kept as an additional character.
+Meldung, sobald das günstigste Angebot höchstens so viel kostet.	Message as soon as the cheapest offer costs this much or less.
+Meldung, sobald die beste Kauforder mindestens so viel zahlt.	Message as soon as the best buy order pays this much or more.
+Meldungen	Messages
+Meldungen ({0} neu)	Messages ({0} new)
+Menge	Quantity
+Menge im Spiel auf {0} ändern, dort liegen {1}.	Change the quantity in the game to {0}, there are {1} in the station.
+Menge zum Verkaufen für {0}	Quantity to sell for {0}
+Menge, größte zuerst	Quantity, largest first
+Mindestbestand	Minimum stock
+Mindestbestand unterschritten: {0} fehlen	Below minimum stock: {0} missing
+Mindestgewinn pro Tag in ISK	Minimum profit per day in ISK
+Mindestmarge %	Minimum margin %
+Mineral	=
+Mineralien daraus im Einzelnen	Minerals from it in detail
+Mineralien und Erze	Minerals and ores
+Mit EVE anmelden	Log in with EVE
+Mit Gewinn, aber gerade nicht baubar: {0}. 	Profitable but not buildable right now: {0}. 
+Mit Kauforder	With buy order
+Mit Verkaufsorder	With sell order
+Mit Verlust	At a loss
+Mit Verlust dabei: {0}.	Included at a loss: {0}.
+Mit Verlust verkauft	Sold at a loss
+Mit Windows starten und im Hintergrund sammeln	Start with Windows and collect in the background
+Mit allen Zöllen für Aus- und Einfuhr. Gezeigt ist die beste höhere Stufe.	With all export and import taxes. The best higher tier is shown.
+Mit deinen Forschungspunkten bekommst du jetzt {0} davon, dazu etwa {1} pro Tag. Sie sind nicht abgezogen, jeder kostet beim Agenten 10.000 ISK.	With your research points you can get {0} of these now, plus about {1} per day. They are not deducted, each costs 10,000 ISK from the agent.
+Mit dem Material{0} lässt sich gerade nichts bauen, was verlässlich Gewinn bringt. 	Nothing that reliably makes a profit can be built with the materials{0} right now. 
+Mit dem, was du da hast, bringt gerade nichts verlässlich Gewinn.	Nothing reliably makes a profit with what you have right now.
+Mit dem, was {0} da hat, bringt gerade nichts verlässlich Gewinn.	With what {0} has available, nothing reliably makes a profit right now.
+MobileDepotHold	=
+Mondmaterial	Moon materials
+Montiert oder ausgepackt, erst neu verpacken	Assembled or unpacked, repackage first
+MoonMaterialBay	=
+M{0} {1}h10l-5 {2}z	=
+M{0} {1}h12l-6 {2}z	=
+M{0} {1}l.01 0	=
+NPC-Station	NPC station
+NPC-Stationen haben 50 %.	NPC stations have 50 %.
+NPC-Stationen mit Fertigung	NPC stations with manufacturing
+Nach Ort	By location
+Nach allen Abzügen bleiben 	After all deductions you keep 
+Nach allen Gebühren kein Gewinn	No profit after all fees
+Nach dem Löschen holt das Tool mit erlaubtem Zugriff wieder, was CCP noch zeigt. Älteres ist dann weg.	After deleting, the tool fetches again what CCP still shows, if access is granted. Anything older is gone then.
+Nachbessern	Update
+Nachbessern lohnt	Worth updating
+Nachbessern: Einkauf	To update: buying
+Nachkaufen unter, ISK	Buy more below, ISK
+Nachkommastellen beim Kopieren mit	Decimal separator when copying
+Nachkommastellen mit 	Decimal separator 
+Nachlegen? Du hast noch {0}.	Restock? You still have {0}.
+Name	=
+Name, A bis Z	Name, A to Z
+Name, Z bis A	Name, Z to A
+Namen von Spielerstationen	Names of player stations
+Netto	Net
+Netto je Stück	Net per unit
+Neu anmelden	Log in again
+Neu bauen	Rebuilding
+Neu bauen lohnt sich gerade nicht	Rebuilding is not worth it right now
+Neu geladen. {0}	Reloaded. {0}
+Neubau heute 	Rebuild today 
+Neue Kauforders	New buy orders
+Neue Käufe schlägt das Tool erst wieder vor, wenn etwas frei wird.	The tool will only suggest new purchases again when something becomes free.
+Neue Version ist da, Seite neu laden	New version available, reload page
+Neuer Gesamtbestand	New total stock
+Neuer Preis	New price
+Neuer Versuch in {0}	Next attempt in {0}
+Neuer geht es gerade nicht. {0}, CCP erneuert frühestens um {1}.	No newer data right now. {0}, CCP refreshes at {1} at the earliest.
+Neues Passwort, mindestens 10 Zeichen	New password, at least 10 characters
+Neues Projekt	New project
+Nicht am Markt handelbar	Not tradable on the market
+Nicht empfohlen	Not recommended
+Nicht empfohlen wird, was nur an einer Order hängt, weit vom üblichen Preis abweicht, kaum gehandelt wird oder dessen Preis zuletzt gesprungen ist. Das kann Manipulation sein. „Konkurrenten“ sind fremde Orders, die höchstens 5 % vom besten Preis weg sind.	Items are not recommended if they depend on a single order, deviate far from the usual price, are hardly traded or had a recent price jump. That can be manipulation. “Competitors” are orders by others within 5 % of the best price.
+Nicht empfohlen: {0}.	Not recommended: {0}.
+Nicht enthalten sind der Transport von Material, die Alpha-Steuer und der Kaufpreis von Blueprints.	Not included are transport of materials, the Alpha tax and the purchase price of blueprints.
+Nicht enthalten: {0}	Not included: {0}
+Nicht erlaubt.	Not allowed.
+Nicht gefunden.	Not found.
+Nicht mehr dabei: Die Order ist erledigt, die Ware ist weg oder es lohnt sich nicht mehr.	No longer in the list: the order is done, the goods are gone or it is no longer worth it.
+Nicht mehr im Bestand und deshalb abgewählt: {0}.	No longer in stock and therefore unticked: {0}.
+Nicht verkauft: {0} {1}. Dafür gibt es gerade keine Kauforder.	Not sold: {0} {1}. There is no buy order for it right now.
+Nichts Neues.	Nothing new.
+Nichts davon im Bestand.	None of it in stock.
+Nichts gefunden, das mit diesen Einstellungen Gewinn bringt. 	Nothing found that makes a profit with these settings. 
+Nichts gefunden, was du jetzt bauen kannst und was Gewinn bringt.	Nothing found that you can build now and that makes a profit.
+Nichts passt dazu.	Nothing matches.
+Nichts passt zur Suche.	Nothing matches the search.
+Niedrigste Verkaufsorder	Lowest sell order
+Nimm die Sprache deines EVE-Clients.	Use the language of your EVE client.
+Noch ist keine Prognose geprüft, das geht frühestens nach gut einer Woche. Bis dahin wird nichts korrigiert.	No forecast has been checked yet, that takes a good week at least. Until then nothing is corrected.
+Noch kein Datacore	No datacore yet
+Noch keine Empfehlung	No recommendation yet
+Noch keine Ergebnisse, die Verkaufszahlen laden noch.	No results yet, sales figures are still loading.
+Noch keine Ergebnisse.	No results yet.
+Noch nicht baubar, lohnt sich aber als Nächstes: 	Not buildable yet, but worth getting next: 
+Noch nicht baubar: Blueprint fehlt	Not buildable yet: blueprint missing
+Noch nicht baubar: Blueprint-Preis unbekannt	Not buildable yet: blueprint price unknown
+Noch nicht baubar: Skill fehlt	Not buildable yet: skill missing
+Noch zu starten	Still to start
+None	=
+Notiz	Note
+Notiz, freiwillig	Note, optional
+Nur Blueprints im Bausystem	Only blueprints in the build system
+Nur Gebiete, die dieser Agent anbietet und für die du den Skill hast.	Only fields that this agent offers and for which you have the skill.
+Nur an {0} von 30 Tagen gehandelt	Traded on only {0} of 30 days
+Nur die 20 besten anzeigen	Show only the best 20
+Nur die Empfehlungen anzeigen	Show only the recommendations
+Nur die besten 10 anzeigen	Show only the top 10
+Nur die besten anzeigen	Show only the best
+Nur eine Order	Only one order
+Nächster Datacore	Next datacore
+Nächster Schritt: 	Next step: 
+Nötig	Needed
+Nötig nach allem, was nicht im Wallet steht: PLEX für Echtgeld, Omega, Käufe im Shop, Verträge, direkter Handel und Charaktere, die hier nicht angemeldet sind.	Needed after anything that is not in the wallet: PLEX for real money, Omega, store purchases, contracts, direct trades and characters that are not logged in here.
+Nötige Erfolge	Successes needed
+Ob du das zum Handeln gekauft hast, weiß das Tool nicht. Es zählt oben nicht mit.	The tool does not know whether you bought this for trading. It is not counted above.
+Oberes Viertel	Upper quarter
+Offen	Open
+Offene Kauforders	Open buy orders
+Offene Orders	Open orders
+Offene Orders: Der erwartete Gewinn einer Kauforder rechnet mit dem heutigen Verkaufspreis. Bei einer Verkaufsorder zählt dein Einkaufspreis. Kennt das Tool keinen, bleibt der Gewinn offen, und fürs Nachbessern zählt der heutige Kaufpreis. „Nachbessern lohnt“ heißt: Nach den Kosten der Änderung bleibt Gewinn, und die Orders davor sind nicht ohnehin bald weg. Liegt einer deiner Charaktere vorn, bleibt die Order, wie sie ist.	Open orders: the expected profit of a buy order uses today's sell price. For a sell order, your purchase price counts. If the tool knows none, the profit stays open and today's purchase price is used for updating. “Worth updating” means: a profit remains after the cost of the change, and the orders in front will not be gone soon anyway. If one of your characters is in front, the order stays as it is.
+Offene Verkaufsorders	Open sell orders
+Ohne Gegenpreis lässt sich nicht sagen, ob sich das Nachbessern lohnt	Without a price on the other side it is impossible to say whether updating is worth it
+Ohne Verlust ab	No loss from
+Ohne Warnung	No warning
+Ohne bekannten Einkaufspreis und deshalb nicht mitgezählt: {0} von {1}. Es steckt also mehr im Handel als hier steht.	Without a known purchase price and therefore not counted: {0} of {1}. So more is tied up in trading than shown here.
+Ohne den Zugriff auf Standings rechnet das Tool mit neutralem Ansehen, die Maklergebühr kann also etwas abweichen. Erlauben kannst du ihn in den 	Without access to standings the tool assumes neutral standing, so the broker's fee may differ slightly. You can allow it under 
+Ohne die Rolle „{0}“	Without the role “{0}”
+Ohne die Rolle „{0}“ und deshalb nicht gezeigt: {1}. 	Not shown because they do not have the role “{0}”: {1}. 
+Ohne eigenen Blueprint wird mit einem Original ohne Forschung gerechnet (ME 0, TE 0). Bei T2 und T3 mit einer erfundenen Kopie (ME 2, TE 4) samt Datacores, Kopie und Fehlversuchen, ohne Decryptor.	Without your own blueprint, an unresearched original is assumed (ME 0, TE 0). For T2 and T3 an invented copy (ME 2, TE 4) including datacores, copying and failures, without a decryptor.
+Order	=
+Order abgelaufen: {0} × {1}	Order expired: {0} × {1}
+Order ausverkauft	Order sold out
+Order deiner Corporation	Your corporation's order
+Order ganz erfüllt	Order completely filled
+Order läuft schon	Order already running
+Orders	=
+Orders davor	Orders in front
+Orders dieses Items einzeln geprüft, Stand {0}.	Orders of this item checked individually, as of {0}.
+Orders frei	Orders free
+Orders nachbessern	Update orders
+Orders stellt oder ändert das Tool nie.	The tool never places or changes orders.
+Orders: erfüllt oder abgelaufen	Orders: filled or expired
+Origin	=
+Original	original
+Original hast du	You own the original
+Original vom Markt	Original from the market
+Originale	originals
+Ort	Location
+Ort der Order	Place of the order
+Ort des Blueprints unbekannt	Location of the blueprint unknown
+Ort {0}	Location {0}
+Orten	locations
+Ozean	Oceanic
+PLEX	=
+PLEX ist unter deiner Grenze zum Nachkaufen	PLEX is below your limit for buying more
+PLEX ist über deiner Grenze zum Verkaufen	PLEX is above your limit for selling
+PLEX kaufst du überall zum selben Markt. Gekauftes liegt im PLEX-Tresor, zum Verkaufen muss es in den Item-Hangar.	PLEX has the same market everywhere. What you buy goes to the PLEX vault, to sell it you have to move it to the item hangar.
+PLEX wird geladen …	Loading PLEX …
+PLEX-Bestand passt nicht mehr, bitte prüfen	PLEX stock no longer matches, please check
+PLEX-Kontingent	PLEX budget
+PLEX-Kontingent, ISK	PLEX budget, ISK
+PORT muss eine Zahl von 1 bis 65535 sein	PORT must be a number from 1 to 65535
+Passwort	Password
+Passwort setzen	Set password
+Passwort wiederholen	Repeat password
+Pausiert, noch 	Paused, remaining 
+Planet	=
+Planet {0}	=
+Planeten	Planets
+Planeten und Agenten	Planets and agents
+Planeten werden geladen …	Loading planets …
+Planeten-Fabrik	Planetary factory
+Plasma	=
+Port {0} auf {1} lässt sich nicht öffnen: {2}	Port {0} on {1} cannot be opened: {2}
+Preis	Price
+Preis geändert, vorher {0}.	Price changed, previously {0}.
+Preis im Schnitt	Average price
+Preis neu laden	Reload price
+Preis springt	Price is jumping
+Preis springt stark	Price is jumping sharply
+Preis steht bei	Price is at
+Preis unbekannt	Price unknown
+Preis und Gewinn sind gerechnet wie bei den Vorschlägen, höchstens mit dem üblichen Preis. Abgezogen sind Material zum Marktpreis, Jobkosten, bei Kopien aus einer Invention deren Kosten je Lauf und beim Verkauf {0}	Price and profit are calculated as for the suggestions, at most with the usual price. Deducted are materials at market price, job costs, invention cost per run for invented copies and, when selling, {0}
+Preis unüblich	Unusual price
+Preis wie üblich	Usual price
+Preis wie üblich oder besser	Usual price or better
+Preis wird neu geladen …	Refreshing price …
+Preis zuletzt {0} % {1} als im Monat	Price recently {0} % {1} than over the month
+Preise	Prices
+Preise 	Prices 
+Preise für EVE kopieren	Copy prices for EVE
+Preise im Blick	Prices at a glance
+Preise und Verkaufszahlen bleiben auch ohne offene Seite aktuell, so werden die Prognosen schneller genau. Das Tool läuft dann, bis du es beendest oder Windows herunterfährst.	Prices and sales figures stay up to date even without an open page, so forecasts become accurate sooner. The tool then runs until you quit it or shut down Windows.
+Preise von {0}	Prices as of {0}
+Preise von {0}.	Prices as of {0}.
+Preise von {0}. Auch nicht empfohlene Items stehen hier.	Prices as of {0}. Items that are not recommended are listed here too.
+Preise, Orders und Jobs etwa alle 5 Minuten, Bestand, Skills und Blueprints etwa jede Stunde, sobald CCP neue Daten hat. Liegt die Seite im Hintergrund, seltener.	Prices, orders and jobs about every 5 minutes, assets, skills and blueprints about every hour, as soon as CCP has new data. Less often while the page is in the background.
+Preisliste	Price list
+Preisschwankung	Price fluctuation
+Preisänderungen je Order	Price changes per order
+Preisänderungen: Angenommen sind {0} je Order, stell es oben nach deiner Erfahrung ein. Jede kostet bei diesem Charakter {1} der Maklergebühr auf den ganzen neuen Wert, beim Erhöhen dazu die volle Gebühr auf den Unterschied. Mindestens 100 ISK.	Price changes: {0} per order are assumed, adjust this above to your experience. For this character each one costs {1} of the broker's fee on the whole new value, plus the full fee on the difference when raising the price. At least 100 ISK.
+Pro Tag	Per day
+Produkt	Product
+Prognose	Forecast
+Prognose gegen echten Preis	Forecast vs. actual price
+Projekt	Project
+Projekt anlegen	Create project
+Projekt löschen	Delete project
+Projekte	Projects
+Prüft …	Checking …
+Punkt	Point
+Punkte	Points
+Punkte pro Tag	Points per day
+Punkte: Stand von CCP vom {0}, bis jetzt weitergerechnet mit den Punkten pro Tag.	Points: as provided by CCP on {0}, projected to now using the points per day.
+QuafeBay	=
+Rabatt in Amarr bis	Amarr discount until
+Rabatt in Amarr einrechnen	Include the Amarr discount
+Raitaru	=
+Reaktion	Reaction
+Reaktionen laufen nur in einer Raffinerie in Systemen mit Sicherheit 0,4 oder weniger.	Reactions only run in a refinery in systems with security 0.4 or lower.
+Realisierter Gewinn	Realised profit
+Rechner	Calculator
+Rechnung	Calculation
+Referrer-Policy	=
+Regelmäßig kaufen	Buy regularly
+Region	=
+Region {0}	=
+Reicht	Lasts
+Reichweite Sonnensystem: Ware kann in einer anderen Station des Systems liegen	Range solar system: goods may be in another station of the system
+Reichweite im Spiel: Station	Range in game: Station
+Reichweite {0}: Ware kann woanders in der Region liegen	Range {0}: goods may be elsewhere in the region
+Reichweite: Stelle beim Einstellen einer Kauforder „Station“ ein. Dann liefern Verkäufer nur an diese Station, und du kannst alles gleich dort wieder anbieten. Mit größerer Reichweite kaufst du vielleicht schneller, musst die Ware aber einsammeln. Verkaufsorders haben keine Reichweite, sie gelten immer an ihrer Station.	Range: choose “Station” when you place a buy order. Sellers then only deliver to this station and you can offer everything again right there. With a larger range you may buy faster, but you have to collect the goods. Sell orders have no range, they always apply at their station.
+Reihenfolge	Sorting
+Reihenfolge 	Sorting 
+Relikt nötig	Relic needed
+Rens	=
+Rest	Remaining
+Retry-After	=
+Reverse Engineering	=
+Rigs	=
+Rollen blenden nur Hinweise und Vorschläge aus. Fertige Jobs und offene Orders ohne passende Rolle stehen weiter als eigene Zeile in der Übersicht. Bestand und Wert zählen immer mit.	Roles only hide hints and suggestions. Finished jobs and open orders without a matching role still appear as a separate line in the overview. Stock and value always count.
+Rollen für deine Charaktere festlegen	Set roles for your characters
+Rollen gelten nur hier im Tool, in EVE ändern sie nichts. Mehrere sind möglich. Ohne Haken erscheint ein Charakter in allen Bereichen.	Roles only apply in this tool, they change nothing in EVE. You can pick several. With none ticked, a character appears in all areas.
+Rollen von {0}	Roles of {0}
+Rollen ändern	Change roles
+Rollen: {0}. 	Roles: {0}. 
+Rückblick seit {0}: {1} Käufe hätten {2} zu {3} ISK im Schnitt ergeben. Alles am ersten Tag gekauft wären es {4} ISK gewesen, heute steht der Preis bei {5} ISK. Für die Zukunft sagt das nichts.	Looking back since {0}: {1} purchases would have given {2} at {3} ISK on average. Buying everything on the first day would have been {4} ISK, today the price is {5} ISK. This says nothing about the future.
+Schiff, Modul, Struktur …	Ship, module, structure …
+Schiffe mit Fracht	Ships with cargo
+Schließen	Close
+Schnitt der 30 Tage davor	Average of the previous 30 days
+Schnitt der letzten 7 Handelstage	Average of the last 7 trading days
+Schon abgeholt	Already delivered
+Schon abgeholt: {0}, im Bestand erst nach dem nächsten Abruf zu sehen	Already delivered: {0}, shown in your assets only after the next update
+Schon da ({0})	Already there ({0})
+Schon erledigt mit {0}, der Preis ist inzwischen anders. Sieh noch einmal nach.	Already done with {0}, the price has changed since. Please check again.
+Schon erledigt.	Already done.
+Schon fertig: {0}	Already finished: {0}
+Schon gebaut, bitte abholen	Already built, please deliver
+Schon gebaut: {0} warten aufs Abholen	Already built: {0} waiting for delivery
+Schon gebaut: {0}, davon {1} abgeholt	Already built: {0}, of which {1} delivered
+Schon im Bauplan	Already in the build plan
+Schon im Bestand ({0})	Already in stock ({0})
+Schon mit dem Faktor für die Sicherheit des Systems, so wie ihn das Spiel an der Anlage zeigt.	Including the factor for the system's security, as the game shows it for the structure.
+Schritt {0} von {1} ({2})	Step {0} of {1} ({2})
+Schwer zu verkaufen	Hard to sell
+Seit dem Kopieren haben sich {0} Preise geändert.	{0} prices have changed since you copied them.
+Seite selbst erneuern	Refresh page automatically
+Selbst Gebautes, Beute und Einkäufe vor dem ersten Abruf haben keinen bekannten Einkaufspreis. CCP zeigt beim ersten Mal nur die Zeit davor, die es selbst noch bereithält.	Things you built, loot and purchases before the first fetch have no known purchase price. The first time, CCP only shows the period it still keeps itself.
+Selbst bauen	Build it yourself
+Senkt den Teil der Jobkosten, der vom Index kommt.	Reduces the part of the job costs that comes from the index.
+Set-Cookie	=
+Sicherheit {0}	Security {0}
+Sie enthält ungültige Angaben.	It contains invalid data.
+Sie ist beschädigt.	It is damaged.
+Sie ist unvollständig oder beschädigt.	It is incomplete or damaged.
+Sie ist zu groß oder beschädigt.	It is too large or damaged.
+Sie reichen für {0} von {1} Bauplänen im Spiel.	They are enough for {0} of {1} blueprints in the game.
+Skill	=
+Skill fehlt	Skill missing
+Skillpunkte	Skill points
+Skills	=
+Skills fehlen	Skills missing
+Skills, immer nötig 	Skills, always required 
+So geht es auf dem Server: 	How it works on the server: 
+So geht es im Spiel	How to do it in the game
+So verkaufen	Sell as is
+So viel ISK soll höchstens im Handel stecken, in Kauforders und in Ware. Danach richten sich die Vorschläge beim Einkauf. Material und Blueprints zum Bauen zählen nicht. Leer heißt ohne Grenze.	The most ISK that should be tied up in trading, in buy orders and in goods. Buying recommendations follow this. Materials and blueprints for building do not count. Empty means no limit.
+So viel ISK soll höchstens in PLEX stecken, der Mindestbestand zählt mit. Leer heißt ohne Grenze.	At most this much ISK should be tied up in PLEX, including the minimum stock. Empty means no limit.
+So viel vom Handel in der Region nimmt dir der Markt pro Tag höchstens ab.	The share of the region's trade that the market takes from you per day at most.
+So viele PLEX sollen immer da sein, im Tresor und Hangar zusammen. PLEX in Verkaufsorders zählen nicht. Leer heißt kein Mindestbestand.	This many PLEX should always be there, vault and hangar together. PLEX in sell orders do not count. Empty means no minimum stock.
+So wird gerechnet	How this is calculated
+Sobald die Kauforders geladen sind, stehen hier die Empfehlungen.	Recommendations appear here once the buy orders have loaded.
+Sobald du im Spiel eine Kolonie anlegst, erscheint sie hier.	As soon as you create a colony in game, it appears here.
+Sofort	Instantly
+Sofort an Kauforders	Instantly to buy orders
+Sofort an Kauforders in 	Instantly to buy orders in 
+Sofort an Kauforders zu verkaufen bringt gerade mehr	Selling instantly to buy orders earns more right now
+Sofort gehen nur {0} von {1} weg.	Only {0} of {1} sell instantly.
+Sofort gehen {0} von {1} Stück weg, der Rest bleibt liegen.	{0} of {1} units sell instantly, the rest stays.
+Sofort ginge es nur für {0} Stück	Immediately, only {0} units would sell
+Sofort kaufen	Buy now
+Sofort verkaufen	Sell instantly
+Sofort verkaufen: Gerechnet wird mit fremden Kauforders, die im Hub gelten, die besten zuerst. Orders mit einer Mindestmenge, die du nicht erreichst, fallen weg. Abgezogen ist nur die Verkaufssteuer.	Sell instantly: calculated with other people's buy orders that are valid in the hub, best first. Orders with a minimum quantity you do not reach are left out. Only sales tax is deducted.
+Solche Angebote sind oft nach Minuten weg. Prüfe Preis und Menge im Spiel, bevor du kaufst.	Such offers are often gone within minutes. Check price and quantity in game before you buy.
+Sonstiges	Other
+Sotiyo	=
+Specialized	=
+SpecializedFuelBay	=
+Speichern	Save
+Spielerstation	Player station
+Spielerstruktur	Player structure
+Sprung	jump
+Sprünge	jumps
+Stand	Status
+Stand 	As of 
+Stand bei CCP: {0}, neue Daten frühestens {1}.	CCP's data as of {0}, new data at {1} at the earliest.
+Stand der letzten Änderung im Spiel: {0}. CCP rechnet Kolonien danach nicht weiter, das Lager kann also längst anders aussehen.	As of the last change in game: {0}. CCP does not simulate colonies after that, so the storage may look quite different by now.
+Stand {0}	As of {0}
+Stand {0}, 	As of {0}, 
+Standard wiederherstellen	Restore defaults
+Standings	=
+Standings für die Maklergebühr	Standings for the broker's fee
+Stapel	stacks
+Startest du in EVE einen Fertigungsjob für einen Blueprint aus der Liste, gehen seine Läufe hier ab und stehen als laufend daneben. Ihr Material steht dann nicht mehr auf der Einkaufsliste. Sobald du die Ware abholst, ist der Eintrag erledigt. Brichst du den Job ab, stehen die Läufe wieder da. Du musst also nichts von Hand abziehen.	When you start a manufacturing job in EVE for a blueprint in the list, its runs are deducted here and shown as in progress. Their materials then disappear from the shopping list. As soon as you deliver the goods, the entry is done. If you cancel the job, the runs come back. So you never have to deduct anything by hand.
+Startseite	Start page
+Station oder Anlage	Station or structure
+Station {0}	=
+Station-Trading lohnt sich gerade.	Station trading is worth it right now.
+Stationshangars	Station hangars
+Steht im Spiel an der Zollstation.	Shown at the customs office in game.
+Steht schon in deiner Auswahl	Already in your selection
+Stell die Laufzeit auf sofort, prüfe die Summe und bestätige. Dann verkauft das Spiel an die besten Kauforders bis zu deinem Preis. Hake die Items hier ab.	Set the duration to immediate, check the total and confirm. The game then sells to the best buy orders down to your price. Tick the items off here.
+Steuer der Anlage %	Structure tax %
+Struktur 	=
+Struktur ohne Zugriff ({0})	Structure without access ({0})
+Struktur {0}	Structure {0}
+Stufe	Level
+Stunde	hour
+Stunden	hours
+Sturm	Storm
+Stück	units
+Stück 	Units 
+Stück davor	Units in front
+Stück für 	Units for 
+Stück je Lauf	Units per run
+Stückzahl für {0} in {1}	Quantity for {0} in {1}
+Stückzahl: Verkäufe pro Tag mal Zeitraum mal {0} Marktanteil. Davon gehen ab: Verkaufsorders deiner Charaktere in dieser Region, fertige Stücke, laufende Jobs und was schon im Bauplan steht. Was geplante oder ausgewählte Jobs als Vorprodukt brauchen, kommt dazu. Alles zählt nur einmal.	Quantity: sales per day times period times {0} market share. Deducted are your characters' sell orders in this region, finished units, running jobs and what is already in the build plan. What planned or selected jobs need as components is added. Everything counts only once.
+Such ein Item aus, das Tool zerlegt es bis zu den Rohstoffen.	Pick an item and the tool breaks it down to raw materials.
+Suchen	Search
+Summe	Total
+Summen und Verlauf	Totals and history
+TE	=
+Tag	day
+Tage	days
+Tagen	days
+Tagesdurchschnitt am PLEX-Markt, ISK pro Stück	Daily average on the PLEX market, ISK per unit
+Tagesdurchschnitt in der Region von {0}, ISK pro Stück	Daily average in the region of {0}, ISK per unit
+Tagespreis	Daily price
+Tagespreis vom {0}: {1} ISK. In 90 Tagen lag er zwischen {2} und {3} ISK.	Daily price of {0}: {1} ISK. In 90 days it was between {2} and {3} ISK.
+Teile, die mehrfach gebraucht werden, zeigen in der Baumansicht darunter das Material für das ganze Projekt.	Parts needed more than once show the material for the whole project below them in the tree view.
+Teilt sich Kauforders	Shares buy orders
+Teilt sich Material	Shares materials
+Teuer, Teilverkauf überlegen	Expensive, consider selling part
+Teurer als dein Anteil je Item	More expensive than your share per item
+Tiefster	Lowest
+Trag eine Menge ein.	Enter a quantity.
+Trag eine Menge oder ein Budget ein.	Enter a quantity or a budget.
+Trag einen Betrag ein.	Enter an amount.
+Trag einmal alles zusammen ein: Tresor, Hangar und offene Verkaufsorders.{0} Danach zählt das Tool Käufe und Verkäufe aus dem Wallet selbst mit.	Enter everything together once: vault, hangar and open sell orders.{0} After that the tool counts purchases and sales from the wallet itself.
+Trage als Callback URL ein:	Enter this as the callback URL:
+Trage zuerst deinen ganzen Bestand ein.	Enter your whole stock first.
+Trage zuerst die Client ID ein.	Enter the Client ID first.
+Training	=
+Trainingszeit: {0} Skillpunkte pro Stunde, also Omega mit je 20 Punkten in den passenden Attributen und ohne Implantate. Als Alpha dauert es doppelt so lange. Vorausgesetzte Skills zählen mit.	Training time: {0} skill points per hour, i.e. Omega with 20 points each in the matching attributes and without implants. As an Alpha it takes twice as long. Prerequisite skills are included.
+Transport	=
+Transport kostet mehr als der Erlös	Transport costs more than the revenue
+Transport nach 	Transport to 
+Transport nach {0} in ISK je m³	Transport to {0} in ISK per m³
+Transport zählt nur für Stücke, die noch nicht im Hub liegen, mit deinem Betrag aus den Einstellungen. Als Kosten zählen dein letzter Einkaufspreis oder der heutige Bau.	Transport only counts for units that are not in the hub yet, using the amount from your settings. The cost is your last purchase price or building it today.
+Transport, ISK je m³	Transport, ISK per m³
+Trend	=
+Trend, 7 gegen 30 Tage	Trend, 7 vs. 30 days
+Tresor {0}, Hangar {1}, in Verkaufsorders {2}	Vault {0}, hangar {1}, in sell orders {2}
+Typ {0}	Type {0}
+Unbekannt	Unknown
+Unbekannte Art	Unknown type
+Unerwartetes Datenformat: {0}	Unexpected data format: {0}
+Ungelesen	Unread
+Unten siehst du, welches Gebiet mit deinen Skills am meisten bringt.	Below you see which field earns the most with your skills.
+Unter deinem Mindestbestand: {0} fehlen	Below your minimum stock: {0} missing
+Unteres Viertel	Lower quarter
+Unterschied pro Tag	Difference per day
+Untersucht werden die {0} Items mit den meisten Orders, bei denen die Spanne die Gebühren deckt. Preise von Orders gelten höchstens 20 Minuten, die Empfehlungen werden alle 10 Minuten einzeln nachgeprüft. Orders stellt oder ändert das Tool nie.	The {0} items with the most orders whose spread covers the fees are examined. Order prices are used for at most 20 minutes, recommendations are rechecked individually every 10 minutes. The tool never places or changes orders.
+Urteil	Verdict
+Verglichen mit Verkauf zu	Compared to selling at
+Verglichen sind die Kosten für die fehlende Menge: Marktpreis gegen Material zum Marktpreis samt Jobkosten, bei T2 auch Invention und Kopien. Beim Selbstbauen kommt das Material auf die Einkaufsliste.	This compares the cost of the missing quantity: market price versus materials at market price plus job costs, for T2 also invention and copies. If you build it yourself, the materials go on the shopping list.
+Verglichen wird dieselbe Menge auf dieselbe Art: sofort gegen sofort, Verkaufsorder gegen Verkaufsorder.	The same quantity is compared the same way: instant versus instant, sell order versus sell order.
+Verkauf	Selling
+Verkauf in {0}	Selling in {0}
+Verkauf starten	Start selling
+Verkauf, gerechnet mit {0}	Sale, calculated with {0}
+Verkauf: Verkaufsorders	Selling: sell orders
+Verkaufbar	Sellable
+Verkaufen	Selling
+Verkaufen bringt mehr	Selling earns more
+Verkaufen in	Sell in
+Verkaufen in 	Sell in 
+Verkaufen in {0}	Sell in {0}
+Verkaufen kannst du nur, was in der Station liegt.	You can only sell what is in the station.
+Verkaufen mit Order zu	Sell with an order at
+Verkaufen zu	Sell at
+Verkaufen über, ISK	Sell above, ISK
+Verkaufsorder	sell order
+Verkaufsorder: Der Preis liegt eine Stufe unter der günstigsten fremden Order im Hub. Liegt einer deiner Charaktere vorn, ist es sein Preis. Abgezogen sind Verkaufssteuer und Maklergebühr, mindestens 100 ISK je Order.	Sell order: the price is one step below the cheapest order of other people in the hub. If one of your characters is in front, it is their price. Sales tax and broker's fee are deducted, at least 100 ISK per order.
+Verkaufsorders	sell orders
+Verkaufsorders bringen {0} ISK mehr, dafür musst du auf Käufer warten.	Sell orders bring {0} ISK more, but you have to wait for buyers.
+Verkaufsorders fehlen von: {0}. Dafür braucht die Anmeldung den Zugriff auf Orders.	Sell orders are missing from: {0}. The login needs access to orders for that.
+Verkaufsorders von {0}, Kauforders ab {1}.	Sell orders as of {0}, buy orders from {1}.
+Verkaufspreis	Sell price
+Verkaufspreis gerade hoch	Sell price high right now
+Verkaufspreis in {0} {1} über dem Üblichen	Sell price in {0} {1} above usual
+Verkaufspreis {0} % über dem Üblichen	Sell price {0} % above usual
+Verkaufssteuer	Sales tax
+Verkaufssteuer laut Journal	Sales tax from the journal
+Verkaufssteuer und Maklergebühr	Sales tax and broker's fee
+Verkaufssteuer, berechnet	Sales tax, calculated
+Verkaufssteuer: {0}. Maklergebühr: {1}.	Sales tax: {0}. Broker's fee: {1}.
+Verkaufssteuer: {0}.{1} Abgezogen sind auch eingetragene Transportkosten und die Aufbereitungssteuer, gerechnet auf den Rechenwert von CCP oder die beste Kauforder, je nachdem was höher ist.	Sales tax: {0}.{1} Transport costs you entered and the reprocessing tax are deducted as well, the tax is calculated on CCP's value or the best buy order, whichever is higher.
+Verkaufszahlen werden noch geladen.	Sales figures are still loading.
+Verkauft	Sold
+Verkauft oder zurückgezogen	Sold or cancelled
+Verkauft pro Tag	Sold per day
+Verkauft/Tag	Sold/day
+Verkäufe	Sales
+Verkäufe mit Verlust	Sales at a loss
+Verkäufe pro Tag in der Region	Sales per day in the region
+Verkäufe pro Tag, Stück	Sales per day, units
+Verkäufe und Angebot gelten beide für die ganze Region des Hubs, nicht nur für die Hub-Station. So passen sie zusammen. „Angebot reicht“ teilt das Angebot durch die Verkäufe pro Tag.	Sales and supply both cover the hub's whole region, not just the hub station, so they match. “Supply lasts” divides the supply by the sales per day.
+Verlauf	History
+Verlauf des Kontostands	Balance over time
+Verlust	Loss
+Verlust: 	Loss: 
+Verlust: Beim Sofortverkauf bleibt weniger, als die Ware gekostet hat	Loss: an instant sale leaves less than the goods cost
+Verlust: Mit {0} Preisänderungen je Order bleibt nach Gebühren kein Gewinn	Loss: with {0} price changes per order, no profit remains after fees
+Verlust: Nach Gebühren bleibt weniger als dein Durchschnittspreis	Loss: after fees, less remains than your average price
+Verlust: Nach Gebühren bleibt weniger, als du beim Einkauf bezahlt hast	Loss: after fees, less remains than you paid when buying
+Verlust: Nach Gebühren und Kosten der Änderung bleibt kein Gewinn	Loss: no profit remains after fees and the cost of the change
+Verlust: Nach Gebühren und Transport bleibt weniger, als der Bau heute kostet	Loss: after fees and transport, less remains than building costs today
+Verlust: Nach Gebühren und Transport bleibt weniger, als du beim Einkauf bezahlt hast	Loss: after fees and transport, less remains than you paid when buying
+Verlust: Zu diesen Preisen bleibt nach Gebühren kein Gewinn	Loss: at these prices no profit remains after fees
+Verlässlichkeit	Reliability
+Verlässlichkeit 	Reliability 
+Verlässlichkeit niedrig	low reliability
+Versuche im Mittel	Average attempts
+Volumen	Volume
+Volumen des Einkaufs	Volume of the purchase
+Vom Agenten möglich: {0}, dazu {1} pro Tag	Available from the agent: {0}, plus {1} per day
+Vom Erlös sind abgezogen: {0} Der Weg zum Agenten ist nicht enthalten.	Deducted from the revenue: {0} The trip to the agent is not included.
+Vom Server abmelden	Log out of server
+Von Grund auf	From scratch
+Von Hand anmelden	Log in manually
+Von deinen Planeten kommt: {0}. Gerechnet ist trotzdem mit dem Marktpreis.	From your planets: {0}. The calculation still uses the market price.
+Von vorn beginnen	Start over
+Vorgemerkt	Reserved
+Vorgemerkt sind neue Kauforders, deren Preis du kopiert oder die du abgehakt hast. Sobald CCP die Order liefert, zählt nur noch sie. Kommt sie nicht, fällt sie nach etwa einer halben Stunde wieder weg.	Reserved are new buy orders whose price you copied or that you ticked off. As soon as CCP delivers the order, only the order counts. If it does not appear, the reservation is dropped after about half an hour.
+Vorgemerkte neue Kauforders	Reserved new buy orders
+Vorhandenes Material abziehen	Deduct materials you own
+Vorläufig: Es fehlen noch Verkaufszahlen für {0} von {1} Items, etwa {2} Min.	Preliminary: sales figures are still missing for {0} of {1} items, about {2} min.
+Vorläufig: Es fehlen noch Verkaufszahlen, etwa {0} Min.	Preliminary: sales figures are still missing, about {0} min.
+Vorläufig: {0} von {1} Verkaufszahlen geladen, noch etwa {2} Min.	Preliminary: {0} of {1} sales figures loaded, about {2} min left.
+Vorn liegt dein eigener Charakter {0}	Your own character {0} is in front
+Vorprodukt	Component
+Vorprodukt, wird gebaut	Component, will be built
+Vorprodukt, wird gekauft	Component, will be bought
+Vorschläge	Suggestions
+Vorschläge, Industriejobs und freie Slots	Suggestions, industry jobs and free slots
+Wallet	=
+Wallet zum ersten Mal gelesen	Wallet read for the first time
+Wallet, nur dein eigenes	Wallet, only your own
+Wann	When
+Ware	good
+Ware in Verkaufsorders	Goods in sell orders
+Waren	goods
+Warten	Wait
+Was deine Planeten liefern ({0})	What your planets supply ({0})
+Was die Invention kostet, ist unbekannt: Der Einkaufshub bietet nicht alles dafür an.	The invention cost is unknown: the purchase hub does not offer everything needed for it.
+Was es bringt	What it earns
+Was machen die Rollen?	What do roles do?
+Was nach solchen Lagen geschah	What happened after such positions
+Was schon fertig ist, kannst du unter „Bereit“ anhaken.	You can tick finished items under "Ready".
+Was sich verkaufen ließe, hast du schon da, in Arbeit oder im Bauplan.	What could be sold you already have, in progress or in the build plan.
+Was tun?	What to do?
+Was weniger bringt, wird nicht gezeigt.	Anything earning less is not shown.
+Weg	Way
+Weiter	Next
+Weiter mit dem Einkauf	Continue with buying
+Weiter mit dem Verkauf	Continue with selling
+Weitere	Other
+Weitere Bereiche	Other areas
+Weitere Charaktere meldest du in den 	You can log in additional characters under 
+Weiteren Charakter anmelden	Log in another character
+Weiterer Charakter	Additional character
+Weiterverarbeiten	Process further
+Welche Erze dafür abbauen?	Which ores to mine for this?
+Welches Gebiet bringt am meisten? ({0})	Which field earns the most? ({0})
+Welches Material zählt	Which materials count
+Wenig Handel	Little trading
+Wenn du nachbesserst	If you update
+Wert der Assets	Value of assets
+Wert der Restmenge	Value of the remaining quantity
+Wert heute nach Gebühren	Value today after fees
+Wert pro Tag	Value per day
+Werte als Tabelle	Values as a table
+Wie das System	Same as system
+Wie der Preis weitergeht, weiß niemand. Die Lage sagt nur, wo er im Vergleich zu früher steht.	Nobody knows where the price will go. The position only says where it stands compared with the past.
+Wie viele PLEX hast du?	How many PLEX do you have?
+Wie wird gerechnet?	How is this calculated?
+Wiederaufbereiten	Reprocessing
+Wiederaufbereiten bringt mehr: 	Reprocessing earns more: 
+Windows hat die Einstellung nicht angenommen.	Windows did not accept the setting.
+Wird durchgerechnet …	Calculating …
+Wird für die Fabriken zugekauft ({0})	Bought in for the factories ({0})
+Wird geladen	Loading
+Wird geladen …	Loading …
+Wird geprüft und eingespielt. Das kann ein paar Minuten dauern.	Checking and restoring. This can take a few minutes.
+Wird gerechnet …	Calculating …
+Wird noch geladen.	Still loading.
+Wirklich löschen?	Really delete?
+Wissenschaft	Science
+Wo dein Material und deine fertigen Sachen liegen, legst du hier fest: 	Set here where your materials and finished goods are: 
+Woher	Source
+Wähle auf der Seite von CCP den Charakter aus, der dazukommen soll. Gehört er zu einem anderen Account, melde dich dort zuerst mit diesem Account an.	On CCP's page, choose the character you want to add. If it belongs to a different account, log in there with that account first.
+Wähle bei CCP {0} aus. Alle Zugriffe sind nur lesend.	Select {0} on CCP's page. All access is read-only.
+Wähle die Laufzeit der Orders, prüfe die Summe und bestätige. Hake die Items hier ab.	Choose the duration of the orders, check the total and confirm. Tick the items off here.
+Wähle diese Scopes, alle nur lesend:	Select these scopes, all read-only:
+Wähle zuerst aus, wo Sachen zum Verkaufen liegen: 	First choose where your goods for sale are: 
+X-Compatibility-Date	=
+X-Content-Type-Options	=
+X-Frame-Options	=
+X-Pages	=
+X-Version	=
+Zahlenformat und Tasten	Number format and keys
+Zeigen	Show
+Zeigt CCP einen Fehler zur Callback-Adresse, geh im Browser zurück und nimm diesen Weg.	If CCP shows a callback URL error, go back in the browser and use this way instead.
+Zeile {0} der Einstellungen: {1}	Line {0} of the settings: {1}
+Zeit	Time
+Zeit reicht nicht für mehr	Not enough time for more
+Zeitbonus der Rigs %	Time bonus of the rigs %
+Zeitforschung (TE)	Time research (TE)
+Zeitraum	Period
+Zielpreis, ISK	Target price, ISK
+Zoll der Zollstationen %	Customs office tax %
+Zoll pro Tag	Customs tax per day
+Zoll: {0}	Customs tax: {0}
+Zoll: {0} sind eine Annahme, stell den Satz deiner Zollstationen in den Einstellungen unter „Weitere“ ein. Die Ausfuhr kostet diesen Satz, die Einfuhr die Hälfte, jeweils auf einen festen Wert pro Stück: P0 5 ISK, P1 400, P2 7.200, P3 60.000, P4 1,2 Mio. Das gilt für Zollstationen. Starts mit der Kommandozentrale kosten mehr. Im Highsec kommt zum Satz des Besitzers noch der Satz der NPCs dazu, zusammen steht er im Spiel an der Zollstation.	Customs tax: {0} is an assumption, set your customs offices' rate in the settings under “Other”. Exporting costs this rate, importing half of it, each on a fixed value per unit: P0 5 ISK, P1 400, P2 7,200, P3 60,000, P4 1.2 M. This applies to customs offices. Launching with the command center costs more. In highsec the NPC rate is added to the owner's rate, the sum is shown at the customs office in game.
+Zu kaufen	To buy
+Zu kaufen in	Buy in
+Zu teuer für dein Kontingent	Too expensive for your budget
+Zu viele Fehlversuche. Bitte warte noch {0} Sekunden.	Too many failed attempts. Please wait another {0} seconds.
+Zu wenig Handel	Too little trading
+Zu wenig Handel für deinen Marktanteil	Too little trading for your market share
+Zu {0} ({1}) verarbeiten	Process into {0} ({1})
+Zuerst bauen, ein anderer Eintrag braucht es	Build first, another entry needs it
+Zuerst nach {0} bringen: {1}, {2}	First bring to {0}: {1}, {2}
+Zuerst: Vorprodukte	First: components
+Zugriff auf Orders fehlt	Access to orders missing
+Zugriffe auswählen	Choose access
+Zugriffe fehlen: {0}	Access missing: {0}
+Zugriffe: {0}	Access: {0}
+Zuletzt von CCP geholt: {0}. CCP liefert den Stand der letzten Änderung im Spiel. Ausbeute, Auslastung und Wert sind daraus geschätzt. Dabei nimmt das Tool an, dass du Extraktoren wieder startest, alles rechtzeitig umlädst und kein Lager voll ist.	Last fetched from CCP: {0}. CCP provides the state of the last change in game. Yield, utilisation and value are estimated from that. The tool assumes that you restart extractors, move everything in time and no storage is full.
+Zum Einkauf	Go to buying
+Zum Hauptcharakter machen	Make main character
+Zum Kopieren: Der Preis ist eine Stufe besser als die beste fremde Order, mit höchstens vier gültigen Stellen, mehr erlaubt EVE nicht. Liegt einer deiner Charaktere vorn, ist es sein Preis. Orders, die du gerade erst eingestellt hast, kennt das Tool bis zu 20 Minuten lang nicht.	For copying: the price is one tick better than the best order by others, with at most four significant digits, EVE does not allow more. If one of your characters is in front, it is that character's price. The tool does not see orders you have just placed for up to 20 minutes.
+Zum Marktpreis, auch für Material, das du schon hast. Leer heißt ohne Grenze.	At market price, including materials you already own. Empty means no limit.
+Zum Sofortkauf gibt es gerade nur {0} Stück.	Only {0} units can be bought right now.
+Zum Verkauf	Go to selling
+Zum heutigen Preis je Kauf	At today's price per purchase
+Zum neuen Preis bliebe nach Gebühren kein Gewinn	At the new price no profit would remain after fees
+Zum neuen Preis läge der Erlös unter deinem Einkaufspreis	At the new price the revenue would be below your purchase price
+Zum neuen Preis läge der Erlös unter dem heutigen Einkauf	At the new price the revenue would be below today's purchase price
+Zur Einkaufsliste	To the shopping list
+Zur Liste	To the list
+Zurück	Back
+Zurück in den Plan	Back to the plan
+Zurück zu Hamstero	Back to Hamstero
+Zurückgesetzt	Reverted
+Zurücknehmen	Undo
+Zusammen	Total
+Zusammen netto	Total net
+Zusammen {0}, {1} Training bei {2} Skillpunkten pro Stunde.	Total {0}, {1} of training at {2} skill points per hour.
+Zusammen {0}.	Total {0}.
+Zählt nicht als Handel: {0}.	Not counted as trading: {0}.
+Zählt nur bei „irgendwo in meinem Bestand“, liegt nicht im Bausystem	Only counts with “anywhere in my assets”, not in the build system
+Zählt zusammen für {0}.	Counts together for {0}.
+abgelaufen	expired
+alle	all
+alles da	all there
+alles gestartet	all started
+als Verkaufsorder {0} statt {1} ISK	as a sell order {0} instead of {1} ISK
+application/json; charset=utf-8	=
+attachment; filename="eve-handelstool-sicherung.evebackup"	=
+auf 	to 
+ausgeglichen	balanced
+average, highest, lowest	=
+beim üblichen Preis kein Gewinn	no profit at the usual price
+beim üblichen Preis nie	never at the usual price
+beim üblichen Preis nie bezahlt	never paid off at the usual price
+bekannt für {0} Stück	known for {0} units
+berechnet	calculated
+beschädigt	damaged
+beste fremde {0}	best other {0}
+bestem Hub	best hub
+bis 	until 
+btn main	=
+btn mini	=
+budkey sub	=
+card pad	=
+card pad chart	=
+card pad gap	=
+card pad row	=
+card pad stack	=
+card pad stats	=
+card pad stats gap	=
+card pickbar	=
+card salel	=
+cp 	=
+damit Gewinn 	so profit 
+damit Verlust 	so loss 
+das Original	the original
+das Wallet	the wallet
+dauert {0}	takes {0}
+de-DE	en-GB
+dein Durchschnittspreis	your average price
+deine Projekte brauchen {0}	your projects need {0}
+developers.eveonline.com/applications	=
+diese	these
+dieses	this
+duo gap	=
+duo sub	=
+eigene Marktorders	own market orders
+eigene Produkte	own products
+eigenes Produkt	own product
+eine Kopie	a copy
+einem Agenten	1 agent
+einem Item	one item
+einem Planeten	1 planet
+eingekauft zu {0}{1}	bought at {0}{1}
+empfohlener Verkaufspreis	recommended selling price
+erfüllt oder zurückgezogen	filled or withdrawn
+ergibt {0}	yields {0}
+etwa 	about 
+etwa {0}	about {0}
+etwa {0} ISK mehr pro Tag	about {0} ISK more per day
+etwa {0} mit einer Kauforder	about {0} with a buy order
+eve-handelstool-code	=
+fehlen dir Skills	you lack skills
+fehlt	missing
+fehlt dir	you lack it
+fehlt dir der Blueprint	you lack the blueprint
+fertige Jobs	finished jobs
+fertigen Job	finished job
+field wide	=
+freien Slot	free slot
+freien Slots	free slots
+für eigene Jobs	for own jobs
+für {0} 	for {0} 
+für {0}, 	for {0}, 
+ganze Region	whole region
+geprüft, 	checked, 
+gerade eben	just now
+gerechnet mit 	calculated with 
+gleicher Preis, aber älter	same price, but older
+hast du	owned
+hier fehlt ein =	an = is missing here
+hoch	high
+http://localhost:8635/callback?code=…	=
+höher	higher
+im oberen Viertel	in the upper quarter
+im unteren Viertel	in the lower quarter
+in der Mitte	in the middle
+in {0}	=
+ist	is
+ist jetzt leer	is empty now
+ist nicht mehr in deinen Assets	is no longer in your assets
+item gap	=
+ja	yes
+jede Woche	every week
+jeden Monat	every month
+kein Agent forscht	no agent is researching
+kein Extraktor	no extractor
+kein Preis bekannt	no price known
+keine Fertigung	no manufacturing
+keine Kolonien	no colonies
+keine Verkaufszahlen	no sales figures
+keine Zahlen	no figures
+knapp	scarce
+kommen aus laufendem Job oder Bauplan	coming from a running job or the build plan
+laut Wallet	from wallet
+leer	empty
+letzte Kauforder	last buy order
+lädt	loading
+läuft noch 	running for another 
+läuft schon	already running
+main next	=
+mini main	=
+mini warn	=
+mit Verkaufsorder	with sell order
+mittel	medium
+nach 	after 
+nach 1 Monat	after 1 month
+nach 3 Monaten	after 3 months
+nach 6 Monaten	after 6 months
+nach etwa {0} bezahlt	paid off after about {0}
+nach unter 1 Tag bezahlt	paid off in under 1 day
+netto 	net 
+neu anmelden	log in again
+nicht eindeutig zuzuordnen	cannot be matched clearly
+nicht festgelegt	not set
+nicht im Highsec baubar	not buildable in highsec
+nicht im Highsec baubar, dein Bausystem fehlt noch in den Einstellungen	not buildable in highsec, your build system is not set in the settings yet
+nicht in einer Raitaru baubar	not buildable in a Raitaru
+nicht mehr am Markt	no longer on the market
+nichts	nothing
+niedrig	low
+niedriger	lower
+noch 	remaining 
+noch keine Prognose geprüft	no forecast checked yet
+noch offen	still open
+nur an {0} von 30 Tagen gehandelt	traded on only {0} of 30 days
+nur in einer Sotiyo im Nullsec baubar	only buildable in a Sotiyo in nullsec
+oder Budget, ISK	or budget, ISK
+offen	open
+ohne Grenze	no limit
+ohne Verlust ab {0} mit Order, {1} sofort	no loss from {0} with an order, {1} immediately
+passend zur Sprache	matching the language
+per Invention	via invention
+price, volume	=
+reicht 1 Tag	enough for 1 day
+reicht {0} Tage	enough for {0} days
+row gap	=
+row tight	=
+sec whos	=
+seit 	since 
+seit {0}	since {0}
+selbst gekauft	bought by you
+selbst verkauft	sold by you
+side sell	=
+siehe Seite 	see page 
+sind	are
+sitzung={0}; Path=/; Max-Age={1}; HttpOnly; SameSite=Strict{2}	=
+sofort {0}	immediately {0}
+sofort {0} statt {1} ISK	instantly {0} instead of {1} ISK
+stack gap	=
+steht	on hold
+steht auf der Einkaufsliste	is on the shopping list
+tag 	=
+text/html; charset=utf-8	=
+type_id, date	=
+type_id, date, volume, order_count	=
+type_id, time, offered, orders	=
+unbegrenzt	unlimited
+unbekannt	unknown
+unbekannt viel	an unknown amount
+unbekannte Tabellen	unknown tables
+unbekanntem System	unknown system
+unbekanntes Item	unknown item
+und {0} weitere	and {0} more
+unsicher	uncertain
+unter	below
+unter 1 Min.	under 1 min.
+unter 1 Tag	under 1 day
+unter deinem Mindestgewinn	below your minimum profit
+unter deiner Mindestmarge	below your minimum margin
+unter einem Tag	under one day
+unterbietet	undercut
+unterboten	undercut
+von dir ausgeblendet	hidden by you
+von {0}	of {0}
+von {0} 	of {0} 
+vor {0} Min.	{0} min ago
+vor {0} Std	{0} h ago
+vorn	in front
+weitere Items passen	more items do
+weiteres Item passt	more item does
+wird geprüft	being checked
+zu wenig Daten	not enough data
+zum Verkaufen lohnt es sich nicht	not worth selling
+zählen nur diese Lager	only these storages count
+zählt nur, was in {0} in diesen Lagern liegt	only what is in these storages in {0} counts
+{0} % fertig	{0} % done
+{0} % {1} dem Üblichen	{0} % {1} usual
+{0} ({1}) herstellen	Make {0} ({1})
+{0} ({1}) steckt in keinem angekreuzten Erz. 	{0} ({1}) is in none of the ticked ores. 
+{0} ({1}), Index {2}	{0} ({1}), index {2}
+{0} Blueprints	=
+{0} ISK	=
+{0} Items mit Gewinn kannst du jetzt bauen	You can build {0} profitable items now
+{0} Jobs mit 	{0} jobs with 
+{0} Materialien fehlen	{0} materials missing
+{0} Min	{0} min
+{0} Min.	{0} min.
+{0} PLEX liegen in deinen Lagern. Verkaufen kannst du sie auf der Seite 	{0} PLEX are in your storage. You can sell them on the page 
+{0} Preisprognosen sind geprüft, im Mittel lagen sie {1} daneben.	{0} price forecasts have been checked, on average they were off by {1}.
+{0} Prognosen geprüft	{0} forecasts checked
+{0} Rohstoffe{1}, {2} reine Bauzeit	{0} of raw materials{1}, {2} pure build time
+{0} Skills, {1} davon auf Stufe 5	{0} skills, {1} of them at level 5
+{0} Std {1} Min	{0} h {1} min
+{0} Stück	{0} units
+{0} T {1} Std	{0} d {1} h
+{0} Tagen	{0} days
+{0} Treffer an {1}	{0} hits in {1}
+{0} Treffer unter dem, was du jetzt bauen kannst	{0} hits among what you can build now
+{0} Treffer{1}	{0} hits{1}
+{0} Verkäufe pro Tag × {1} × {2}	{0} sales per day × {1} × {2}
+{0} WHERE who=?1 AND closed=0	=
+{0} WHERE who=?1 AND id=?2	=
+{0} abholen	Deliver {0}
+{0} antwortet mit Fehler {1}: {2}	{0} responds with error {1}: {2}
+{0} aus dem Fertiglager	{0} from finished goods storage
+{0} aus {1}{2}	{0} from {1}{2}
+{0} ausgelastet	{0} utilised
+{0} ausgewählt	{0} selected
+{0} ausgewählt, {1} ISK nach Gebühren	{0} selected, {1} ISK after fees
+{0} bleiben immer da, {1} darüber	{0} always stay, {1} above that
+{0} bleiben immer da. Darüber liegen {1}.	{0} always stay. {1} are above that.
+{0} brächte beim selben Agenten etwa {1} ISK mehr pro Tag. Was beim Wechsel mit deinen Punkten passiert, konnte ich nicht belegen. Hol die Datacores deshalb vorher ab.	{0} would earn about {1} ISK more per day with the same agent. I could not confirm what happens to your points when switching, so collect the datacores first.
+{0} brächte mehr	{0} would earn more
+{0} davon aus dem Fertiglager	{0} of them from finished goods storage
+{0} davon für eigene Jobs	{0} of them for own jobs
+{0} davon liegen in deinen Lagern für fertige Sachen.	{0} of them are in your storage for finished goods.
+{0} deiner Blueprints sind geprüft.	{0} of your blueprints have been checked.
+{0} der Reihe nach	{0} step by step
+{0} fertig, bitte abholen	{0} finished, please deliver
+{0} frei	{0} free
+{0} für Material ({1} ISK)	{0} for materials ({1} ISK)
+{0} für deinen Bauplan zurückgelegt	{0} set aside for your build plan
+{0} für {1}	{0} for {1}
+{0} für {1} ISK und {2} für {3} ISK waren schon da und gelten als gelesen.	{0} for {1} ISK and {2} for {3} ISK were already there and count as read.
+{0} gerade, bis {1}	{0}, until {1}
+{0} gilt wieder als vorhanden.	{0} counts as available again.
+{0} hat die Rolle „{1}“ nicht. Diese Seite rechnet trotzdem weiter mit diesem Charakter. Die Rolle passt zu: {2}. 	{0} does not have the role “{1}”. This page still calculates with this character. The role fits: {2}. 
+{0} in Benutzung	{0} in use
+{0} in {1}	=
+{0} in {1} kaufen	Buy {0} in {1}
+{0} in {1}, {2}	=
+{0} in {1}: lohnt sich nicht mehr, das Angebot ist weg oder teurer geworden.	{0} in {1}: no longer worth it, the offer is gone or has become more expensive.
+{0} in {1}: lohnt sich noch, {2} ISK Gewinn. Stand der Orders {3}.	{0} in {1}: still worth it, {2} ISK profit. Orders as of {3}.
+{0} in {1}: {2} ISK Gewinn	{0} in {1}: {2} ISK profit
+{0} in {1}{2}	=
+{0} ist angemeldet{1}.	{0} is logged in{1}.
+{0} ist beschädigt. Lösche die Datei, um ein neues Passwort zu setzen.	{0} is damaged. Delete the file to set a new password.
+{0} ist nicht erreichbar: {1}	{0} cannot be reached: {1}
+{0} ist nicht lesbar: {1}	{0} is not readable: {1}
+{0} ist schon dein Hauptcharakter. Wähle bei der Anmeldung einen anderen Charakter aus.	{0} is already your main character. Choose a different character when logging in.
+{0} ist unbekannt	{0} is unknown
+{0} ist ungültig	{0} is invalid
+{0} ist ungültig, möglich ist {1} bis {2}.	{0} is invalid, allowed is {1} to {2}.
+{0} ist ungültig.	{0} is invalid.
+{0} ist vorn	{0} is in front
+{0} jetzt im Bauplan, das Material auf der Einkaufsliste.	{0} now in the build plan, the materials are on the shopping list.
+{0} jetzt verkaufen	Sell {0} now
+{0} kommen noch aus laufenden Jobs und sind abgezogen.	{0} are still coming from running jobs and are deducted.
+{0} kopieren: {1}	Copy {0}: {1}
+{0} kopiert, {1} Zeilen	{0} copied, {1} lines
+{0} kopiert: {1}	{0} copied: {1}
+{0} liegen außerhalb des Bausystems	{0} are outside the build system
+{0} liegen außerhalb des Bausystems und sind nicht abgezogen.	{0} are outside the build system and not deducted.
+{0} liegen schon hier	{0} are already here
+{0} liegt hier vorn. Du bekommst denselben Preis, damit ihr euch nicht gegenseitig {1}.	{0} is in front here. You get the same price so that you do not {1} each other.
+{0} liegt vorn, der Preis kann bleiben.	{0} is in front, the price can stay.
+{0} lohnt sich als Nächstes, ist aber noch nicht baubar	{0} is worth getting next, but not buildable yet
+{0} lohnt sich gerade nicht: Ein Stück kostet heute {1} ISK, nach allen Abzügen bleiben {2} ISK.	{0} is not worth it right now: one unit costs {1} ISK today, {2} ISK remain after all deductions.
+{0} lohnt sich {1}am meisten	{0} is the most worthwhile {1}
+{0} mehr	{0} more
+{0} mit allen gespeicherten Käufen und Verkäufen entfernen?	Remove {0} with all stored purchases and sales?
+{0} nachbessern	{0} to update
+{0} neu anmelden	Log in {0} again
+{0} neue Meldungen	{0} new messages
+{0} nicht mehr in dein Handelskontingent.	{0} not fit into your trading budget.
+{0} nicht mehr vormerken	Stop reserving {0}
+{0} pro Tag	{0} per day
+{0} sich für die nächsten {1}	{0} worth building for the next {1}
+{0} sofort	{0} immediately
+{0} stehen schon zum Verkauf	{0} are already up for sale
+{0} steht wieder im Bauplan.	{0} is back in the build plan.
+{0} um {1}	{0} by {1}
+{0} ungültige Zeilen	{0} invalid rows
+{0} unter dem Üblichen	{0} below usual
+{0} verkauft hier selbst zu diesem Preis oder günstiger, du würdest bei dir kaufen	{0} is selling here at this price or cheaper, you would be buying from yourself
+{0} verschiedene Einträge an {1}	{0} different entries in {1}
+{0} viel zu teuer	{0} far too expensive
+{0} von 30	{0} of 30
+{0} von {1}	{0} of {1}
+{0} von {1} Blueprints in Benutzung	{0} of {1} blueprints in use
+{0} von {1} abgelaufen	{0} of {1} expired
+{0} von {1} belegt	{0} of {1} occupied
+{0} von {1} erledigt	{0} of {1} done
+{0} von {1} fehlen	{0} of {1} missing
+{0} von {1} gingen vorher weg	{0} of {1} were filled before
+{0} weitere, wenn du Material kaufst	{0} more if you buy materials
+{0} weitere, wenn du zuerst ein Vorprodukt baust	{0} more if you build a component first
+{0} weitere: davon ist gerade genug da, oder es geht nicht mehr	{0} more: there is enough of these right now, or no more is possible
+{0} wird nicht mehr vorgeschlagen. Zurückholen kannst du es in den Einstellungen unter „Vorschläge“.	{0} will no longer be suggested. You can bring it back in the settings under “Suggestions”.
+{0} wirklich entfernen?	Really remove {0}?
+{0} zu durchschnittlich {1} ISK	{0} at {1} ISK on average
+{0} zu {1}	{0} at {1}
+{0} zu {1} ISK steht in einer Struktur, zu der kein Zugang bekannt ist ({2}). Fürs sofortige Handeln zählt das Tool sie nicht mit.	{0} at {1} ISK is in a structure to which no access is known ({2}). The tool does not count it for immediate trading.
+{0} zuletzt	{0} recently
+{0} zum Abholen	{0} to deliver
+{0} zum Nachbessern	{0} to update
+{0} zum Verkaufen anhaken	Tick {0} for selling
+{0} {1} (nötig {2})	{0} {1} (needed {2})
+{0} {1} ISK	=
+{0} {1} von {2}	{0} {1} of {2}
+{0} {1} {2} leer oder nicht mehr da. Der übrige Bestand zählt trotzdem nicht. 	{0} {1} {2} empty or gone. The rest of your assets still does not count. 
+{0} {1} über dem Üblichen	{0} {1} above usual
+{0} ändern	Change {0}
+{0}, ISK	=
+{0}, Jobkosten {1} ISK	{0}, job costs {1} ISK
+{0}, ME {1}, TE {2}	=
+{0}, Preis {1} ISK{2}	{0}, price {1} ISK{2}
+{0}, verkaufen in {1}	{0}, sell in {1}
+{0}, zusammen etwa {1} ISK pro Tag	{0}, about {1} ISK per day in total
+{0}, {1} nachbessern	{0}, {1} to update
+{0}. Gesucht wären etwa {1} Stück.	{0}. About {1} units would be wanted.
+{0}: Zugriff fehlt auf {1}. Die Rechnung ist deshalb unvollständig.	{0}: access missing to {1}. So the calculation is incomplete.
+{0}: {1} ISK netto	{0}: {1} ISK net
+{0}: {1} ISK, frei {2} ISK	{0}: {1} ISK, free {2} ISK
+{0}Benötigte Orders: {1}, frei: {2}.	{0}Orders needed: {1}, free: {2}.
+{0}Benötigte Orders: {1}. Wie viele frei sind, ist nicht bekannt.	{0}Orders needed: {1}. How many are free is not known.
+{0}{1} von {2}	{0}{1} of {2}
+© 2014 CCP hf. All rights reserved. "EVE", "EVE Online", "CCP", and all related logos and images are trademarks or registered trademarks of CCP hf.	=
+Ändern	Change
+Änderung von Hand	Manual change
+Öffne	Open
+Über das Tool	About this tool
+Übernehmen	Submit
+Übersicht	Overview
+Übersicht, Vorschläge, Industrie, Planeten, Forschungsagenten, Einkauf, Verkauf und Wallet zeigen jeden Charakter, wenn du ihm die Zugriffe gibst. Mit Rollen legst du fest, wofür er da ist. Bauplan, Listen, Lager, Bedarf und alle übrigen Seiten gelten für den Hauptcharakter. Alle Zugriffe sind nur lesend.	Overview, Suggestions, Industry, Planets, Research agents, Buying, Selling and Wallet show every character once you grant access. Roles define what each one is for. Build plan, lists, storage, demand and all other pages apply to the main character. All access is read-only.
+Überspringen	Skip
+Üblicher Preis	Usual price
+Üblicher Preis (30 Tage)	Usual price (30 days)
+Üblicher Tageshöchstpreis	Usual daily high
+Übrig	Left over
+über	above
+über deinen Grenzen für Material oder Bauzeit	above your limits for materials or build time
+überbietet	outbid
+überboten	outbid
+überversorgt	oversupplied
+„Bezahlt nach“ teilt den Preis des Originals durch den Gewinn pro Tag eines Slots. Der Preis ist das günstigste Angebot in den fünf Regionen der Hubs, auch außerhalb der Hub-Stationen und in unsicheren Systemen.	“Paid off after” divides the price of the original by one slot's profit per day. The price is the cheapest offer in the five hub regions, including outside the hub stations and in unsafe systems.
+„Höchstens zahlen“ ist der Preis der teuersten Order, die du für die ganze Menge brauchst. Eine Kauforder zu diesem Preis nimmt zuerst die günstigeren.	“Pay at most” is the price of the most expensive order you need for the whole quantity. A buy order at this price takes the cheaper ones first.
+„Im Bausystem“ zeigt nur, was du sofort starten kannst. Ohne gewähltes Bausystem zählt der ganze Bestand. Die Läufe richten sich nach dem, was da ist.	“In the build system” only shows what you can start right away. Without a build system all your assets count. Runs depend on what you have.
+„Jetzt verkaufen“: Der Preis liegt weniger als 10 % unter dem üblichen Preis oder darüber, und es wird genug gehandelt. „Warten“: Der Preis liegt mindestens 10 % unter dem üblichen. Ob er wieder steigt, weiß niemand. „Schwer zu verkaufen“: an weniger als 10 von 30 Tagen gehandelt, oder der Verkauf dauert über 30 Tage. Ebenso, wenn der Transport mehr kostet, als der Verkauf bringt.	“Sell now”: the price is less than 10 % below the usual price or above it, and there is enough trading. “Wait”: the price is at least 10 % below usual. Nobody knows whether it will rise again. “Hard to sell”: traded on fewer than 10 of 30 days, or selling takes more than 30 days. The same applies if transport costs more than the sale earns.
+„Standard wiederherstellen“ lässt Bausystem und Anlage stehen.	“Restore defaults” keeps the build system and structure.
+„Warten“: Der Preis liegt mindestens 10 % unter dem üblichen. Ob er wieder steigt, weiß niemand. „Für dich behalten“: Deine Projekte brauchen diese Datacores für Inventions.	“Wait”: the price is at least 10 % below usual. Nobody knows whether it will rise again. “Keep for yourself”: your projects need these datacores for inventions.
+„{0}“	“{0}”
+„{0}“ auf den Standard zurücksetzen?	Reset “{0}” to defaults?
+„{0}“ einspielen? Einstellungen, Rollen, Bauplan, Projekte, Lager, PLEX-Bestand, Handelskontingent und Marktdaten werden ersetzt, Käufe und Verkäufe aus dem Wallet nur ergänzt. Der bisherige Stand bleibt als Kopie im Datenordner.	Restore “{0}”? Settings, roles, build plan, projects, storage locations, PLEX stock, trading budget and market data will be replaced, purchases and sales from the wallet are only added. The previous state is kept as a copy in the data folder.
+−{0} Verlust	−{0} loss
+☰ Menü	☰ Menu

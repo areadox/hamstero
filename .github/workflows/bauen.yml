@@ -1,0 +1,106 @@
+# Baut Windows-Installer und Server-Paket und testet beide. Nur ein Tag v… in areadox/hamstero veröffentlicht sie, als Beta.
+# Die fertigen Dateien liegen 14 Tage lang beim Lauf unter „Artifacts“.
+# Unter Settings, Secrets and variables, Actions, Variables lassen sich setzen:
+#   EVE_CLIENT_ID  Client ID der EVE-Anwendung, die in den Download eingebaut wird (öffentlich, nie der Secret Key), in areadox/hamstero sonst die von Hamstero
+#   EVE_CONTACT    Adresse, unter der CCP den Betreiber erreicht
+name: Bauen
+on:
+  pull_request:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      client_id:
+        description: Client ID zum Testen, sonst gilt die Variable EVE_CLIENT_ID
+permissions:
+  contents: read
+concurrency:
+  group: bauen-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+env:
+  EVE_CLIENT_ID: ${{ inputs.client_id || vars.EVE_CLIENT_ID || (github.repository == 'areadox/hamstero' && '4505a5cb079742ecb022704c9e371f0b') || '' }}
+  EVE_CONTACT: ${{ vars.EVE_CONTACT }}
+jobs:
+  windows:
+    if: github.event_name != 'push' || github.repository == 'areadox/hamstero'
+    runs-on: windows-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --locked
+      - run: cargo build --release --locked
+      - name: Simulation
+        run: |
+          python tests/simulation.py target/release/eve-handelstool.exe
+          if ($LASTEXITCODE) { exit 1 }
+          python tests/handel.py target/release/eve-handelstool.exe
+          if ($LASTEXITCODE) { exit 1 }
+        env:
+          PYTHONUTF8: 1
+      - name: Installer
+        run: |
+          choco install nsis -y --no-progress | Select-Object -Last 3
+          $version = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          & "${env:ProgramFiles(x86)}\NSIS\makensis.exe" /V2 "/DVERSION=$version" installer.nsi
+          if ($LASTEXITCODE) { exit 1 }
+      - name: Installieren, starten, entfernen
+        run: |
+          $dir = "$env:LOCALAPPDATA\Programs\EVE-Handelstool"
+          $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\EVE-Handelstool'
+          # Verknüpfungen aus der Zeit vor der Umbenennung müssen beim Update verschwinden
+          $menu = "$env:APPDATA\Microsoft\Windows\Start Menu\Programs"; $desk = [Environment]::GetFolderPath('Desktop')
+          $menu, $desk | ForEach-Object { New-Item -Force "$_\EVE-Handelstool.lnk" | Out-Null }
+          Start-Process .\Hamstero-Setup.exe -ArgumentList /S -Wait
+          $menu, $desk | ForEach-Object { if ((Test-Path "$_\EVE-Handelstool.lnk") -or -not (Test-Path "$_\Hamstero.lnk")) { throw "Verknüpfungen in $_ stimmen nicht." } }
+          $app = Get-ItemProperty $key | Select-Object DisplayName, DisplayVersion; $app
+          if ($app.DisplayName -ne 'Hamstero') { throw 'Der Name stimmt nicht.' }
+          Start-Process "$dir\eve-handelstool.exe" -ArgumentList --no-browser
+          Start-Sleep 5
+          $page = Invoke-WebRequest http://localhost:8635/ -Headers @{ 'Accept-Language' = 'en-US' } -UseBasicParsing
+          if ($page.Content -notmatch 'One-time setup|Log in with EVE') { throw 'Die englische Seite fehlt.' }
+          Start-Process "$dir\Deinstallieren.exe" -ArgumentList '/S', "_?=$dir" -Wait
+          if ((Test-Path "$dir\eve-handelstool.exe") -or (Test-Path $key) -or (Test-Path "$menu\Hamstero.lnk") -or (Test-Path "$desk\Hamstero.lnk")) { throw 'Es blieb etwas zurück.' }
+      - name: Prüfsumme
+        run: |
+          $h = (Get-FileHash Hamstero-Setup.exe -Algorithm SHA256).Hash.ToLower()
+          "$h  Hamstero-Setup.exe" | Tee-Object Hamstero-Setup.exe.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: Hamstero-Setup.exe*
+          retention-days: 14
+  server:
+    if: github.event_name != 'push' || github.repository == 'areadox/hamstero'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq musl-tools && rustup target add x86_64-unknown-linux-musl
+      - run: cargo test --locked
+      - run: sh server/bauen.sh
+      - run: python3 tests/simulation.py target/x86_64-unknown-linux-musl/release/eve-handelstool
+      - run: python3 tests/handel.py target/x86_64-unknown-linux-musl/release/eve-handelstool
+      - uses: actions/upload-artifact@v4
+        with:
+          name: server
+          path: eve-handelstool-server.tar.gz*
+          retention-days: 14
+  veroeffentlichen:
+    if: github.event_name == 'push' && github.repository == 'areadox/hamstero'
+    needs: [windows, server]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+      - run: >
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --title "Hamstero ${GITHUB_REF_NAME#v} Beta"
+          --notes "Beta: Expect bugs and changes. Installation: [GUIDE.md](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/GUIDE.md) · Beta: Rechne mit Fehlern und Änderungen. Installation: [ANLEITUNG.md](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/ANLEITUNG.md)"
+          Hamstero-Setup.exe Hamstero-Setup.exe.sha256 eve-handelstool-server.tar.gz*
+        env:
+          GH_TOKEN: ${{ github.token }}

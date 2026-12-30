@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Licences</title>
+<style>:root{color-scheme:light dark}body{font:15px/1.5 system-ui,sans-serif;max-width:900px;margin:32px auto;padding:0 20px}pre{white-space:pre-wrap;font-size:12px;border:1px solid #8885;border-radius:6px;padding:12px;max-height:320px;overflow:auto}</style>
+<h1>Licences of the components used</h1>
+<p>Hamstero includes the open source components listed here, SQLite (public domain) and the Rust standard library (MIT or Apache-2.0).</p>
+{{#each licenses}}<h2>{{name}}</h2><ul>{{#each used_by}}<li>{{crate.name}} {{crate.version}}</li>{{/each}}</ul><pre>{{text}}</pre>
+{{/each}}</html>

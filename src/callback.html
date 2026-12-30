@@ -1,0 +1,9 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Hamstero</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui,sans-serif;max-width:600px;margin:10vh auto;padding:0 20px}h1{font-size:22px}textarea{box-sizing:border-box;width:100%;height:7em;font:13px/1.4 monospace;padding:8px}button{font:inherit;padding:8px 16px;margin-top:8px}</style>
+<h1>Diese Anmeldung gehört zu deinem Server</h1><p>Kopiere diese Adresse und füge sie auf der Seite deines Servers ein. Dieses Programm hier auf dem PC verwendet sie nicht.</p>
+<textarea id="a" readonly aria-label="Adresse"></textarea><button id="b">Adresse kopieren</button><p id="z" hidden><a href="/">Zurück zu Hamstero</a></p>
+<script>const a=document.querySelector('#a'),b=document.querySelector('#b');a.value=location.href;b.onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(a.value);ok=true}catch{a.select();try{ok=document.execCommand('copy')}catch{}}b.textContent=ok?'Kopiert':'Markiert, drücke Strg+C'};
+if(document.documentElement.dataset.server){const p=document.querySelector('p'),h=document.querySelector('h1'),z=document.querySelector('#z'),see=v=>a.hidden=b.hidden=!v;
+// Der Anmeldecode soll weder in der Adresszeile noch im Verlauf stehen bleiben.
+history.replaceState(null,'','/callback');h.textContent='EVE-Anmeldung';p.textContent='Die Anmeldung wird übernommen …';see(false);
+fetch('/api/eve-login',{method:'POST',body:JSON.stringify({address:a.value})}).then(async r=>{if(r.ok)return location.replace('/');const t=(await r.json()).error;p.textContent=r.status===419?'Auf dieser Seite bist du nicht am Server angemeldet. Melde dich an und starte die EVE-Anmeldung dann noch einmal.':t;z.hidden=false}).catch(()=>{p.textContent='Der Server ist gerade nicht erreichbar. Kopiere die Adresse und füge sie gleich auf der Seite deines Servers ein.';see(true);z.hidden=false})}</script></html>

@@ -1,0 +1,14 @@
+/target/
+/sicherung/
+/server-ziel.txt
+*.exe
+*.tar.gz
+*.sha256
+*.evebackup
+*.db
+*.db-*
+*.log
+*.bin
+login*.json
+__pycache__/
+antworten.json

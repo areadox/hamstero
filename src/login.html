@@ -1,0 +1,18 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Hamstero</title>
+<style>:root{color-scheme:light dark;--bg:light-dark(#f4f5f7,#121519);--card:light-dark(#fff,#1b1f24);--line:light-dark(#dde1e6,#2c323a);--dim:light-dark(#5b6570,#9aa4af);--go:light-dark(#0b6b57,#55c3a7);--bad:light-dark(#a2391b,#ff9a76)}
+body{font:16px/1.5 system-ui,sans-serif;background:var(--bg);margin:0;display:grid;place-items:center;min-height:100vh}main{box-sizing:border-box;width:min(400px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px}
+h1{font-size:20px;margin:0 0 12px}label{display:block;margin:12px 0}input{box-sizing:border-box;width:100%;font:inherit;padding:8px 10px;margin-top:4px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:inherit}
+button{font:inherit;font-weight:600;padding:8px 16px;border:1px solid var(--go);border-radius:6px;background:none;color:var(--go);cursor:pointer}:focus-visible{outline:2px solid var(--go);outline-offset:2px}p{margin:8px 0;color:var(--dim)}#err{color:var(--bad)}#err:empty,[hidden]{display:none}code{color:CanvasText;overflow-wrap:anywhere}</style>
+<main><h1>Hamstero</h1><p>Handel und Industrie für EVE Online</p>
+<form id="setup" hidden><p>Lege jetzt das Passwort für diese Seite fest. Den Einrichtungscode zeigt dir der Container mit diesem Befehl:</p><p><code>eve-handelstool-code</code></p>
+<label>Einrichtungscode<input name="code" autocomplete="off" required></label><label>Neues Passwort, mindestens 10 Zeichen<input name="password" type="password" minlength="10" maxlength="200" autocomplete="new-password" required></label>
+<label>Passwort wiederholen<input name="again" type="password" autocomplete="new-password" required></label><button>Passwort setzen</button></form>
+<form id="login" hidden><label>Passwort<input name="password" type="password" autocomplete="current-password" required></label><button>Anmelden</button></form>
+<p id="err" role="alert"></p></main>
+<script>
+const $=s=>document.querySelector(s),say=t=>$('#err').textContent=t;
+async function send(e,p,b){const f=e.target,k=f.querySelector('button');e.preventDefault();say('');k.disabled=true;try{const r=await fetch(p,{method:'POST',body:JSON.stringify(b)}),j=await r.json();if(r.ok)return location.reload();say(j.error)}catch(e){say('Der Server ist gerade nicht erreichbar.')}k.disabled=false}
+$('#setup').onsubmit=e=>{const f=e.target.elements;if(f.password.value!==f.again.value){e.preventDefault();return say('Die beiden Passwörter sind verschieden.')}send(e,'/api/setup',{code:f.code.value,password:f.password.value})};
+$('#login').onsubmit=e=>{send(e,'/api/login',{password:e.target.elements.password.value})};
+fetch('/api/session').then(r=>r.json()).then(s=>{if(s.ok)return location.reload();const f=$(s.setup?'#setup':'#login');f.hidden=false;f.querySelector('input').focus()}).catch(()=>say('Der Server ist gerade nicht erreichbar.'));
+</script></html>

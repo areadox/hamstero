@@ -1,0 +1,13 @@
+#!/bin/sh
+# Zeigt den Einrichtungscode, solange noch kein Passwort gesetzt ist.
+if [ -e /var/lib/eve-handelstool/zugang.json ]; then
+  echo "Es ist schon ein Passwort gesetzt, deshalb gibt es keinen Einrichtungscode mehr."
+  exit 0
+fi
+code=$(journalctl -u eve-handelstool -o cat --no-pager | sed -n 's/^Einrichtungscode: //p' | tail -n 1)
+if [ -n "$code" ]; then
+  echo "Einrichtungscode: $code"
+else
+  echo "Noch kein Code gefunden. Läuft der Dienst? Prüfe es mit: systemctl status eve-handelstool"
+  exit 1
+fi

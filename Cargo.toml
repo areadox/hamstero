@@ -1,0 +1,36 @@
+[package]
+name = "eve-handelstool"
+version = "0.27.0"
+license = "MIT"
+edition = "2021"
+
+[dependencies]
+argon2 = { version = "0.6.0", default-features = false, features = ["alloc"] }
+base64 = "0.22"
+flate2 = "1.2.0"
+getrandom = "0.3"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde_json = "1"
+sha2 = "0.10"
+tiny_http = "0.12"
+ureq = { version = "3", default-features = false, features = ["gzip"] }
+url = "2"
+# Nur um den Linux-Weg auch unter Windows prüfen zu können (--features rustls)
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"], optional = true }
+
+[features]
+rustls = ["dep:rustls", "ureq/rustls-no-provider", "ureq/rustls-webpki-roots"]
+
+# Linux: TLS und Stammzertifikate sind fest eingebaut, das Programm braucht nichts vom System.
+[target.'cfg(not(windows))'.dependencies]
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots"] }
+
+[target.'cfg(windows)'.dependencies]
+ureq = { version = "3", default-features = false, features = ["native-tls"] }
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security_Cryptography", "Win32_System_Registry", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
