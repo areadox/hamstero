@@ -98,9 +98,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           merge-multiple: true
-      - run: >
-          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --title "Hamstero ${GITHUB_REF_NAME#v} Beta"
-          --notes "Beta: Expect bugs and changes. Installation: [GUIDE.md](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/GUIDE.md) · Beta: Rechne mit Fehlern und Änderungen. Installation: [ANLEITUNG.md](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/ANLEITUNG.md)"
-          Hamstero-Setup.exe Hamstero-Setup.exe.sha256 eve-handelstool-server.tar.gz*
+      # Wer den Tag über „Draft a new release“ anlegt, hat die Veröffentlichung schon. Dann kommen nur die Dateien dazu.
+      - run: |
+          gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Hamstero ${GITHUB_REF_NAME#v} Beta" --notes "" --prerelease
+          gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --prerelease --notes "Beta: Expect bugs and changes. Installation: [GUIDE.md](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/GUIDE.md) · Beta: Rechne mit Fehlern und Änderungen. Installation: [ANLEITUNG.md](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/ANLEITUNG.md)"
+          gh release upload "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --clobber Hamstero-Setup.exe Hamstero-Setup.exe.sha256 eve-handelstool-server.tar.gz*
         env:
           GH_TOKEN: ${{ github.token }}
