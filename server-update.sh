@@ -6,7 +6,9 @@
 # Das Passwort des Servers fragt ssh selbst ab, höchstens einmal. Es wird nirgends gespeichert.
 set -euo pipefail
 ordner=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-paket=$ordner/eve-handelstool-server.tar.gz
+paket=$ordner/hamstero-server.tar.gz
+# Bis 0.27.0 hieß das Paket samt Ordner darin eve-handelstool-server.
+[ -f "$paket" ] || [ ! -f "$ordner/eve-handelstool-server.tar.gz" ] || paket=$ordner/eve-handelstool-server.tar.gz
 
 fehler() { echo "Abgebrochen: $1" >&2; exit 1; }
 if [ $# = 0 ] && [ -f "$ordner/server-ziel.txt" ]; then
@@ -21,13 +23,13 @@ ziel=${1:-}; ct=${2:-}
 for b in ssh scp tar sha256sum; do command -v $b >/dev/null || fehler "In diesem Ubuntu fehlt das Programm $b."; done
 
 echo "1. Paket prüfen"
-[ -f "$paket" ] || fehler "Neben dem Skript fehlt eve-handelstool-server.tar.gz."
-[ -f "$paket.sha256" ] || fehler "Neben dem Skript fehlt eve-handelstool-server.tar.gz.sha256."
+[ -f "$paket" ] || fehler "Neben dem Skript fehlt hamstero-server.tar.gz."
+[ -f "$paket.sha256" ] || fehler "Neben dem Skript fehlt ${paket##*/}.sha256."
 soll=$(tr -d '\r' < "$paket.sha256" | awk 'NR==1{print tolower($1)}')
 ist=$(sha256sum < "$paket" | awk '{print $1}')
 [[ $soll =~ ^[0-9a-f]{64}$ ]] || fehler "Die Prüfsummendatei ist unvollständig."
 [ "$soll" = "$ist" ] || fehler "Das Paket ist beschädigt, die Prüfsumme passt nicht. Auf dem Server wurde nichts geändert."
-neu=$(tar -xzOf "$paket" eve-handelstool-server/VERSION 2>/dev/null | tr -cd '0-9.') || true
+neu=$({ tar -xzOf "$paket" hamstero-server/VERSION || tar -xzOf "$paket" eve-handelstool-server/VERSION; } 2>/dev/null | tr -cd '0-9.') || true
 [ -n "$neu" ] || fehler "Im Paket steht keine Versionsnummer."
 echo "   In Ordnung, Version $neu."
 
@@ -86,6 +88,7 @@ flock -n 9 || nein "Es läuft schon ein anderes Update."
 [ "$(id -u)" = 0 ] || nein "Bitte als root anmelden."
 [ "$(sha256sum < "$lager/paket.tar.gz" | cut -d ' ' -f 1)" = "$soll" ] || nein "Das Paket kam beschädigt an. Es wurde nichts geändert."
 tar -xzf "$lager/paket.tar.gz" -C "$lager" --no-same-owner || nein "Das Paket ließ sich nicht entpacken. Es wurde nichts geändert."
+[ -d "$lager/hamstero-server" ] || mv "$lager/eve-handelstool-server" "$lager/hamstero-server" || nein "Im Paket fehlt das Programm. Es wurde nichts geändert."
 if ! { [ -x "$prog" ] && [ -e "$dienst" ]; } && command -v pct >/dev/null; then
   nein "Das ist der Proxmox-Server selbst, das Tool läuft in einem Container darauf. Gib die Nummer des Containers (CT-ID) mit an, zum Beispiel: bash server-update.sh root@ADRESSE 107"
 fi
@@ -102,7 +105,7 @@ version() { (
 alt=$(version || true); alt=${alt:-alt}
 [ "$alt" = alt ] && alt="0.9.0 oder älter"
 echo "   Installiert: $alt. Neu: $neu."
-if [ "$alt" = "$neu" ] && cmp -s "$prog" "$lager/eve-handelstool-server/eve-handelstool"; then
+if [ "$alt" = "$neu" ] && cmp -s "$prog" "$lager/hamstero-server/eve-handelstool"; then
   echo "   Diese Version läuft schon, es ist nichts zu tun."; echo "$port" > "$lager/port"; schluss 0
 fi
 # Reste eigener Übertragungen, bei denen die Verbindung abbrach
@@ -131,7 +134,7 @@ laeuft() {
   done; return 1
 }
 echo "5. Neue Version installieren"
-if sh "$lager/eve-handelstool-server/install.sh" > "$lager/ausgabe" 2>&1 && laeuft "$neu"; then
+if sh "$lager/hamstero-server/install.sh" > "$lager/ausgabe" 2>&1 && laeuft "$neu"; then
   # Nur eigene Sicherungen, die letzten zwei bleiben
   ls -1 "$sicher" | grep -E '^sicherung-[0-9]{8}-[0-9]{6}\.tar\.gz$' | sort -r | tail -n +3 | while read -r f; do rm -f "${sicher:?}/$f"; done
   echo "   Der Dienst läuft, die Seite antwortet mit Version $neu."

@@ -28,35 +28,35 @@ ok() { if eval "$2"; then echo "ok: $1"; else echo "FEHLER: $1"; cat /mnt/aus /m
 U=http://127.0.0.1:18636; j() { p=$1; shift; curl -s --noproxy '*' -H "Origin: $U" "$@" "$U$p"; }
 D=/var/lib/eve-handelstool; stand() { (cd $D; find . -type f ! -name 'markt.db*' | sort | xargs sha256sum); }
 lauf() { rm -f /mnt/ssh /mnt/ruf /mnt/pct; bash /mnt/hier/server-update.sh "$@" > /mnt/aus 2>&1; }
-lege() { cp "$1" /mnt/hier/eve-handelstool-server.tar.gz; (cd /mnt/hier; sha256sum eve-handelstool-server.tar.gz > eve-handelstool-server.tar.gz.sha256); }
-cp "$q/server-update.sh" /mnt/hier/; cp "$neu" /mnt/hier/eve-handelstool-server.tar.gz
+lege() { cp "$1" /mnt/hier/hamstero-server.tar.gz; (cd /mnt/hier; sha256sum hamstero-server.tar.gz > hamstero-server.tar.gz.sha256); }
+cp "$q/server-update.sh" /mnt/hier/; cp "$neu" /mnt/hier/hamstero-server.tar.gz
 ok "ohne Adresse eine klare Meldung" '! lauf && grep -q "Gib die Adresse" /mnt/aus'; printf "root@192.168.1.50\r\n" > /mnt/hier/server-ziel.txt
 ok "nur LF-Zeilenenden" '! grep -q "$(printf "\r")" /mnt/hier/server-update.sh'
 
 lege "$neu"; ok "ohne Installation wird nichts geändert" '! lauf && grep -q "noch nicht installiert" /mnt/aus && [ ! -e /usr/local/bin/eve-handelstool ]'
-tar -xzf "$alt" -C /mnt/p; code=$(sh /mnt/p/eve-handelstool-server/install.sh | sed -n 's/^Einrichtungscode: //p' | head -n 1)
+tar -xzf "$alt" -C /mnt/p; [ -d /mnt/p/hamstero-server ] || mv /mnt/p/eve-handelstool-server /mnt/p/hamstero-server; code=$(sh /mnt/p/hamstero-server/install.sh | sed -n 's/^Einrichtungscode: //p' | head -n 1)
 code=$(sed -n 's/^Einrichtungscode: //p' /mnt/log); pw=$(head -c 12 /dev/urandom | base64)
 j /api/setup -c /mnt/ck -d "{\"code\":\"$code\",\"password\":\"$pw\"}" >/dev/null; sleep 1
 echo '{"plant":0,"share":10.0,"source":0,"system":null,"system_id":null,"tax":0.25}' > $D/settings.json; echo '[]' > $D/plan.json
 ok "alte Version angemeldet" 'j /api/status -b /mnt/ck | grep -q "\"server\":true"'
 vorher=$(stand); altsumme=$(sha256sum < /usr/local/bin/eve-handelstool)
 
-echo "0000" > /mnt/hier/eve-handelstool-server.tar.gz.sha256; ok "Prüfsumme unvollständig" '! lauf && grep -q "unvollständig" /mnt/aus && [ ! -e /mnt/ssh ]'
-lege "$neu"; echo x >> /mnt/hier/eve-handelstool-server.tar.gz; ok "falsche Prüfsumme: Abbruch vor jeder Verbindung" '! lauf && grep -q "beschädigt" /mnt/aus && [ ! -e /mnt/ssh ]'
+echo "0000" > /mnt/hier/hamstero-server.tar.gz.sha256; ok "Prüfsumme unvollständig" '! lauf && grep -q "unvollständig" /mnt/aus && [ ! -e /mnt/ssh ]'
+lege "$neu"; echo x >> /mnt/hier/hamstero-server.tar.gz; ok "falsche Prüfsumme: Abbruch vor jeder Verbindung" '! lauf && grep -q "beschädigt" /mnt/aus && [ ! -e /mnt/ssh ]'
 lege "$neu"; ok "unsinnige Adresse" '! lauf "root@x;reboot" && ! lauf "-oProxyCommand=x@y" && ! lauf a@b c && ! lauf a@b 10 && ! lauf a@b "107;reboot" && ! lauf a@b 107 x && [ ! -e /mnt/ssh ]'
 : > /mnt/kein-netz; ok "keine Verbindung" '! lauf && grep -q "Keine Verbindung" /mnt/aus'; rm /mnt/kein-netz
 
 # Ein neues Programm, das Daten verändert und dann abstürzt
-mkdir /mnt/b; tar -xzf "$neu" -C /mnt/b; printf '#!/bin/sh\necho kaputt > /var/lib/eve-handelstool/plan.json; echo neu > /var/lib/eve-handelstool/fremd; echo "Fehler im Test"; echo "Einrichtungscode: WXYZ-WXYZ-WXYZ"; exit 1\n' > /mnt/b/eve-handelstool-server/eve-handelstool
-tar -C /mnt/b -czf /mnt/kaputt.tar.gz eve-handelstool-server; cp /mnt/kaputt.tar.gz /mnt/kaputt2.tar.gz; lege /mnt/kaputt.tar.gz
+mkdir /mnt/b; tar -xzf "$neu" -C /mnt/b; printf '#!/bin/sh\necho kaputt > /var/lib/eve-handelstool/plan.json; echo neu > /var/lib/eve-handelstool/fremd; echo "Fehler im Test"; echo "Einrichtungscode: WXYZ-WXYZ-WXYZ"; exit 1\n' > /mnt/b/hamstero-server/eve-handelstool
+tar -C /mnt/b -czf /mnt/kaputt.tar.gz hamstero-server; cp /mnt/kaputt.tar.gz /mnt/kaputt2.tar.gz; lege /mnt/kaputt.tar.gz
 ok "Absturz: zurück auf Programm und Daten von vorher" '! lauf && grep -q "läuft wieder wie vor dem Update" /mnt/aus && [ "$(sha256sum < /usr/local/bin/eve-handelstool)" = "$altsumme" ] && [ "$(stand)" = "$vorher" ] && [ ! -e $D.fehlgeschlagen ]'
 ok "Meldungen ohne Code" 'grep -q "Fehler im Test" /mnt/aus && ! grep -Eq "WXYZ|ABCD-EFGH" /mnt/aus'
 ok "alte Version läuft, Anmeldung gilt noch" 'j /api/session -b /mnt/ck | grep -q "\"ok\":true"'
 # Startet, ist aber nicht die erwartete Version
-cp /mnt/p/eve-handelstool-server/eve-handelstool /mnt/b/eve-handelstool-server/; tar -C /mnt/b -czf /mnt/kaputt.tar.gz eve-handelstool-server; lege /mnt/kaputt.tar.gz
+cp /mnt/p/hamstero-server/eve-handelstool /mnt/b/hamstero-server/; tar -C /mnt/b -czf /mnt/kaputt.tar.gz hamstero-server; lege /mnt/kaputt.tar.gz
 ok "falsche Version antwortet: zurück" '! lauf && grep -q "läuft wieder wie vor dem Update" /mnt/aus && [ "$(stand)" = "$vorher" ]'
 
-lege "$neu"; v=$(tar -xzOf "$neu" eve-handelstool-server/VERSION)
+lege "$neu"; v=$(tar -xzOf "$neu" hamstero-server/VERSION)
 ok "Update klappt" 'lauf && grep -q "ist auf Version $v" /mnt/aus && grep -q "http://192.168.1.50:18636" /mnt/aus && j / -D - -o /dev/null | grep -qi "x-version: $v"'
 ok "Passwort nur einmal, Verbindung geschlossen, nichts liegen geblieben" '[ "$(cat /mnt/ssh)" = "$(printf "passwort\nzu")" ] && [ -z "$(ls /mnt/tmp)" ] && [ -z "$(ls /root)" ]'
 ok "Daten, Einstellungen und Sitzung bleiben" '[ "$(stand)" = "$vorher" ] && j /api/session -b /mnt/ck | grep -q "\"ok\":true"'
@@ -76,10 +76,13 @@ ok "Container steht: nichts geändert, nicht gestartet" '! lauf root@192.168.1.5
 ok "Container gibt es nicht" '! lauf root@192.168.1.50 999 && grep -q "999 gibt es" /mnt/aus && [ "$(cat /mnt/pct)" = "status 999" ] && rein'
 printf "root@192.168.1.50 107\r\n" > /mnt/hier/server-ziel.txt
 for f in voll voll-ct; do : > /mnt/$f; ok "Übertragung scheitert ($f): beide Ordner weg" '! lauf && grep -q "nicht übertragen" /mnt/aus && ! grep -q stop /mnt/ruf 2>/dev/null && rein'; rm /mnt/$f; done
-sh /mnt/p/eve-handelstool-server/install.sh > /dev/null; sleep 1; vorher=$(stand); lege /mnt/kaputt2.tar.gz
+sh /mnt/p/hamstero-server/install.sh > /dev/null; sleep 1; vorher=$(stand); lege /mnt/kaputt2.tar.gz
 ok "pct: Absturz, zurück auf den Stand von vorher" '! lauf && grep -q "läuft wieder wie vor dem Update" /mnt/aus && [ "$(sha256sum < /usr/local/bin/eve-handelstool)" = "$altsumme" ] && [ "$(stand)" = "$vorher" ] && ! grep -Eq "WXYZ|ABCD-EFGH" /mnt/aus && rein'
 lege "$neu"; ok "pct: Update klappt, Adresse des Containers" 'lauf && grep -q "Passwort des Proxmox-Servers" /mnt/aus && grep -q "ist auf Version $v" /mnt/aus && grep -q "http://192.168.1.68:18636" /mnt/aus && j / -D - -o /dev/null | grep -qi "x-version: $v" && rein'
 ok "pct: Passwort nur einmal, Daten bleiben" '[ "$(cat /mnt/ssh)" = "$(printf "passwort\nzu")" ] && [ "$(stand)" = "$vorher" ] && j /api/session -b /mnt/ck | grep -q "\"ok\":true"'
 ok "pct: noch einmal, nichts zu tun" 'lauf root@192.168.1.50 107 && grep -q "läuft schon" /mnt/aus && rein'
+rm /mnt/hier/hamstero-server.tar.gz*; mkdir /mnt/a; tar -xzf "$alt" -C /mnt/a; [ -d /mnt/a/eve-handelstool-server ] || mv /mnt/a/hamstero-server /mnt/a/eve-handelstool-server
+tar -C /mnt/a -czf /mnt/hier/eve-handelstool-server.tar.gz eve-handelstool-server; (cd /mnt/hier; sha256sum eve-handelstool-server.tar.gz > eve-handelstool-server.tar.gz.sha256)
+ok "Paket mit dem alten Namen geht noch" 'lauf && grep -q "ist auf Version $(cat /mnt/a/eve-handelstool-server/VERSION)" /mnt/aus && rein'
 rm /usr/local/bin/eve-handelstool; ok "Proxmox-Server ohne CT-ID: Hinweis" '! lauf root@192.168.1.50 && grep -q "Das ist der Proxmox-Server selbst" /mnt/aus && rein'
 echo "UPDATE OK"

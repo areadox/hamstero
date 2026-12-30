@@ -77,9 +77,9 @@ Geschrieben wird nur die deutsche Oberfläche. Beim Bauen übersetzt `build.rs` 
 ## Bauen und testen
 
 Selbst bauen unter Windows: Rust installieren, dann `cargo build --release`. Den Installer baut NSIS mit `makensis /DVERSION=<Version aus Cargo.toml> installer.nsi`.
-Tests: `cargo test` und `python tests/simulation.py <Pfad zur Programmdatei>`, für Station-Trading und mehrere Charaktere ebenso `tests/handel.py`, das auch PLEX, Handelskontingent, Kopierpreise und „Handeln der Reihe nach“ prüft. Das Installationsskript prüft `unshare -rm sh tests/install.sh` unter Linux, das fertige Paket `unshare -rm sh tests/paket.sh eve-handelstool-server.tar.gz`, das Update `unshare -rm sh tests/update.sh ALTES-PAKET NEUES-PAKET`.
+Tests: `cargo test` und `python tests/simulation.py <Pfad zur Programmdatei>`, für Station-Trading und mehrere Charaktere ebenso `tests/handel.py`, das auch PLEX, Handelskontingent, Kopierpreise und „Handeln der Reihe nach“ prüft. Das Installationsskript prüft `unshare -rm sh tests/install.sh` unter Linux, das fertige Paket `unshare -rm sh tests/paket.sh hamstero-server.tar.gz`, das Update `unshare -rm sh tests/update.sh ALTES-PAKET NEUES-PAKET`.
 
-Bei jedem Pull Request baut und testet GitHub den Windows-Installer und das Server-Paket (`.github/workflows/bauen.yml`). Die Dateien liegen danach beim Lauf unter „Artifacts“. Veröffentlicht wird dabei nichts. Erst ein Tag wie `v0.27.0` im Repository areadox/hamstero stellt sie dort als Beta unter „Releases“ bereit.
+Bei jedem Pull Request baut und testet GitHub den Windows-Installer und das Server-Paket (`.github/workflows/bauen.yml`). Die Dateien liegen danach beim Lauf unter „Artifacts“. Veröffentlicht wird dabei nichts. Erst ein Tag wie `v0.27.1` im Repository areadox/hamstero stellt sie dort als Beta unter „Releases“ bereit.
 
 Mit `EVE_CLIENT_ID` beim Bauen wird eine EVE-Anwendung fest eingebaut, dann melden sich Nutzer ohne eigene Einrichtung an. In dieser Anwendung müssen alle Scopes aus [ANLEITUNG.md](ANLEITUNG.md) ausgewählt sein. `EVE_CONTACT` ist eine Adresse, unter der CCP dich erreicht. Das Tool nennt sie bei jeder Anfrage. Der Secret Key gehört nie ins Programm.
 

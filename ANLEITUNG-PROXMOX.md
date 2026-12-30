@@ -40,7 +40,7 @@ Es gibt zwei Wege in den Container. Beide enden mit Schritt 6.
 **Schritt 1: Paket in den Container kopieren.** Gib im Ubuntu-Fenster ein:
 
 ```sh
-scp ORDNER-UBUNTU/eve-handelstool-server.tar.gz root@CONTAINER-IP:/root/
+scp ORDNER-UBUNTU/hamstero-server.tar.gz root@CONTAINER-IP:/root/
 ```
 
 Beim ersten Mal tippst du `yes`, danach das Passwort des Containers. Am Ende steht `100%`.
@@ -48,7 +48,7 @@ Beim ersten Mal tippst du `yes`, danach das Passwort des Containers. Am Ende ste
 **Schritt 2: Entpacken und installieren.**
 
 ```sh
-ssh root@CONTAINER-IP "tar -xzf /root/eve-handelstool-server.tar.gz -C /root && sh /root/eve-handelstool-server/install.sh"
+ssh root@CONTAINER-IP "tar -xzf /root/hamstero-server.tar.gz -C /root && sh /root/hamstero-server/install.sh"
 ```
 
 Nach ein paar Sekunden steht dort die Adresse der Seite und der **Einrichtungscode**. Weiter geht es mit Schritt 6.
@@ -58,7 +58,7 @@ Nach ein paar Sekunden steht dort die Adresse der Seite und der **Einrichtungsco
 **Schritt 1: Paket auf den Proxmox-Server kopieren.** Das Paket liegt schon auf deinem PC. Öffne dort **PowerShell** und gib ein:
 
 ```powershell
-scp "ORDNER\eve-handelstool-server.tar.gz" root@PROXMOX-IP:/root/
+scp "ORDNER\hamstero-server.tar.gz" root@PROXMOX-IP:/root/
 ```
 
 Beim ersten Mal fragt Windows, ob du der Verbindung vertraust. Tippe `yes`. Danach gibst du das Passwort des Proxmox-Servers ein, beim Tippen siehst du nichts. Am Ende steht `100%`.
@@ -66,7 +66,7 @@ Beim ersten Mal fragt Windows, ob du der Verbindung vertraust. Tippe `yes`. Dana
 **Schritt 2: Paket in den Container legen.** Klicke in Proxmox links auf deinen Server (nicht auf den Container) und dann auf **Shell**. Gib dort ein:
 
 ```sh
-pct push CT-ID /root/eve-handelstool-server.tar.gz /root/eve-handelstool-server.tar.gz
+pct push CT-ID /root/hamstero-server.tar.gz /root/hamstero-server.tar.gz
 ```
 
 Wenn alles klappt, erscheint keine Meldung.
@@ -82,7 +82,7 @@ Vorne in der Zeile steht jetzt `root@eve-tool`.
 **Schritt 4: Paket entpacken.**
 
 ```sh
-tar -xzf /root/eve-handelstool-server.tar.gz -C /root
+tar -xzf /root/hamstero-server.tar.gz -C /root
 ```
 
 Auch hier erscheint keine Meldung.
@@ -90,7 +90,7 @@ Auch hier erscheint keine Meldung.
 **Schritt 5: Installieren.**
 
 ```sh
-sh /root/eve-handelstool-server/install.sh
+sh /root/hamstero-server/install.sh
 ```
 
 Nach ein paar Sekunden steht dort `Fertig, Hamstero läuft.`, darunter die Adresse der Seite und der **Einrichtungscode**, zum Beispiel `ABCD-EFGH-JKLM`.
@@ -240,16 +240,18 @@ systemctl restart eve-handelstool
 eve-handelstool-code
 ```
 
+Wurde der Server zuletzt mit einem Paket bis Version 0.27.0 von Hand eingerichtet, heißt der Ordner in den nächsten beiden Befehlen noch `eve-handelstool-server`.
+
 **Entfernen, Daten behalten:**
 
 ```sh
-sh /root/eve-handelstool-server/deinstallieren.sh
+sh /root/hamstero-server/deinstallieren.sh
 ```
 
 **Entfernen mit allen Daten.** Das lässt sich nicht rückgängig machen:
 
 ```sh
-sh /root/eve-handelstool-server/deinstallieren.sh --mit-daten
+sh /root/hamstero-server/deinstallieren.sh --mit-daten
 ```
 
 Oder du löschst in Proxmox einfach den ganzen Container.

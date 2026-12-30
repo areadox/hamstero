@@ -1,13 +1,13 @@
 #!/bin/sh
 # Prüft das fertige Paket mit dem echten Programm, abgeschottet wie install.sh:
-#   unshare -rm sh tests/paket.sh eve-handelstool-server.tar.gz
+#   unshare -rm sh tests/paket.sh hamstero-server.tar.gz
 # Nur systemd und useradd sind Attrappen. Das Programm läuft mit den installierten Einstellungen auf Port 18635.
 set -eu
 paket=$(realpath "$1")
 mount -t tmpfs t /mnt; mkdir -p /mnt/etc/systemd/system /mnt/local/bin /mnt/lib /mnt/stub /mnt/p
 for f in passwd group hosts resolv.conf nsswitch.conf; do cp -L /etc/$f /mnt/etc/ 2>/dev/null || true; done
 mount --bind /mnt/etc /etc; mount --bind /mnt/local /usr/local; mount --bind /mnt/lib /var/lib
-tar -xzf "$paket" -C /mnt/p; P=/mnt/p/eve-handelstool-server
+tar -xzf "$paket" -C /mnt/p; P=/mnt/p/hamstero-server
 s() { printf '#!/bin/sh\n%s\n' "$2" > /mnt/stub/$1; chmod 755 /mnt/stub/$1; }
 # Startet und stoppt das Programm wie der Dienst: mit umask 077 und dem Befehl aus der Dienstdatei
 s systemctl 'halt() { [ ! -e /mnt/pid ] || { kill "$(cat /mnt/pid)" 2>/dev/null || true; rm -f /mnt/pid; }; }

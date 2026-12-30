@@ -1,5 +1,5 @@
 #!/bin/sh
-# Baut eve-handelstool-server.tar.gz. Läuft unter Linux mit Rust, dem Ziel x86_64-unknown-linux-musl und musl-gcc
+# Baut hamstero-server.tar.gz. Läuft unter Linux mit Rust, dem Ziel x86_64-unknown-linux-musl und musl-gcc
 # (Debian/Ubuntu: Paket musl-tools).
 set -eu
 cd "$(dirname "$0")/.."
